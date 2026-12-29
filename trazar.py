@@ -78,16 +78,21 @@ def trazar(slug):
     for a, b, na, nb, crudo in zip(pts, pts[1:], nombres, nombres[1:], r["puntos"][1:]):
         if crudo.startswith("~"):
             tramos.append(["x", [a, b]]); continue
+        leg = post("route", {"locations": [{"lat": x, "lon": y} for x, y in (a, b)], "costing": "motorcycle",
+                             "costing_options": {"motorcycle": opc}})["trip"]["legs"][0]
+        partes = []
         if r.get("destapado"):
-            partes = por_destapado(a, b); km = sum(p[1] for p in partes); total += km
-            if km > 4 * max(recta(a, b), 3): largos.append(f"{na}–{nb} {km:.0f} km")
+            try: partes = por_destapado(a, b)
+            except OSError as e: print(f"  {na}–{nb}: sin BRouter ({e})", flush=True)
+            time.sleep(4)
+        km = sum(p[1] for p in partes)
+        if partes and km <= 2 * max(leg["summary"]["length"], 3):   # si el destapado da un rodeo, queda el tramo normal
+            total += km
             for d, k, seg in partes:
                 t = "d" if d else "p"; off += k if d else 0
                 if tramos and tramos[-1][0] == t and tramos[-1][1][-1] == seg[0]: tramos[-1][1] += seg[1:]
                 else: tramos.append([t, seg])
-            time.sleep(4); continue
-        leg = post("route", {"locations": [{"lat": x, "lon": y} for x, y in (a, b)], "costing": "motorcycle",
-                             "costing_options": {"motorcycle": opc}})["trip"]["legs"][0]
+            continue
         km = leg["summary"]["length"]; total += km
         if km > 4 * max(recta(a, b), 3): largos.append(f"{na}–{nb} {km:.0f} km")
         time.sleep(.6)

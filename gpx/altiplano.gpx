@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="rutas-vstrom-2027" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>Ruta del Altiplano: Porce – Santa Rosa de Osos (aproximada)</name><desc>Trazado aproximado sobre OpenStreetMap, sin probar en moto. </desc></metadata>
+<metadata><name>Ruta del Altiplano: Porce – Santa Rosa de Osos (aproximada)</name><desc>Trazado aproximado sobre OpenStreetMap, sin probar en moto. Sale casi todo por pavimento: falta definir por dónde va el destapado</desc></metadata>
 <wpt lat="6.55962" lon="-75.2057"><name>Puente Gabino</name></wpt>
 <wpt lat="6.60348" lon="-75.2482"><name>San Pablo</name></wpt>
 <wpt lat="6.64532" lon="-75.46146"><name>Santa Rosa de Osos</name></wpt>

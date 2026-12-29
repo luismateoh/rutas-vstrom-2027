@@ -177,7 +177,7 @@
 "km": 51,
 "off": 1,
 "ref": "",
-"aviso": ""
+"aviso": "Sale casi todo por pavimento: falta definir por dónde va el destapado"
 },
 {
 "id": "canon-del-cauca",
@@ -309,8 +309,8 @@
 "id": "lechera",
 "tipo": "OFF",
 "nombre": "Ruta Lechera: Ovejas – Riogrande – Don Matías",
-"km": 97,
-"off": 4,
+"km": 96,
+"off": 54,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-lechera-offroad-170680219",
 "aviso": ""
 },
@@ -318,8 +318,8 @@
 "id": "paramo",
 "tipo": "OFF",
 "nombre": "Ruta del Páramo: Liborina – San José – Entrerríos",
-"km": 101,
-"off": 45,
+"km": 109,
+"off": 68,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/liborina-a-entrerrios-off-road-77030801",
 "aviso": ""
 },
@@ -327,8 +327,8 @@
 "id": "nororiente",
 "tipo": "OFF",
 "nombre": "Ruta Nororiente: Cisneros – San Roque – San Rafael – Guatapé – Concepción",
-"km": 136,
-"off": 46,
+"km": 146,
+"off": 78,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/nort-oriente-antioquia-92499128",
 "aviso": ""
 },
@@ -345,8 +345,8 @@
 "id": "arrieros",
 "tipo": "OFF",
 "nombre": "Ruta de los Arrieros: Montebello – Abejorral – Sonsón – La Unión – El Carmen",
-"km": 175,
-"off": 72,
+"km": 185,
+"off": 90,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/montebello-abejorral-sonson-la-union-el-carmen-de-viboral-134158587",
 "aviso": ""
 },
@@ -364,7 +364,7 @@
 "tipo": "OFF",
 "nombre": "Ruta de los Canalones: San Antonio de Prado – Armenia – Titiribí – Bolombolo",
 "km": 105,
-"off": 31,
+"off": 62,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/san-antonio-de-prado-bolombolo-86837442",
 "aviso": ""
 },
@@ -372,8 +372,8 @@
 "id": "frio",
 "tipo": "OFF",
 "nombre": "Ruta del Frío: Bello – Entrerríos – San José de la Montaña",
-"km": 95,
-"off": 5,
+"km": 115,
+"off": 54,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/bello-entrerrios-san-jose-de-la-montana-43211834",
 "aviso": ""
 },
@@ -381,10 +381,10 @@
 "id": "abismos",
 "tipo": "OFF",
 "nombre": "Ruta de los Abismos: Sopetrán – Olaya – Liborina – Buriticá – Santa Fe",
-"km": 66,
-"off": 0,
+"km": 108,
+"off": 53,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-medellin-sopetran-olaya-liborina-buritica-santa-fe-de-antioquia-medellin-153032900",
-"aviso": "El cruce del Cauca entre Liborina y Buriticá no está en el mapa"
+"aviso": "El cruce del Cauca entre Liborina y Buriticá no está en el mapa. De Buriticá a Santa Fe el trazado da un rodeo por destapado"
 },
 {
 "id": "caracoli",
@@ -417,8 +417,8 @@
 "id": "volcanes",
 "tipo": "OFF",
 "nombre": "Ruta de los Volcanes: El Carmen – Mesopotamia – Abejorral",
-"km": 71,
-"off": 41,
+"km": 69,
+"off": 52,
 "ref": "https://www.youtube.com/watch?v=UM-nM7M4G4E",
 "aviso": ""
 },
@@ -426,8 +426,8 @@
 "id": "lechera-larga",
 "tipo": "OFF",
 "nombre": "Ruta Lechera Larga: Puente Gabino – San Pablo – Santa Rosa – Labores – San José – Liborina – Santa Fe",
-"km": 180,
-"off": 65,
+"km": 186,
+"off": 72,
 "ref": "https://www.youtube.com/watch?v=Fk2uFjQYPS0",
 "aviso": ""
 },
@@ -444,8 +444,8 @@
 "id": "frailejones",
 "tipo": "OFF",
 "nombre": "Ruta de los Frailejones: Copacabana – Riogrande – San Pedro – San Félix",
-"km": 107,
-"off": 0,
+"km": 96,
+"off": 55,
 "ref": "https://www.youtube.com/watch?v=08qeEa6lPmY",
 "aviso": "Falta la subida final al páramo de las Baldías"
 },
@@ -453,8 +453,8 @@
 "id": "naranja",
 "tipo": "OFF",
 "nombre": "Ruta de la Naranja: La Estrella – Piedra Verde – Fredonia – Puente Iglesias – La Pintada",
-"km": 83,
-"off": 10,
+"km": 84,
+"off": 9,
 "ref": "https://www.youtube.com/watch?v=vXT-Up2vAMA",
 "aviso": "Comprobar Puente Iglesias – La Pintada: el video va por destapado junto al Cauca."
 },
@@ -472,7 +472,7 @@
 "tipo": "OFF",
 "nombre": "Ruta del Mango: El Retiro – La Luz – Versalles – Fredonia – Puente Iglesias – Jericó",
 "km": 104,
-"off": 38,
+"off": 39,
 "ref": "https://www.youtube.com/watch?v=BanP1PPPzl4",
 "aviso": ""
 },
@@ -489,8 +489,8 @@
 "id": "pescado-laureles",
 "tipo": "OFF",
 "nombre": "Ruta del Café de Altura: Sopetrán – Puente de Occidente – El Pescado – Laureles – Caicedo – Anzá",
-"km": 109,
-"off": 27,
+"km": 110,
+"off": 38,
 "ref": "https://www.youtube.com/watch?v=ZXotnYw_zdc",
 "aviso": "La vía de Laureles a Caicedo no está en el mapa"
 },
@@ -498,8 +498,8 @@
 "id": "altamira-urrao",
 "tipo": "OFF",
 "nombre": "Ruta de Altamira: Anzá – Altamira – Urrao – Caicedo",
-"km": 108,
-"off": 54,
+"km": 111,
+"off": 52,
 "ref": "https://www.youtube.com/watch?v=kEOFpHYdOz8",
 "aviso": ""
 },
@@ -525,8 +525,8 @@
 "id": "taparto",
 "tipo": "MIXTA",
 "nombre": "Chorros de Tapartó: Andes – Tapartó – La Rochela",
-"km": 30,
-"off": 0,
+"km": 29,
+"off": 1,
 "ref": "https://www.youtube.com/watch?v=cDVcBarp3E0",
 "aviso": ""
 },
