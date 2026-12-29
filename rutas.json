@@ -1,0 +1,1376 @@
+{
+ "lugares": {
+  "Medellín": [
+   6.2476,
+   -75.5699
+  ],
+  "Coveñas": [
+   9.40175,
+   -75.6787
+  ],
+  "Parque del Chicamocha": [
+   6.78924,
+   -73.0038
+  ],
+  "Desierto de la Tatacoa": [
+   3.2536,
+   -75.1467
+  ],
+  "Mompox": [
+   9.24148,
+   -74.4251
+  ],
+  "Andes": [
+   5.65561,
+   -75.8776
+  ],
+  "Jardín": [
+   5.59905,
+   -75.8191
+  ],
+  "Guatapé": [
+   6.23422,
+   -75.16175
+  ],
+  "San Rafael": [
+   6.29549,
+   -75.02801
+  ],
+  "Cisneros": [
+   6.5378,
+   -75.0886
+  ],
+  "San José del Nus": [
+   6.49636,
+   -74.83083
+  ],
+  "Caracolí": [
+   6.40927,
+   -74.75669
+  ],
+  "Barbosa": [
+   6.43701,
+   -75.3313
+  ],
+  "Concepción": [
+   6.39532,
+   -75.25932
+  ],
+  "Alejandría": [
+   6.37692,
+   -75.14116
+  ],
+  "Puente Gabino": [
+   6.55962,
+   -75.2057
+  ],
+  "Santa Fe de Antioquia": [
+   6.5564,
+   -75.828
+  ],
+  "Santo Domingo": [
+   6.47122,
+   -75.16437
+  ],
+  "San Vicente": [
+   6.28268,
+   -75.33182
+  ],
+  "Guarne": [
+   6.28001,
+   -75.4426
+  ],
+  "Yolombó": [
+   6.59811,
+   -75.0108
+  ],
+  "Yalí": [
+   6.67542,
+   -74.8422
+  ],
+  "Maceo": [
+   6.5535,
+   -74.7877
+  ],
+  "San Roque": [
+   6.48511,
+   -75.0195
+  ],
+  "Granada": [
+   6.1443,
+   -75.18441
+  ],
+  "Santa Ana": [
+   6.07315,
+   -75.1015
+  ],
+  "Cocorná": [
+   6.05801,
+   -75.18591
+  ],
+  "La Unión": [
+   5.97377,
+   -75.3613
+  ],
+  "La Ceja": [
+   6.03095,
+   -75.43162
+  ],
+  "El Retiro": [
+   6.05727,
+   -75.50261
+  ],
+  "La Luz": [
+   5.99253,
+   -75.5192
+  ],
+  "Versalles": [
+   5.96579,
+   -75.59001
+  ],
+  "Salento": [
+   4.6373,
+   -75.5697
+  ],
+  "Toche": [
+   4.52011,
+   -75.4091
+  ],
+  "Volcán Machín": [
+   4.48694,
+   -75.3888
+  ],
+  "Cajamarca": [
+   4.44196,
+   -75.4268
+  ],
+  "Urrao": [
+   6.31687,
+   -76.1345
+  ],
+  "El Carmen de Atrato": [
+   5.89926,
+   -76.1424
+  ],
+  "Ciudad Bolívar": [
+   5.85003,
+   -76.0208
+  ],
+  "El Peñón (Santander)": [
+   6.05575,
+   -73.8149
+  ],
+  "San Pablo": [
+   6.60348,
+   -75.2482
+  ],
+  "Santa Rosa de Osos": [
+   6.64532,
+   -75.46146
+  ],
+  "Liborina": [
+   6.67813,
+   -75.8112
+  ],
+  "Buriticá": [
+   6.71985,
+   -75.9068
+  ],
+  "Peque": [
+   7.02164,
+   -75.9095
+  ],
+  "Uramita": [
+   6.8993,
+   -76.1742
+  ],
+  "Cañasgordas": [
+   6.75198,
+   -76.0261
+  ],
+  "Giraldo": [
+   6.68045,
+   -75.9533
+  ],
+  "Vegachí": [
+   6.77159,
+   -74.7973
+  ],
+  "Remedios": [
+   7.02853,
+   -74.6951
+  ],
+  "Segovia": [
+   7.08167,
+   -74.7009
+  ],
+  "Gómez Plata": [
+   6.68152,
+   -75.2194
+  ],
+  "Puente Acacias": [
+   6.86115,
+   -75.1817
+  ],
+  "Guadalupe": [
+   6.81499,
+   -75.2403
+  ],
+  "Angostura": [
+   6.88581,
+   -75.3349
+  ],
+  "Belmira": [
+   6.60678,
+   -75.66746
+  ],
+  "Horizontes": [
+   6.59829,
+   -75.73972
+  ],
+  "Sopetrán": [
+   6.50096,
+   -75.7425
+  ],
+  "Angelópolis": [
+   6.11154,
+   -75.71028
+  ],
+  "Amagá": [
+   6.0407,
+   -75.70307
+  ],
+  "Titiribí": [
+   6.06338,
+   -75.79373
+  ],
+  "Armenia": [
+   6.15618,
+   -75.78705
+  ],
+  "Río Claro": [
+   5.88966,
+   -74.8549
+  ],
+  "Doradal": [
+   5.902,
+   -74.736
+  ],
+  "La Danta": [
+   5.83374,
+   -74.82327
+  ],
+  "Riosucio": [
+   5.42095,
+   -75.70306
+  ],
+  "Heliconia": [
+   6.20764,
+   -75.73397
+  ],
+  "Sevilla": [
+   6.32316,
+   -75.81392
+  ],
+  "Ebéjico": [
+   6.32653,
+   -75.7685
+  ],
+  "Salto del Buey": [
+   5.93321,
+   -75.4456
+  ],
+  "Caicedo": [
+   6.40595,
+   -75.9825
+  ],
+  "Pailanía": [
+   5.97393,
+   -75.1042
+  ],
+  "Támesis": [
+   5.66532,
+   -75.71397
+  ],
+  "Caramanta": [
+   5.5487,
+   -75.6444
+  ],
+  "Valparaíso": [
+   5.61538,
+   -75.6247
+  ],
+  "Riogrande": [
+   6.516,
+   -75.4561
+  ],
+  "San Pedro": [
+   6.46181,
+   -75.556
+  ],
+  "San Félix": [
+   6.33965,
+   -75.6079
+  ],
+  "Ovejas": [
+   6.39549,
+   -75.6465
+  ],
+  "Don Matías": [
+   6.4853,
+   -75.3945
+  ],
+  "Girardota": [
+   6.377,
+   -75.446
+  ],
+  "San José de la Montaña": [
+   6.81693,
+   -75.67561
+  ],
+  "Labores": [
+   6.70937,
+   -75.6123
+  ],
+  "Entrerríos": [
+   6.56738,
+   -75.517
+  ],
+  "Montebello": [
+   5.94586,
+   -75.52468
+  ],
+  "Abejorral": [
+   5.79143,
+   -75.42704
+  ],
+  "Sonsón": [
+   5.71067,
+   -75.31035
+  ],
+  "Mesopotamia": [
+   5.88449,
+   -75.31579
+  ],
+  "El Carmen de Viboral": [
+   6.0828,
+   -75.334
+  ],
+  "La Pintada": [
+   5.74664,
+   -75.6054
+  ],
+  "San Antonio de Prado": [
+   6.18483,
+   -75.6565
+  ],
+  "Bolombolo": [
+   5.97054,
+   -75.8372
+  ],
+  "Bello": [
+   6.33499,
+   -75.5582
+  ],
+  "Olaya": [
+   6.62817,
+   -75.8123
+  ],
+  "Puente Peláez": [
+   6.02703,
+   -75.5015
+  ],
+  "La Chapa": [
+   6.05107,
+   -75.3166
+  ],
+  "Copacabana": [
+   6.3461,
+   -75.508
+  ],
+  "El Limonar": [
+   6.39,
+   -75.486
+  ],
+  "El Rosario": [
+   6.29293,
+   -75.13901
+  ],
+  "La Madera": [
+   6.01914,
+   -75.3347
+  ],
+  "Por veredas 1": [
+   5.927,
+   -75.3452
+  ],
+  "Por veredas 2": [
+   5.9145,
+   -75.3371
+  ],
+  "Puente Tasajo": [
+   5.78108,
+   -75.30695
+  ],
+  "Tasajo": [
+   5.76159,
+   -75.28688
+  ],
+  "Bajada a Sabaletas": [
+   5.966,
+   -75.555
+  ],
+  "Sabaletas": [
+   5.91722,
+   -75.5464
+  ],
+  "Santa Bárbara": [
+   5.87437,
+   -75.5679
+  ],
+  "El Cairo": [
+   5.86648,
+   -75.5464
+  ],
+  "Cerro San Vicente": [
+   5.84531,
+   -75.49
+  ],
+  "Cristales": [
+   6.48394,
+   -74.91775
+  ],
+  "San Carlos": [
+   6.1868,
+   -74.9946
+  ],
+  "Puente de Occidente": [
+   6.57795,
+   -75.7982
+  ],
+  "La Estrella": [
+   6.1577,
+   -75.6433
+  ],
+  "Piedra Verde": [
+   5.97455,
+   -75.644
+  ],
+  "Fredonia": [
+   5.92706,
+   -75.6718
+  ],
+  "Murrapal": [
+   5.90383,
+   -75.691
+  ],
+  "Puente Iglesias": [
+   5.83167,
+   -75.7084
+  ],
+  "Llanadas": [
+   6.61265,
+   -75.7645
+  ],
+  "Jericó": [
+   5.79146,
+   -75.7862
+  ],
+  "Palermo": [
+   5.73295,
+   -75.6954
+  ],
+  "Palocabildo": [
+   5.77022,
+   -75.7371
+  ],
+  "Buenos Aires": [
+   5.68315,
+   -75.8352
+  ],
+  "El Pescado": [
+   6.49548,
+   -75.9103
+  ],
+  "Laureles": [
+   6.48759,
+   -75.9483
+  ],
+  "Bajada a Anzá 1": [
+   6.382,
+   -75.946
+  ],
+  "Bajada a Anzá 2": [
+   6.35,
+   -75.904
+  ],
+  "Anzá": [
+   6.30345,
+   -75.854
+  ],
+  "Altamira": [
+   6.21898,
+   -75.9487
+  ],
+  "El Jordán": [
+   6.25326,
+   -74.8275
+  ],
+  "Narices": [
+   6.21796,
+   -74.763
+  ],
+  "Puerto Nare": [
+   6.18766,
+   -74.5828
+  ],
+  "Aguadas": [
+   5.61311,
+   -75.4575
+  ],
+  "Arma": [
+   5.61523,
+   -75.5401
+  ],
+  "Pantanillo": [
+   5.73095,
+   -75.4922
+  ],
+  "Tapartó": [
+   5.68444,
+   -75.9321
+  ],
+  "La Rochela": [
+   5.68769,
+   -75.9911
+  ]
+ },
+ "rutas": {
+  "covenas": {
+   "fila": 2,
+   "tipo": "ON",
+   "nombre": "Coveñas",
+   "puntos": [
+    "Medellín",
+    "Coveñas"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "chicamocha": {
+   "fila": 3,
+   "tipo": "ON",
+   "nombre": "Cañón del Chicamocha",
+   "puntos": [
+    "Medellín",
+    "Parque del Chicamocha"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "tatacoa": {
+   "fila": 4,
+   "tipo": "ON",
+   "nombre": "Desierto de la Tatacoa",
+   "puntos": [
+    "Medellín",
+    "Desierto de la Tatacoa"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "mompox": {
+   "fila": 5,
+   "tipo": "ON",
+   "nombre": "Mompox",
+   "puntos": [
+    "Medellín",
+    "Mompox"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "jardin-andes": {
+   "fila": 6,
+   "tipo": "ON",
+   "nombre": "Jardín – Andes",
+   "puntos": [
+    "Medellín",
+    "Andes",
+    "Jardín"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "san-rafael": {
+   "fila": 7,
+   "tipo": "ON",
+   "nombre": "San Rafael",
+   "puntos": [
+    "Medellín",
+    "Guatapé",
+    "San Rafael"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "caracoli-rafting": {
+   "fila": 8,
+   "tipo": "ON",
+   "nombre": "Caracolí + body rafting",
+   "puntos": [
+    "Medellín",
+    "Cisneros",
+    "San José del Nus",
+    "Caracolí"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "alejandria-concepcion": {
+   "fila": 9,
+   "tipo": "ON",
+   "nombre": "Alejandría + Concepción",
+   "puntos": [
+    "Medellín",
+    "Barbosa",
+    "Concepción",
+    "Alejandría"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "dia-de-sol-porce": {
+   "fila": 10,
+   "tipo": "ON",
+   "nombre": "Día de sol: Porce",
+   "puntos": [
+    "Medellín",
+    "Puente Gabino"
+   ],
+   "ref": "",
+   "aviso": "El sitio exacto está por definir; se trazó hasta Porce"
+  },
+  "dia-de-sol-occidente": {
+   "fila": 11,
+   "tipo": "ON",
+   "nombre": "Día de sol en Occidente",
+   "puntos": [
+    "Medellín",
+    "Santa Fe de Antioquia"
+   ],
+   "ref": "",
+   "aviso": "El sitio exacto está por definir; se trazó hasta Santa Fe"
+  },
+  "barbosa-guarne": {
+   "fila": 12,
+   "tipo": "MIXTA",
+   "nombre": "Barbosa – Santo Domingo – Alejandría – Concepción – San Vicente – Guarne",
+   "puntos": [
+    "Barbosa",
+    "Santo Domingo",
+    "Alejandría",
+    "Concepción",
+    "San Vicente",
+    "Guarne"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/molino-viejo-santo-domingo-alejandria-concepcion-barbosa-san-cristobal-32748912",
+   "aviso": "",
+   "destapado": true
+  },
+  "nordeste-mixta": {
+   "fila": 13,
+   "tipo": "MIXTA",
+   "nombre": "Cisneros – Yolombó – Yalí – Maceo – San Roque – Santo Domingo",
+   "puntos": [
+    "Cisneros",
+    "Yolombó",
+    "Yalí",
+    "Maceo",
+    "San Roque",
+    "Santo Domingo"
+   ],
+   "ref": "",
+   "aviso": "",
+   "destapado": true
+  },
+  "embalses": {
+   "fila": 14,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Embalses: Guatapé – El Rosario – San Rafael – San Roque – Santo Domingo – Porce",
+   "puntos": [
+    "Guatapé",
+    "El Rosario",
+    "San Rafael",
+    "San Roque",
+    "Santo Domingo",
+    "Puente Gabino"
+   ],
+   "ref": "https://www.youtube.com/watch?v=a3W1hDEi4U8",
+   "aviso": "El video de referencia entra por Alejandría",
+   "destapado": true
+  },
+  "charcos": {
+   "fila": 15,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Charcos: Granada – Santa Ana – Cocorná",
+   "puntos": [
+    "Granada",
+    "Santa Ana",
+    "Cocorná"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/guatape-santa-ana-cocorna-57991920",
+   "aviso": ""
+  },
+  "ruta-del-maiz": {
+   "fila": 16,
+   "tipo": "OFF",
+   "nombre": "Ruta del Maíz: El Carmen de Viboral – La Madera – La Unión – Mesopotamia – Sonsón",
+   "puntos": [
+    "El Carmen de Viboral",
+    "La Madera",
+    "La Unión",
+    "Por veredas 1",
+    "Por veredas 2",
+    "Mesopotamia",
+    "Puente Tasajo",
+    "Tasajo",
+    "Sonsón"
+   ],
+   "ref": "https://www.youtube.com/watch?v=Qubr6fYDPgc",
+   "aviso": "Mesopotamia – Puente Tasajo sale por pavimento: falta la trocha del video.",
+   "destapado": true
+  },
+  "la-luz": {
+   "fila": 17,
+   "tipo": "OFF",
+   "nombre": "Ruta de La Luz: La Unión – La Ceja – El Retiro – Versalles",
+   "puntos": [
+    "La Unión",
+    "La Ceja",
+    "El Retiro",
+    "La Luz",
+    "Versalles"
+   ],
+   "ref": "https://www.youtube.com/watch?v=Yy5bymOkdqE",
+   "aviso": "",
+   "destapado": true
+  },
+  "palma-de-cera": {
+   "fila": 18,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Palma de Cera: Salento – Toche – Volcán Machín",
+   "puntos": [
+    "Salento",
+    "Toche",
+    "Volcán Machín",
+    "Cajamarca"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "farallones": {
+   "fila": 19,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Farallones: Urrao – Carmen de Atrato – Ciudad Bolívar",
+   "puntos": [
+    "Urrao",
+    "El Carmen de Atrato",
+    "Ciudad Bolívar"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/jerico-parque-de-ciudad-bolivar-el-carmen-de-atrato-172352392",
+   "aviso": "",
+   "destapado": true
+  },
+  "pandora": {
+   "fila": 20,
+   "tipo": "OFF",
+   "nombre": "La Pandora",
+   "puntos": [
+    "Medellín",
+    "El Peñón (Santander)"
+   ],
+   "ref": "https://www.youtube.com/watch?v=v1ZuJHJ4kXs",
+   "aviso": "Falta confirmar que sea el Bosque de Pandora; se trazó hasta El Peñón, Santander"
+  },
+  "altiplano": {
+   "fila": 21,
+   "tipo": "OFF",
+   "nombre": "Ruta del Altiplano: Porce – Santa Rosa de Osos",
+   "puntos": [
+    "Puente Gabino",
+    "San Pablo",
+    "Santa Rosa de Osos"
+   ],
+   "ref": "",
+   "aviso": "",
+   "destapado": true
+  },
+  "canon-del-cauca": {
+   "fila": 22,
+   "tipo": "OFF",
+   "nombre": "Ruta del Cañón del Cauca: Liborina – Peque – Giraldo – Santa Fe",
+   "puntos": [
+    "Liborina",
+    "Santa Fe de Antioquia",
+    "Buriticá",
+    "Peque",
+    "Uramita",
+    "Cañasgordas",
+    "Giraldo",
+    "Santa Fe de Antioquia"
+   ],
+   "ref": "",
+   "aviso": "El paso directo de Liborina a Buriticá está sin confirmar; se trazó por Santa Fe"
+  },
+  "oro": {
+   "fila": 23,
+   "tipo": "OFF",
+   "nombre": "Ruta del Oro: Nordeste",
+   "puntos": [
+    "Cisneros",
+    "Yolombó",
+    "Yalí",
+    "Vegachí",
+    "Remedios",
+    "Segovia",
+    "Remedios",
+    "Maceo",
+    "Cisneros"
+   ],
+   "ref": "",
+   "aviso": "Falta definir el recorrido; se trazó como referencia el Nordeste de octubre de 2026"
+  },
+  "padre-marianito": {
+   "fila": 24,
+   "tipo": "OFF",
+   "nombre": "Ruta del Padre Marianito: Puente Acacias – Guadalupe – Angostura",
+   "puntos": [
+    "Gómez Plata",
+    "Puente Acacias",
+    "Guadalupe",
+    "Angostura"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "velo-de-novia": {
+   "fila": 25,
+   "tipo": "OFF",
+   "nombre": "Ruta Velo de Novia: Santo Domingo – Alejandría – Guatapé",
+   "puntos": [
+    "Santo Domingo",
+    "Alejandría",
+    "Guatapé"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "horizontes": {
+   "fila": 26,
+   "tipo": "OFF",
+   "nombre": "Ruta de Horizontes: Belmira – Horizontes – Sopetrán",
+   "puntos": [
+    "Belmira",
+    "Horizontes",
+    "Sopetrán"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/belmira-horizontes-sopetran-56759436",
+   "aviso": ""
+  },
+  "mantequilla": {
+   "fila": 27,
+   "tipo": "OFF",
+   "nombre": "Ruta Mantequilla: Angelópolis – Amagá – Titiribí – Armenia",
+   "puntos": [
+    "Angelópolis",
+    "Amagá",
+    "Titiribí",
+    "Armenia"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/armenia-mantequilla-titiribi-46047470",
+   "aviso": "",
+   "destapado": true
+  },
+  "marmol": {
+   "fila": 28,
+   "tipo": "OFF",
+   "nombre": "Ruta del Mármol: Río Claro – La Danta",
+   "puntos": [
+    "Río Claro",
+    "Doradal",
+    "La Danta"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-motociclismo/rio-claro-la-hermosa-la-danta-sonson-123090888",
+   "aviso": ""
+  },
+  "ventanas": {
+   "fila": 29,
+   "tipo": "OFF",
+   "nombre": "Ruta de las Ventanas: Jardín – Riosucio",
+   "puntos": [
+    "Jardín",
+    "Riosucio"
+   ],
+   "ref": "",
+   "aviso": ""
+  },
+  "sal": {
+   "fila": 30,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Sal: Heliconia – Sevilla – Ebéjico",
+   "puntos": [
+    "Heliconia",
+    "Sevilla",
+    "Ebéjico"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/parque-de-heliconia-parque-ebejico-212076217",
+   "aviso": ""
+  },
+  "salto-del-buey": {
+   "fila": 31,
+   "tipo": "OFF",
+   "nombre": "Ruta del Salto del Buey: desde La Ceja",
+   "puntos": [
+    "La Ceja",
+    "Salto del Buey"
+   ],
+   "ref": "",
+   "aviso": "",
+   "destapado": true
+  },
+  "granadilla": {
+   "fila": 32,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Granadilla: Caicedo – Urrao",
+   "puntos": [
+    "Santa Fe de Antioquia",
+    "Caicedo",
+    "Urrao"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/urrao-caicedo-santa-fe-medellin-13509480",
+   "aviso": "",
+   "destapado": true
+  },
+  "melcocho": {
+   "fila": 33,
+   "tipo": "OFF",
+   "nombre": "Ruta del Melcocho: San Francisco – Pailanía",
+   "puntos": [
+    "Cocorná",
+    "Pailanía"
+   ],
+   "ref": "",
+   "aviso": "",
+   "destapado": true
+  },
+  "petroglifos": {
+   "fila": 34,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Petroglifos: Támesis – Caramanta – Valparaíso",
+   "puntos": [
+    "Támesis",
+    "Caramanta",
+    "Valparaíso"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/tamesis-caramanta-60124152",
+   "aviso": "",
+   "destapado": true
+  },
+  "piedra-bola": {
+   "fila": 35,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Piedra Bola: Porce – Santa Rosa – Riogrande – San Pedro",
+   "puntos": [
+    "Puente Gabino",
+    "San Pablo",
+    "Santa Rosa de Osos",
+    "Riogrande",
+    "San Pedro",
+    "San Félix"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-santa-rosa-san-pedro-medellin-70-off-paisajes-espectaculares-235843066",
+   "aviso": "",
+   "destapado": true
+  },
+  "lechera": {
+   "fila": 36,
+   "tipo": "OFF",
+   "nombre": "Ruta Lechera: Ovejas – Riogrande – Don Matías",
+   "puntos": [
+    "San Félix",
+    "Ovejas",
+    "San Pedro",
+    "Riogrande",
+    "Don Matías",
+    "Girardota"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-lechera-offroad-170680219",
+   "aviso": "",
+   "destapado": true
+  },
+  "paramo": {
+   "fila": 37,
+   "tipo": "OFF",
+   "nombre": "Ruta del Páramo: Liborina – San José – Entrerríos",
+   "puntos": [
+    "Liborina",
+    "San José de la Montaña",
+    "Labores",
+    "Entrerríos"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/liborina-a-entrerrios-off-road-77030801",
+   "aviso": "",
+   "destapado": true
+  },
+  "nororiente": {
+   "fila": 38,
+   "tipo": "OFF",
+   "nombre": "Ruta Nororiente: Cisneros – San Roque – San Rafael – Guatapé – Concepción",
+   "puntos": [
+    "Cisneros",
+    "San Roque",
+    "San Rafael",
+    "Guatapé",
+    "Alejandría",
+    "Concepción"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/nort-oriente-antioquia-92499128",
+   "aviso": "",
+   "destapado": true
+  },
+  "cerro-san-vicente": {
+   "fila": 39,
+   "tipo": "OFF",
+   "nombre": "Ruta Cerro San Vicente: El Retiro – La Luz – Sabaletas – Santa Bárbara – El Cairo – Cerro San Vicente",
+   "puntos": [
+    "El Retiro",
+    "La Luz",
+    "Bajada a Sabaletas",
+    "Sabaletas",
+    "Santa Bárbara",
+    "El Cairo",
+    "Cerro San Vicente"
+   ],
+   "ref": "https://www.youtube.com/watch?v=wH-8bgYZme0",
+   "aviso": "Comprobar la subida al cerro."
+  },
+  "arrieros": {
+   "fila": 40,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Arrieros: Montebello – Abejorral – Sonsón – La Unión – El Carmen",
+   "puntos": [
+    "Montebello",
+    "Abejorral",
+    "Sonsón",
+    "Mesopotamia",
+    "La Unión",
+    "El Carmen de Viboral"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/montebello-abejorral-sonson-la-union-el-carmen-de-viboral-134158587",
+   "aviso": "",
+   "destapado": true
+  },
+  "colonos": {
+   "fila": 41,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Colonos: Mesopotamia – Abejorral – La Pintada",
+   "puntos": [
+    "Mesopotamia",
+    "Abejorral",
+    "La Pintada"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-mesopotamia-abejorral-la-pintada-medellin-58189850",
+   "aviso": ""
+  },
+  "canalones": {
+   "fila": 42,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Canalones: San Antonio de Prado – Armenia – Titiribí – Bolombolo",
+   "puntos": [
+    "San Antonio de Prado",
+    "Heliconia",
+    "Armenia",
+    "Titiribí",
+    "Bolombolo"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/san-antonio-de-prado-bolombolo-86837442",
+   "aviso": "",
+   "destapado": true
+  },
+  "frio": {
+   "fila": 43,
+   "tipo": "OFF",
+   "nombre": "Ruta del Frío: Bello – Entrerríos – San José de la Montaña",
+   "puntos": [
+    "Bello",
+    "San Pedro",
+    "Entrerríos",
+    "Labores",
+    "San José de la Montaña"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/bello-entrerrios-san-jose-de-la-montana-43211834",
+   "aviso": "",
+   "destapado": true
+  },
+  "abismos": {
+   "fila": 44,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Abismos: Sopetrán – Olaya – Liborina – Buriticá – Santa Fe",
+   "puntos": [
+    "Sopetrán",
+    "Olaya",
+    "Liborina",
+    "~Buriticá",
+    "Santa Fe de Antioquia"
+   ],
+   "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-medellin-sopetran-olaya-liborina-buritica-santa-fe-de-antioquia-medellin-153032900",
+   "aviso": "El cruce del Cauca entre Liborina y Buriticá no está en el mapa",
+   "destapado": true
+  },
+  "caracoli": {
+   "fila": 45,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Motorrodillos: Santo Domingo – San Roque – Cristales – San José del Nus – Caracolí",
+   "puntos": [
+    "Santo Domingo",
+    "San Roque",
+    "Cristales",
+    "San José del Nus",
+    "Caracolí"
+   ],
+   "ref": "https://www.youtube.com/watch?v=9YmiKfqKJTo",
+   "aviso": ""
+  },
+  "los-santos": {
+   "fila": 46,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Santos: Cocorná – Santa Ana – San Carlos – San Rafael",
+   "puntos": [
+    "Cocorná",
+    "Santa Ana",
+    "San Carlos",
+    "San Rafael"
+   ],
+   "ref": "https://www.youtube.com/watch?v=ZVRyLJIxfeM",
+   "aviso": ""
+  },
+  "papa": {
+   "fila": 47,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Papa: El Retiro – Montebello – Abejorral – Mesopotamia",
+   "puntos": [
+    "El Retiro",
+    "Puente Peláez",
+    "Montebello",
+    "Abejorral",
+    "Mesopotamia"
+   ],
+   "ref": "https://www.youtube.com/watch?v=CEjeH14GXqA",
+   "aviso": ""
+  },
+  "volcanes": {
+   "fila": 48,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Volcanes: El Carmen – Mesopotamia – Abejorral",
+   "puntos": [
+    "El Carmen de Viboral",
+    "La Chapa",
+    "Mesopotamia",
+    "Abejorral"
+   ],
+   "ref": "https://www.youtube.com/watch?v=UM-nM7M4G4E",
+   "aviso": "",
+   "destapado": true
+  },
+  "lechera-larga": {
+   "fila": 49,
+   "tipo": "OFF",
+   "nombre": "Ruta Lechera Larga: Puente Gabino – San Pablo – Santa Rosa – Labores – San José – Liborina – Santa Fe",
+   "puntos": [
+    "Puente Gabino",
+    "San Pablo",
+    "Santa Rosa de Osos",
+    "Labores",
+    "San José de la Montaña",
+    "Liborina",
+    "Puente de Occidente",
+    "Santa Fe de Antioquia"
+   ],
+   "ref": "https://www.youtube.com/watch?v=Fk2uFjQYPS0",
+   "aviso": "",
+   "destapado": true
+  },
+  "retiro-montebello": {
+   "fila": 50,
+   "tipo": "OFF",
+   "nombre": "Ruta de las Fincas Cafeteras: El Retiro – Puente Peláez – Montebello",
+   "puntos": [
+    "El Retiro",
+    "Puente Peláez",
+    "Montebello"
+   ],
+   "ref": "https://www.youtube.com/watch?v=l0d4QW3fRSM",
+   "aviso": ""
+  },
+  "frailejones": {
+   "fila": 51,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Frailejones: Copacabana – Riogrande – San Pedro – San Félix",
+   "puntos": [
+    "Copacabana",
+    "El Limonar",
+    "Riogrande",
+    "San Pedro",
+    "San Félix"
+   ],
+   "ref": "https://www.youtube.com/watch?v=08qeEa6lPmY",
+   "aviso": "Falta la subida final al páramo de las Baldías",
+   "destapado": true
+  },
+  "naranja": {
+   "fila": 52,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Naranja: La Estrella – Piedra Verde – Fredonia – Puente Iglesias – La Pintada",
+   "puntos": [
+    "La Estrella",
+    "Piedra Verde",
+    "Fredonia",
+    "Murrapal",
+    "Puente Iglesias",
+    "La Pintada"
+   ],
+   "ref": "https://www.youtube.com/watch?v=vXT-Up2vAMA",
+   "aviso": "Comprobar Puente Iglesias – La Pintada: el video va por destapado junto al Cauca.",
+   "destapado": true
+  },
+  "balcon-occidente": {
+   "fila": 53,
+   "tipo": "OFF",
+   "nombre": "Ruta Balcón de Occidente: Sopetrán – Llanadas – Horizontes – Belmira",
+   "puntos": [
+    "Sopetrán",
+    "Llanadas",
+    "Horizontes",
+    "Belmira"
+   ],
+   "ref": "https://www.youtube.com/watch?v=AJpSRkRbjHs",
+   "aviso": ""
+  },
+  "mango": {
+   "fila": 54,
+   "tipo": "OFF",
+   "nombre": "Ruta del Mango: El Retiro – La Luz – Versalles – Fredonia – Puente Iglesias – Jericó",
+   "puntos": [
+    "El Retiro",
+    "La Luz",
+    "Versalles",
+    "Fredonia",
+    "Puente Iglesias",
+    "Jericó"
+   ],
+   "ref": "https://www.youtube.com/watch?v=BanP1PPPzl4",
+   "aviso": "",
+   "destapado": true
+  },
+  "palermo-jardin": {
+   "fila": 55,
+   "tipo": "OFF",
+   "nombre": "Ruta del Cardamomo: Puente Iglesias – Palermo – Palocabildo – Buenos Aires – Jardín",
+   "puntos": [
+    "Puente Iglesias",
+    "Palermo",
+    "Palocabildo",
+    "Buenos Aires",
+    "Jardín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=ai8a0s3glI8",
+   "aviso": ""
+  },
+  "pescado-laureles": {
+   "fila": 56,
+   "tipo": "OFF",
+   "nombre": "Ruta del Café de Altura: Sopetrán – Puente de Occidente – El Pescado – Laureles – Caicedo – Anzá",
+   "puntos": [
+    "Sopetrán",
+    "Puente de Occidente",
+    "Santa Fe de Antioquia",
+    "El Pescado",
+    "Laureles",
+    "~Caicedo",
+    "Bajada a Anzá 1",
+    "Bajada a Anzá 2",
+    "Anzá"
+   ],
+   "ref": "https://www.youtube.com/watch?v=ZXotnYw_zdc",
+   "aviso": "La vía de Laureles a Caicedo no está en el mapa",
+   "destapado": true
+  },
+  "altamira-urrao": {
+   "fila": 57,
+   "tipo": "OFF",
+   "nombre": "Ruta de Altamira: Anzá – Altamira – Urrao – Caicedo",
+   "puntos": [
+    "Anzá",
+    "Altamira",
+    "Urrao",
+    "Caicedo"
+   ],
+   "ref": "https://www.youtube.com/watch?v=kEOFpHYdOz8",
+   "aviso": "",
+   "destapado": true
+  },
+  "puerto-nare": {
+   "fila": 58,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Puertos: San Rafael – San Carlos – El Jordán – Narices – Puerto Nare",
+   "puntos": [
+    "San Rafael",
+    "San Carlos",
+    "El Jordán",
+    "Narices",
+    "Puerto Nare"
+   ],
+   "ref": "https://www.youtube.com/watch?v=4038zQwThBI",
+   "aviso": ""
+  },
+  "aguadas-abejorral": {
+   "fila": 59,
+   "tipo": "OFF",
+   "nombre": "Ruta del Café: Aguadas – Arma – Pantanillo – Abejorral",
+   "puntos": [
+    "Aguadas",
+    "Arma",
+    "Pantanillo",
+    "Abejorral"
+   ],
+   "ref": "https://www.youtube.com/watch?v=n12ZLZmfHuY",
+   "aviso": ""
+  },
+  "taparto": {
+   "fila": 60,
+   "tipo": "MIXTA",
+   "nombre": "Chorros de Tapartó: Andes – Tapartó – La Rochela",
+   "puntos": [
+    "Andes",
+    "Tapartó",
+    "La Rochela"
+   ],
+   "ref": "https://www.youtube.com/watch?v=cDVcBarp3E0",
+   "aviso": "",
+   "destapado": true
+  },
+  "mata-tortugas": {
+   "fila": 61,
+   "tipo": "OFF",
+   "nombre": "La Mata Tortugas: Granada – Cocorná – El Carmen de Viboral",
+   "puntos": [
+    "Granada",
+    "Cocorná",
+    "~El Carmen de Viboral"
+   ],
+   "ref": "https://www.youtube.com/watch?v=b8gHfOCHcZE",
+   "aviso": "La trocha de Cocorná a El Carmen no está en el mapa"
+  }
+ }
+}

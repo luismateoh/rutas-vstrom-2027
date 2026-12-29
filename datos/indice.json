@@ -1,0 +1,542 @@
+[
+{
+"id": "covenas",
+"tipo": "ON",
+"nombre": "Coveñas",
+"km": 540,
+"off": 0,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "chicamocha",
+"tipo": "ON",
+"nombre": "Cañón del Chicamocha",
+"km": 428,
+"off": 0,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "tatacoa",
+"tipo": "ON",
+"nombre": "Desierto de la Tatacoa",
+"km": 654,
+"off": 0,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "mompox",
+"tipo": "ON",
+"nombre": "Mompox",
+"km": 640,
+"off": 0,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "jardin-andes",
+"tipo": "ON",
+"nombre": "Jardín – Andes",
+"km": 128,
+"off": 0,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "san-rafael",
+"tipo": "ON",
+"nombre": "San Rafael",
+"km": 110,
+"off": 0,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "caracoli-rafting",
+"tipo": "ON",
+"nombre": "Caracolí + body rafting",
+"km": 132,
+"off": 0,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "alejandria-concepcion",
+"tipo": "ON",
+"nombre": "Alejandría + Concepción",
+"km": 79,
+"off": 22,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "dia-de-sol-porce",
+"tipo": "ON",
+"nombre": "Día de sol: Porce",
+"km": 62,
+"off": 0,
+"ref": "",
+"aviso": "El sitio exacto está por definir; se trazó hasta Porce"
+},
+{
+"id": "dia-de-sol-occidente",
+"tipo": "ON",
+"nombre": "Día de sol en Occidente",
+"km": 57,
+"off": 0,
+"ref": "",
+"aviso": "El sitio exacto está por definir; se trazó hasta Santa Fe"
+},
+{
+"id": "barbosa-guarne",
+"tipo": "MIXTA",
+"nombre": "Barbosa – Santo Domingo – Alejandría – Concepción – San Vicente – Guarne",
+"km": 125,
+"off": 56,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/molino-viejo-santo-domingo-alejandria-concepcion-barbosa-san-cristobal-32748912",
+"aviso": ""
+},
+{
+"id": "nordeste-mixta",
+"tipo": "MIXTA",
+"nombre": "Cisneros – Yolombó – Yalí – Maceo – San Roque – Santo Domingo",
+"km": 169,
+"off": 81,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "embalses",
+"tipo": "OFF",
+"nombre": "Ruta de los Embalses: Guatapé – El Rosario – San Rafael – San Roque – Santo Domingo – Porce",
+"km": 122,
+"off": 48,
+"ref": "https://www.youtube.com/watch?v=a3W1hDEi4U8",
+"aviso": "El video de referencia entra por Alejandría"
+},
+{
+"id": "charcos",
+"tipo": "OFF",
+"nombre": "Ruta de los Charcos: Granada – Santa Ana – Cocorná",
+"km": 48,
+"off": 29,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/guatape-santa-ana-cocorna-57991920",
+"aviso": ""
+},
+{
+"id": "ruta-del-maiz",
+"tipo": "OFF",
+"nombre": "Ruta del Maíz: El Carmen de Viboral – La Madera – La Unión – Mesopotamia – Sonsón",
+"km": 79,
+"off": 26,
+"ref": "https://www.youtube.com/watch?v=Qubr6fYDPgc",
+"aviso": "Mesopotamia – Puente Tasajo sale por pavimento: falta la trocha del video."
+},
+{
+"id": "la-luz",
+"tipo": "OFF",
+"nombre": "Ruta de La Luz: La Unión – La Ceja – El Retiro – Versalles",
+"km": 60,
+"off": 31,
+"ref": "https://www.youtube.com/watch?v=Yy5bymOkdqE",
+"aviso": ""
+},
+{
+"id": "palma-de-cera",
+"tipo": "OFF",
+"nombre": "Ruta de la Palma de Cera: Salento – Toche – Volcán Machín",
+"km": 84,
+"off": 78,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "farallones",
+"tipo": "OFF",
+"nombre": "Ruta de los Farallones: Urrao – Carmen de Atrato – Ciudad Bolívar",
+"km": 95,
+"off": 57,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/jerico-parque-de-ciudad-bolivar-el-carmen-de-atrato-172352392",
+"aviso": ""
+},
+{
+"id": "pandora",
+"tipo": "OFF",
+"nombre": "La Pandora",
+"km": 343,
+"off": 0,
+"ref": "https://www.youtube.com/watch?v=v1ZuJHJ4kXs",
+"aviso": "Falta confirmar que sea el Bosque de Pandora; se trazó hasta El Peñón, Santander"
+},
+{
+"id": "altiplano",
+"tipo": "OFF",
+"nombre": "Ruta del Altiplano: Porce – Santa Rosa de Osos",
+"km": 51,
+"off": 1,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "canon-del-cauca",
+"tipo": "OFF",
+"nombre": "Ruta del Cañón del Cauca: Liborina – Peque – Giraldo – Santa Fe",
+"km": 336,
+"off": 95,
+"ref": "",
+"aviso": "El paso directo de Liborina a Buriticá está sin confirmar; se trazó por Santa Fe"
+},
+{
+"id": "oro",
+"tipo": "OFF",
+"nombre": "Ruta del Oro: Nordeste",
+"km": 264,
+"off": 19,
+"ref": "",
+"aviso": "Falta definir el recorrido; se trazó como referencia el Nordeste de octubre de 2026"
+},
+{
+"id": "padre-marianito",
+"tipo": "OFF",
+"nombre": "Ruta del Padre Marianito: Puente Acacias – Guadalupe – Angostura",
+"km": 88,
+"off": 59,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "velo-de-novia",
+"tipo": "OFF",
+"nombre": "Ruta Velo de Novia: Santo Domingo – Alejandría – Guatapé",
+"km": 47,
+"off": 35,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "horizontes",
+"tipo": "OFF",
+"nombre": "Ruta de Horizontes: Belmira – Horizontes – Sopetrán",
+"km": 46,
+"off": 43,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/belmira-horizontes-sopetran-56759436",
+"aviso": ""
+},
+{
+"id": "mantequilla",
+"tipo": "OFF",
+"nombre": "Ruta Mantequilla: Angelópolis – Amagá – Titiribí – Armenia",
+"km": 62,
+"off": 35,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/armenia-mantequilla-titiribi-46047470",
+"aviso": ""
+},
+{
+"id": "marmol",
+"tipo": "OFF",
+"nombre": "Ruta del Mármol: Río Claro – La Danta",
+"km": 43,
+"off": 12,
+"ref": "https://es.wikiloc.com/rutas-motociclismo/rio-claro-la-hermosa-la-danta-sonson-123090888",
+"aviso": ""
+},
+{
+"id": "ventanas",
+"tipo": "OFF",
+"nombre": "Ruta de las Ventanas: Jardín – Riosucio",
+"km": 53,
+"off": 37,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "sal",
+"tipo": "OFF",
+"nombre": "Ruta de la Sal: Heliconia – Sevilla – Ebéjico",
+"km": 48,
+"off": 44,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/parque-de-heliconia-parque-ebejico-212076217",
+"aviso": ""
+},
+{
+"id": "salto-del-buey",
+"tipo": "OFF",
+"nombre": "Ruta del Salto del Buey: desde La Ceja",
+"km": 17,
+"off": 6,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "granadilla",
+"tipo": "OFF",
+"nombre": "Ruta de la Granadilla: Caicedo – Urrao",
+"km": 91,
+"off": 54,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/urrao-caicedo-santa-fe-medellin-13509480",
+"aviso": ""
+},
+{
+"id": "melcocho",
+"tipo": "OFF",
+"nombre": "Ruta del Melcocho: San Francisco – Pailanía",
+"km": 22,
+"off": 8,
+"ref": "",
+"aviso": ""
+},
+{
+"id": "petroglifos",
+"tipo": "OFF",
+"nombre": "Ruta de los Petroglifos: Támesis – Caramanta – Valparaíso",
+"km": 70,
+"off": 29,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/tamesis-caramanta-60124152",
+"aviso": ""
+},
+{
+"id": "piedra-bola",
+"tipo": "OFF",
+"nombre": "Ruta de la Piedra Bola: Porce – Santa Rosa – Riogrande – San Pedro",
+"km": 128,
+"off": 35,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-santa-rosa-san-pedro-medellin-70-off-paisajes-espectaculares-235843066",
+"aviso": ""
+},
+{
+"id": "lechera",
+"tipo": "OFF",
+"nombre": "Ruta Lechera: Ovejas – Riogrande – Don Matías",
+"km": 97,
+"off": 4,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-lechera-offroad-170680219",
+"aviso": ""
+},
+{
+"id": "paramo",
+"tipo": "OFF",
+"nombre": "Ruta del Páramo: Liborina – San José – Entrerríos",
+"km": 101,
+"off": 45,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/liborina-a-entrerrios-off-road-77030801",
+"aviso": ""
+},
+{
+"id": "nororiente",
+"tipo": "OFF",
+"nombre": "Ruta Nororiente: Cisneros – San Roque – San Rafael – Guatapé – Concepción",
+"km": 136,
+"off": 46,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/nort-oriente-antioquia-92499128",
+"aviso": ""
+},
+{
+"id": "cerro-san-vicente",
+"tipo": "OFF",
+"nombre": "Ruta Cerro San Vicente: El Retiro – La Luz – Sabaletas – Santa Bárbara – El Cairo – Cerro San Vicente",
+"km": 96,
+"off": 68,
+"ref": "https://www.youtube.com/watch?v=wH-8bgYZme0",
+"aviso": "Comprobar la subida al cerro."
+},
+{
+"id": "arrieros",
+"tipo": "OFF",
+"nombre": "Ruta de los Arrieros: Montebello – Abejorral – Sonsón – La Unión – El Carmen",
+"km": 175,
+"off": 72,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/montebello-abejorral-sonson-la-union-el-carmen-de-viboral-134158587",
+"aviso": ""
+},
+{
+"id": "colonos",
+"tipo": "OFF",
+"nombre": "Ruta de los Colonos: Mesopotamia – Abejorral – La Pintada",
+"km": 89,
+"off": 58,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-mesopotamia-abejorral-la-pintada-medellin-58189850",
+"aviso": ""
+},
+{
+"id": "canalones",
+"tipo": "OFF",
+"nombre": "Ruta de los Canalones: San Antonio de Prado – Armenia – Titiribí – Bolombolo",
+"km": 105,
+"off": 31,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/san-antonio-de-prado-bolombolo-86837442",
+"aviso": ""
+},
+{
+"id": "frio",
+"tipo": "OFF",
+"nombre": "Ruta del Frío: Bello – Entrerríos – San José de la Montaña",
+"km": 95,
+"off": 5,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/bello-entrerrios-san-jose-de-la-montana-43211834",
+"aviso": ""
+},
+{
+"id": "abismos",
+"tipo": "OFF",
+"nombre": "Ruta de los Abismos: Sopetrán – Olaya – Liborina – Buriticá – Santa Fe",
+"km": 66,
+"off": 0,
+"ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-medellin-sopetran-olaya-liborina-buritica-santa-fe-de-antioquia-medellin-153032900",
+"aviso": "El cruce del Cauca entre Liborina y Buriticá no está en el mapa"
+},
+{
+"id": "caracoli",
+"tipo": "OFF",
+"nombre": "Ruta de los Motorrodillos: Santo Domingo – San Roque – Cristales – San José del Nus – Caracolí",
+"km": 70,
+"off": 45,
+"ref": "https://www.youtube.com/watch?v=9YmiKfqKJTo",
+"aviso": ""
+},
+{
+"id": "los-santos",
+"tipo": "OFF",
+"nombre": "Ruta de los Santos: Cocorná – Santa Ana – San Carlos – San Rafael",
+"km": 75,
+"off": 47,
+"ref": "https://www.youtube.com/watch?v=ZVRyLJIxfeM",
+"aviso": ""
+},
+{
+"id": "papa",
+"tipo": "OFF",
+"nombre": "Ruta de la Papa: El Retiro – Montebello – Abejorral – Mesopotamia",
+"km": 104,
+"off": 73,
+"ref": "https://www.youtube.com/watch?v=CEjeH14GXqA",
+"aviso": ""
+},
+{
+"id": "volcanes",
+"tipo": "OFF",
+"nombre": "Ruta de los Volcanes: El Carmen – Mesopotamia – Abejorral",
+"km": 71,
+"off": 41,
+"ref": "https://www.youtube.com/watch?v=UM-nM7M4G4E",
+"aviso": ""
+},
+{
+"id": "lechera-larga",
+"tipo": "OFF",
+"nombre": "Ruta Lechera Larga: Puente Gabino – San Pablo – Santa Rosa – Labores – San José – Liborina – Santa Fe",
+"km": 180,
+"off": 65,
+"ref": "https://www.youtube.com/watch?v=Fk2uFjQYPS0",
+"aviso": ""
+},
+{
+"id": "retiro-montebello",
+"tipo": "OFF",
+"nombre": "Ruta de las Fincas Cafeteras: El Retiro – Puente Peláez – Montebello",
+"km": 24,
+"off": 22,
+"ref": "https://www.youtube.com/watch?v=l0d4QW3fRSM",
+"aviso": ""
+},
+{
+"id": "frailejones",
+"tipo": "OFF",
+"nombre": "Ruta de los Frailejones: Copacabana – Riogrande – San Pedro – San Félix",
+"km": 107,
+"off": 0,
+"ref": "https://www.youtube.com/watch?v=08qeEa6lPmY",
+"aviso": "Falta la subida final al páramo de las Baldías"
+},
+{
+"id": "naranja",
+"tipo": "OFF",
+"nombre": "Ruta de la Naranja: La Estrella – Piedra Verde – Fredonia – Puente Iglesias – La Pintada",
+"km": 83,
+"off": 10,
+"ref": "https://www.youtube.com/watch?v=vXT-Up2vAMA",
+"aviso": "Comprobar Puente Iglesias – La Pintada: el video va por destapado junto al Cauca."
+},
+{
+"id": "balcon-occidente",
+"tipo": "OFF",
+"nombre": "Ruta Balcón de Occidente: Sopetrán – Llanadas – Horizontes – Belmira",
+"km": 49,
+"off": 38,
+"ref": "https://www.youtube.com/watch?v=AJpSRkRbjHs",
+"aviso": ""
+},
+{
+"id": "mango",
+"tipo": "OFF",
+"nombre": "Ruta del Mango: El Retiro – La Luz – Versalles – Fredonia – Puente Iglesias – Jericó",
+"km": 104,
+"off": 38,
+"ref": "https://www.youtube.com/watch?v=BanP1PPPzl4",
+"aviso": ""
+},
+{
+"id": "palermo-jardin",
+"tipo": "OFF",
+"nombre": "Ruta del Cardamomo: Puente Iglesias – Palermo – Palocabildo – Buenos Aires – Jardín",
+"km": 79,
+"off": 50,
+"ref": "https://www.youtube.com/watch?v=ai8a0s3glI8",
+"aviso": ""
+},
+{
+"id": "pescado-laureles",
+"tipo": "OFF",
+"nombre": "Ruta del Café de Altura: Sopetrán – Puente de Occidente – El Pescado – Laureles – Caicedo – Anzá",
+"km": 109,
+"off": 27,
+"ref": "https://www.youtube.com/watch?v=ZXotnYw_zdc",
+"aviso": "La vía de Laureles a Caicedo no está en el mapa"
+},
+{
+"id": "altamira-urrao",
+"tipo": "OFF",
+"nombre": "Ruta de Altamira: Anzá – Altamira – Urrao – Caicedo",
+"km": 108,
+"off": 54,
+"ref": "https://www.youtube.com/watch?v=kEOFpHYdOz8",
+"aviso": ""
+},
+{
+"id": "puerto-nare",
+"tipo": "OFF",
+"nombre": "Ruta de los Puertos: San Rafael – San Carlos – El Jordán – Narices – Puerto Nare",
+"km": 107,
+"off": 82,
+"ref": "https://www.youtube.com/watch?v=4038zQwThBI",
+"aviso": ""
+},
+{
+"id": "aguadas-abejorral",
+"tipo": "OFF",
+"nombre": "Ruta del Café: Aguadas – Arma – Pantanillo – Abejorral",
+"km": 66,
+"off": 42,
+"ref": "https://www.youtube.com/watch?v=n12ZLZmfHuY",
+"aviso": ""
+},
+{
+"id": "taparto",
+"tipo": "MIXTA",
+"nombre": "Chorros de Tapartó: Andes – Tapartó – La Rochela",
+"km": 30,
+"off": 0,
+"ref": "https://www.youtube.com/watch?v=cDVcBarp3E0",
+"aviso": ""
+},
+{
+"id": "mata-tortugas",
+"tipo": "OFF",
+"nombre": "La Mata Tortugas: Granada – Cocorná – El Carmen de Viboral",
+"km": 17,
+"off": 13,
+"ref": "https://www.youtube.com/watch?v=b8gHfOCHcZE",
+"aviso": "La trocha de Cocorná a El Carmen no está en el mapa"
+}
+]
