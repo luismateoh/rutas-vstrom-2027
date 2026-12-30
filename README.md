@@ -1,6 +1,6 @@
 # Rutas 2027
 
-Visor de rutas en moto: <https://luismateoh.github.io/rutas-vstrom-2027/>. Cada ruta abre directo con `?r=<id>`.
+App para el celular con las rutas en moto y el calendario (se puede instalar y abre sin señal): <https://luismateoh.github.io/rutas-vstrom-2027/>. Cada ruta abre directo con `?r=<id>`.
 
 Los trazados son aproximados: se calcularon sobre OpenStreetMap con Valhalla y BRouter y no se han probado en moto. Los kilómetros destapados salen de lo que diga el mapa.
 
@@ -10,3 +10,5 @@ Los trazados son aproximados: se calcularon sobre OpenStreetMap con Valhalla y B
 - Prueba local: `python3 -m http.server` y abrir `index.html`.
 
 Datos de vías © colaboradores de OpenStreetMap (ODbL). Mapa con [Leaflet](https://leafletjs.com) (BSD-2). Los enlaces a Wikiloc y YouTube son solo referencias; aquí no se copian sus tracks.
+
+Archivos de la app: `index.html`, `app.css`, `app.js`, `sw.js` (copia sin señal). `hoja.json` se genera desde la hoja del club con un publicador que vive en otro repositorio y deja por fuera los nombres; no se edita a mano. `fuentes.json` agrupa videos, tracks y relatos por ruta: si varias personas subieron la misma, va una sola ruta con todas sus fuentes.

@@ -2,105 +2,32 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Rutas 2027</title>
-<meta name="description" content="Trazados aproximados de rutas en moto por Antioquia y Colombia">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏍️</text></svg>">
-<link rel="stylesheet" href="leaflet/leaflet.css">
-<style>
-:root{--off:#e8590c;--pav:#1864ab;--x:#c2255c;--fondo:#fff;--txt:#1c1f23;--sua:#5c646d;--linea:#dfe3e7}
-*{box-sizing:border-box}
-body{margin:0;height:100dvh;display:flex;font:15px/1.4 system-ui,sans-serif;color:var(--txt)}
-#panel{width:350px;flex:none;display:flex;flex-direction:column;background:var(--fondo);border-right:1px solid var(--linea);min-height:0}
-#mapa{flex:1;min-width:0;min-height:0}
-header{padding:12px 14px;border-bottom:1px solid var(--linea)}
-h1{font-size:18px;margin:0 0 8px}h2{font-size:17px;line-height:1.25;margin:8px 0}
-#buscar{width:100%;font-size:16px;padding:8px 10px;border:1px solid #adb5bd;border-radius:8px}
-#filtros{display:flex;gap:6px;margin-top:8px}
-button,.boton{font:inherit;min-height:40px;padding:8px 12px;border:1px solid #adb5bd;border-radius:8px;background:#fff;color:var(--txt);cursor:pointer;text-decoration:none;display:inline-block}
-#filtros button{flex:1;padding:6px}
-button[aria-pressed=true],.boton.uno{background:var(--txt);color:#fff;border-color:var(--txt)}
-:focus-visible{outline:3px solid #4dabf7;outline-offset:1px}
-#lista{list-style:none;margin:0;padding:0;overflow:auto;flex:1}
-#lista a{display:block;padding:10px 14px;border-bottom:1px solid var(--linea);color:inherit;text-decoration:none}
-#lista a:hover{background:#f1f3f5}
-small{color:var(--sua);display:block;font-size:13px}
-#ficha{padding:12px 14px;overflow:auto}
-#ficha p{margin:8px 0}.aviso{background:#fff3bf;padding:8px 10px;border-radius:8px}
-.botones{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.ley span{display:inline-block;margin-right:12px;font-size:13px}.ley i{display:inline-block;width:22px;height:0;border-top:5px solid;vertical-align:middle;margin-right:5px}
-[hidden]{display:none!important}
-#yo{background:#fff;border:0;width:40px;height:40px;padding:0;font-size:20px;border-radius:4px}
-@media(max-width:700px){body{flex-direction:column-reverse}#panel{width:100%;height:46dvh;border:0;border-top:1px solid var(--linea)}#panel.con-ruta{height:auto;max-height:46dvh}}
-</style>
+<meta name="description" content="Rutas en moto por Antioquia y Colombia: mapa, destapado, dificultad y videos">
+<meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#121416" media="(prefers-color-scheme:dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="stylesheet" href="leaflet/leaflet.css"><link rel="stylesheet" href="app.css">
 </head>
 <body>
-<div id="panel">
-  <header id="cab"><h1>Rutas 2027</h1>
-    <input id="buscar" type="search" placeholder="Buscar ruta o pueblo" aria-label="Buscar ruta o pueblo">
-    <div id="filtros"><button aria-pressed="true" data-t="">Todas</button><button aria-pressed="false" data-t="ON">ON</button><button aria-pressed="false" data-t="MIXTA">Mixta</button><button aria-pressed="false" data-t="OFF">OFF</button></div>
-  </header>
-  <ul id="lista"></ul>
-  <section id="ficha" hidden></section>
-</div>
-<div id="mapa"></div>
-<script src="leaflet/leaflet.js"></script>
-<script>
-const $ = s => document.querySelector(s), nodo = (t, p = {}, ...h) => { const e = Object.assign(document.createElement(t), p); e.append(...h); return e };
-const COLOR = { p: '#1864ab', d: '#e8590c', x: '#c2255c' };
-const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© colaboradores de OpenStreetMap' });
-const topo = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', { maxZoom: 17, attribution: '© OpenStreetMap, SRTM · © OpenTopoMap (CC-BY-SA)' });
-const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, attribution: '© Esri, Maxar, Earthstar Geographics' });
-const mapa = L.map('mapa', { layers: [osm] }).setView([6.3, -75.5], 8);
-L.control.layers({ Mapa: osm, Relieve: topo, Satélite: sat }).addTo(mapa);
-L.control.scale({ imperial: false }).addTo(mapa);
-const capa = L.layerGroup().addTo(mapa);
-let indice = [], tipo = '', punto;
-
-const yo = L.control({ position: 'topleft' });
-yo.onAdd = () => { const b = nodo('button', { id: 'yo', title: 'Mi ubicación', textContent: '◎' }); b.setAttribute('aria-label', 'Mi ubicación'); L.DomEvent.disableClickPropagation(b); b.onclick = () => mapa.locate({ setView: true, maxZoom: 14 }); return nodo('div', { className: 'leaflet-bar' }, b) };
-yo.addTo(mapa);
-mapa.on('locationfound', e => { punto?.remove(); punto = L.circleMarker(e.latlng, { radius: 8, color: '#fff', weight: 3, fillColor: '#1c7ed6', fillOpacity: 1 }).addTo(mapa) });
-mapa.on('locationerror', () => L.popup().setLatLng(mapa.getCenter()).setContent('No se pudo obtener tu ubicación. Revisa el permiso del navegador.').openOn(mapa));
-
-const km = r => `${r.tipo} · ${r.km} km` + (r.off ? ` · ${r.off} km destapados` : '');
-const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-function listar() {
-  const q = plano($('#buscar').value), v = indice.filter(r => (!tipo || r.tipo === tipo) && plano(r.nombre).includes(q));
-  $('#lista').replaceChildren(...(v.length ? v.map(r => nodo('li', {}, nodo('a', { href: '?r=' + r.id }, r.nombre, nodo('small', { textContent: km(r) })))) : [nodo('li', {}, nodo('p', { textContent: 'Ninguna ruta coincide.', style: 'padding:0 14px' }))]));
-}
-$('#buscar').oninput = listar;
-$('#filtros').onclick = e => { if (!e.target.dataset || e.target.dataset.t === undefined) return; tipo = e.target.dataset.t; document.querySelectorAll('#filtros button').forEach(b => b.setAttribute('aria-pressed', b === e.target)); listar() };
-
-function gmaps(p) {
-  const c = p.map(x => x[1] + ',' + x[2]), u = new URL('https://www.google.com/maps/dir/?api=1&travelmode=driving');
-  u.searchParams.set('origin', c[0]); u.searchParams.set('destination', c.at(-1));
-  if (c.length > 2) u.searchParams.set('waypoints', c.slice(1, -1).slice(0, 9).join('|'));
-  return u.href;
-}
-async function abrir(id) {
-  const res = await fetch(`datos/${id}.json`); if (!res.ok) throw 0;
-  const r = await res.json(), todo = [], grupos = { p: [], d: [], x: [] };
-  for (const [t, s] of r.tramos) { grupos[t].push(s); todo.push(...s) }
-  L.polyline([...grupos.p, ...grupos.d], { color: '#fff', weight: 9, opacity: .9 }).addTo(capa);
-  for (const t in grupos) if (grupos[t].length) L.polyline(grupos[t], { color: COLOR[t], weight: 5, dashArray: t === 'x' ? '4 10' : null }).addTo(capa);
-  const circular = r.puntos.length > 1 && r.puntos[0][0] === r.puntos.at(-1)[0];
-  r.puntos.forEach(([n, a, o], i) => { if (circular && i === r.puntos.length - 1) return; L.circleMarker([a, o], { radius: 6, color: '#1c1f23', weight: 2, fillColor: i ? '#fff' : '#51cf66', fillOpacity: 1 }).bindTooltip(nodo('span', { textContent: n }), { permanent: r.puntos.length < 9, direction: 'top', offset: [0, -5] }).addTo(capa) });
-  mapa.fitBounds(todo, { padding: [30, 30] });
-  document.title = r.nombre + ' · Rutas 2027';
-  const ley = nodo('p', { className: 'ley' });
-  for (const [t, n] of [['p', 'Pavimento'], ['d', 'Destapado'], ['x', 'Sin vía en el mapa']]) if (grupos[t].length) ley.append(nodo('span', {}, nodo('i', { style: `border-color:${COLOR[t]};border-top-style:${t === 'x' ? 'dotted' : 'solid'}` }), n));
-  const ext = { target: '_blank', rel: 'noopener', className: 'boton' };
-  const bot = nodo('div', { className: 'botones' }, nodo('a', { href: `gpx/${id}.gpx`, download: id + '.gpx', className: 'boton uno', textContent: 'Descargar GPX' }), nodo('a', { ...ext, href: gmaps(r.puntos), textContent: 'Google Maps' }));
-  if (/^https:/.test(r.ref)) bot.append(nodo('a', { ...ext, href: r.ref, textContent: r.ref.includes('wikiloc') ? 'Ruta en Wikiloc' : 'Ver video' }));
-  $('#ficha').replaceChildren(nodo('a', { href: './', textContent: '← Todas las rutas' }), nodo('h2', { textContent: r.nombre }), nodo('small', { textContent: km(r) }), ley, ...(r.aviso ? [nodo('p', { className: 'aviso', textContent: r.aviso })] : []), bot, nodo('small', { textContent: 'Trazado aproximado sobre OpenStreetMap, sin probar en moto. Google Maps puede cambiar el destapado por pavimento: para seguir la ruta, usa el GPX.' }));
-  $('#cab').hidden = $('#lista').hidden = true; $('#ficha').hidden = false; $('#panel').classList.add('con-ruta'); mapa.invalidateSize(); mapa.fitBounds(todo, { padding: [30, 30] });
-}
-(async () => {
-  const id = new URLSearchParams(location.search).get('r');
-  if (id && /^[a-z0-9-]+$/.test(id)) try { return await abrir(id) } catch { $('#cab').append(nodo('p', { className: 'aviso', textContent: 'No se encontró esa ruta. Elige otra de la lista.' })) }
-  indice = await (await fetch('datos/indice.json')).json(); listar();
-})();
-</script>
+<main id="listas">
+  <section id="v-rutas">
+    <div class="arriba"><h1>Rutas 2027</h1>
+      <input id="buscar" type="search" placeholder="Buscar ruta o pueblo" aria-label="Buscar ruta o pueblo" autocomplete="off">
+      <div class="fichas" id="filtros" role="group" aria-label="Filtros"></div></div>
+    <p id="cuenta" aria-live="polite"></p><div id="rutas"></div>
+  </section>
+  <section id="v-cal" hidden><div class="arriba"><h1>Calendario 2027</h1></div><div id="cal"></div></section>
+  <p class="nota" id="pie"></p>
+</main>
+<nav id="nav"><button data-v="rutas" aria-current="page">Rutas</button><button data-v="cal">Calendario</button></nav>
+<main id="detalle" hidden>
+  <div id="marco"><div id="mapa"></div><button class="flota" id="volver">← Rutas</button><button class="flota" id="yo">Mi ubicación</button><button class="flota" id="agrandar">Agrandar</button></div>
+  <div class="cuerpo" id="cuerpo"></div>
+</main>
+<noscript>Esta página necesita JavaScript.</noscript>
+<script src="leaflet/leaflet.js"></script><script src="app.js"></script>
 </body>
 </html>
