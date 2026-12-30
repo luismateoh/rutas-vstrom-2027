@@ -71,17 +71,18 @@ def por_destapado(a, b):
 
 def trazar(slug):
     r = CFG["rutas"][slug]
-    nombres = [p.lstrip("~") for p in r["puntos"]]
+    nombres = [p.lstrip("~>") for p in r["puntos"]]
     pts = [CFG["lugares"][n] for n in nombres]
-    opc = {"use_trails": 0, "use_highways": 1} if r["tipo"] == "ON" else {"use_trails": .6, "use_highways": .1}
+    carretera, trocha = {"use_trails": 0, "use_highways": 1}, {"use_trails": .6, "use_highways": .1}
     tramos, total, off, largos = [], 0, 0, []   # tramo: [tipo, [[lat, lon], ...]]; tipo p=pavimento d=destapado x=sin vía en el mapa
     for a, b, na, nb, crudo in zip(pts, pts[1:], nombres, nombres[1:], r["puntos"][1:]):
         if crudo.startswith("~"):
             tramos.append(["x", [a, b]]); continue
+        llegada = crudo.startswith(">") or r["tipo"] == "ON"
         leg = post("route", {"locations": [{"lat": x, "lon": y} for x, y in (a, b)], "costing": "motorcycle",
-                             "costing_options": {"motorcycle": opc}})["trip"]["legs"][0]
+                             "costing_options": {"motorcycle": carretera if llegada else trocha}})["trip"]["legs"][0]
         partes = []
-        if r.get("destapado"):
+        if r.get("destapado") and not llegada:
             try: partes = por_destapado(a, b)
             except OSError as e: print(f"  {na}–{nb}: sin BRouter ({e})", flush=True)
             time.sleep(4)

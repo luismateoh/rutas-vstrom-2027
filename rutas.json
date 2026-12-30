@@ -543,6 +543,174 @@
   "La Rochela": [
    5.68769,
    -75.9911
+  ],
+  "Poleal": [
+   6.45592,
+   -75.66413
+  ],
+  "Los Cedros": [
+   6.49289,
+   -75.68675
+  ],
+  "San Jerónimo": [
+   6.44272,
+   -75.72794
+  ],
+  "El Tambo": [
+   6.43406,
+   -75.59809
+  ],
+  "Peñalisa": [
+   5.934,
+   -75.8595
+  ],
+  "Caldas": [
+   6.09186,
+   -75.63569
+  ],
+  "La Valeria": [
+   6.09341,
+   -75.6488
+  ],
+  "Minas": [
+   6.06753,
+   -75.69829
+  ],
+  "San Miguel": [
+   5.80718,
+   -74.713
+  ],
+  "Vereda San José": [
+   5.98503,
+   -75.24892
+  ],
+  "San Luis": [
+   6.04281,
+   -74.99441
+  ],
+  "Manizales": [
+   5.07437,
+   -75.50812
+  ],
+  "La Esperanza": [
+   5.01447,
+   -75.34078
+  ],
+  "Murillo": [
+   4.87461,
+   -75.17113
+  ],
+  "Santa Isabel": [
+   4.71443,
+   -75.09883
+  ],
+  "Norcasia": [
+   5.57586,
+   -74.88816
+  ],
+  "Berlín": [
+   5.59581,
+   -74.94993
+  ],
+  "Florencia": [
+   5.5248,
+   -75.04168
+  ],
+  "Puente Linda": [
+   5.56789,
+   -75.11395
+  ],
+  "Nariño": [
+   5.60918,
+   -75.17625
+  ],
+  "San Vicente de Chucurí": [
+   6.88114,
+   -73.41063
+  ],
+  "Betulia": [
+   6.90064,
+   -73.28356
+  ],
+  "Zapatoca": [
+   6.81666,
+   -73.26865
+  ],
+  "Galán": [
+   6.63791,
+   -73.28745
+  ],
+  "Barichara": [
+   6.63572,
+   -73.22344
+  ],
+  "Villanueva": [
+   6.67124,
+   -73.1754
+  ],
+  "Jordán": [
+   6.7327,
+   -73.09611
+  ],
+  "Soatá": [
+   6.33519,
+   -72.68036
+  ],
+  "Boavita": [
+   6.33216,
+   -72.60951
+  ],
+  "San Mateo": [
+   6.40176,
+   -72.55598
+  ],
+  "El Cocuy": [
+   6.40767,
+   -72.44575
+  ],
+  "Güicán": [
+   6.46168,
+   -72.41199
+  ],
+  "Cabañas Kanwara": [
+   6.47144,
+   -72.35458
+  ],
+  "Capitanejo": [
+   6.52918,
+   -72.69826
+  ],
+  "Pasto": [
+   1.21403,
+   -77.27851
+  ],
+  "El Encano": [
+   1.16269,
+   -77.15631
+  ],
+  "San Francisco": [
+   1.17487,
+   -76.87886
+  ],
+  "Mocoa": [
+   1.14663,
+   -76.64823
+  ],
+  "Riohacha": [
+   11.54494,
+   -72.91505
+  ],
+  "Uribia": [
+   11.71486,
+   -72.26578
+  ],
+  "Cabo de la Vela": [
+   12.19784,
+   -72.14586
+  ],
+  "Punta Gallinas": [
+   12.45858,
+   -71.66471
   ]
  },
  "rutas": {
@@ -1370,6 +1538,285 @@
    ],
    "ref": "https://www.youtube.com/watch?v=b8gHfOCHcZE",
    "aviso": "La trocha de Cocorná a El Carmen no está en el mapa"
+  },
+  "zoncolan": {
+   "fila": 62,
+   "tipo": "OFF",
+   "nombre": "Ruta del Zoncolán: Girardota – El Limonar – San Pedro",
+   "puntos": [
+    "Medellín",
+    ">Girardota",
+    "El Limonar",
+    "San Pedro",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=pg4U9fECf_o",
+   "aviso": "",
+   "destapado": true
+  },
+  "carriel": {
+   "fila": 63,
+   "tipo": "OFF",
+   "nombre": "Ruta del Carriel: Jericó – Buenos Aires – Peñalisa",
+   "puntos": [
+    "Medellín",
+    ">Jericó",
+    "Buenos Aires",
+    "Peñalisa",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=FDZwU3VtZ9I",
+   "aviso": "",
+   "destapado": true
+  },
+  "minas": {
+   "fila": 64,
+   "tipo": "OFF",
+   "nombre": "Ruta de las Minas: Caldas – Angelópolis – Minas – Amagá",
+   "puntos": [
+    "Medellín",
+    ">Caldas",
+    "La Valeria",
+    "Angelópolis",
+    "Minas",
+    "Amagá",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=5k3RO29p5OU",
+   "aviso": "",
+   "destapado": true
+  },
+  "bellos-paisajes": {
+   "fila": 65,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Bellos Paisajes: Caldas – Fredonia – Versalles – Santa Bárbara",
+   "puntos": [
+    "Medellín",
+    ">Caldas",
+    "Fredonia",
+    "Versalles",
+    "Santa Bárbara",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=nwvn_yXsAeQ",
+   "aviso": "El video muestra más destapado que el mapa",
+   "destapado": true
+  },
+  "despecho": {
+   "fila": 66,
+   "tipo": "OFF",
+   "nombre": "Ruta del Despecho: Sopetrán – Los Cedros – Poleal – San Pedro",
+   "puntos": [
+    "Medellín",
+    ">Sopetrán",
+    "Los Cedros",
+    "Poleal",
+    "San Pedro",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=pBobuqGIKpY",
+   "aviso": "",
+   "destapado": true
+  },
+  "nubes": {
+   "fila": 67,
+   "tipo": "OFF",
+   "nombre": "Ruta de las Nubes: San Jerónimo – Poleal – El Tambo – Ovejas",
+   "puntos": [
+    "Medellín",
+    ">San Jerónimo",
+    "Poleal",
+    "El Tambo",
+    "Ovejas",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=9pRJJXmXdYc",
+   "aviso": "",
+   "destapado": true
+  },
+  "sombrero": {
+   "fila": 68,
+   "tipo": "OFF",
+   "nombre": "Ruta del Sombrero: Sonsón – río Arma – Aguadas",
+   "puntos": [
+    "Medellín",
+    ">Sonsón",
+    "Aguadas",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=PC3HKRsoiyc",
+   "aviso": "Comprobar por dónde baja al río Arma",
+   "destapado": true
+  },
+  "tunel-verde": {
+   "fila": 69,
+   "tipo": "OFF",
+   "nombre": "Ruta del Túnel Verde: San Miguel – Doradal",
+   "puntos": [
+    "Medellín",
+    ">Doradal",
+    "San Miguel",
+    "Doradal",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=BM9pGhT-3q4",
+   "aviso": ""
+  },
+  "aguacate": {
+   "fila": 70,
+   "tipo": "OFF",
+   "nombre": "Ruta del Aguacate: Abejorral – El Cairo – Támesis",
+   "puntos": [
+    "Medellín",
+    ">Abejorral",
+    "El Cairo",
+    ">La Pintada",
+    ">Támesis",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=KGit8AR2BcY",
+   "aviso": "De El Cairo a Támesis baja por La Pintada",
+   "destapado": true
+  },
+  "quesito": {
+   "fila": 71,
+   "tipo": "OFF",
+   "nombre": "Ruta del Quesito: Belmira – San Pedro",
+   "puntos": [
+    "Medellín",
+    ">Belmira",
+    "San Pedro",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=gYd5msX7iZg",
+   "aviso": "",
+   "destapado": true
+  },
+  "cascadas": {
+   "fila": 72,
+   "tipo": "OFF",
+   "nombre": "Ruta de las Cascadas: El Carmen de Viboral – Mirador del Valle de las Cascadas",
+   "puntos": [
+    "Medellín",
+    ">El Carmen de Viboral",
+    "La Chapa",
+    "Vereda San José",
+    "La Chapa",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=rd73OO0k3lg",
+   "aviso": "Llega hasta la vereda San José: el mirador no está en el mapa"
+  },
+  "calderas": {
+   "fila": 73,
+   "tipo": "OFF",
+   "nombre": "Ruta del Cañón del Calderas: Granada – Santa Ana – San Luis",
+   "puntos": [
+    "Medellín",
+    ">Granada",
+    "Santa Ana",
+    "San Luis",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=IGPn_9UOdqk",
+   "aviso": "Falta la entrada a Charco Negro"
+  },
+  "nevados": {
+   "fila": 74,
+   "tipo": "OFF",
+   "nombre": "Ruta de los Nevados: Manizales – Murillo – Santa Isabel",
+   "puntos": [
+    "Medellín",
+    ">Manizales",
+    "La Esperanza",
+    "Murillo",
+    "Santa Isabel",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=h5vO1J5JwLU",
+   "aviso": ""
+  },
+  "selva-florencia": {
+   "fila": 75,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Selva de Florencia: San Miguel – Norcasia – Florencia – Nariño – Sonsón",
+   "puntos": [
+    "Medellín",
+    ">Doradal",
+    "San Miguel",
+    "Norcasia",
+    "Berlín",
+    "Florencia",
+    "Puente Linda",
+    "Nariño",
+    ">Sonsón",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=gbcgYdKmNqQ",
+   "aviso": ""
+  },
+  "lengerke": {
+   "fila": 76,
+   "tipo": "OFF",
+   "nombre": "Ruta de Lengerke: Betulia – Zapatoca – Galán – Barichara – Jordán – Villanueva",
+   "puntos": [
+    "Medellín",
+    ">San Vicente de Chucurí",
+    "Betulia",
+    "Zapatoca",
+    "Galán",
+    "Barichara",
+    "Jordán",
+    "Villanueva",
+    ">Medellín"
+   ],
+   "ref": "https://www.youtube.com/watch?v=u0N06QKaO50",
+   "aviso": "No pasa por el puente Lengerke: esa vía no está en el mapa"
+  },
+  "cocuy": {
+   "fila": 77,
+   "tipo": "OFF",
+   "nombre": "Ruta del Cocuy: Soatá – El Cocuy – Kanwara – Güicán – Capitanejo",
+   "puntos": [
+    "Soatá",
+    "Boavita",
+    "San Mateo",
+    "El Cocuy",
+    "Cabañas Kanwara",
+    "Güicán",
+    "Capitanejo",
+    "Soatá"
+   ],
+   "ref": "https://www.youtube.com/watch?v=Wf-eLpYEZF8",
+   "aviso": "Empieza y termina en Soatá, Boyacá"
+  },
+  "trampolin": {
+   "fila": 78,
+   "tipo": "OFF",
+   "nombre": "Ruta del Trampolín de la Muerte: Pasto – San Francisco – Mocoa",
+   "puntos": [
+    "Pasto",
+    "El Encano",
+    "San Francisco",
+    "Mocoa"
+   ],
+   "ref": "https://www.youtube.com/watch?v=8IGzZfccUM4",
+   "aviso": "Solo ida, de Pasto a Mocoa"
+  },
+  "guajira": {
+   "fila": 79,
+   "tipo": "OFF",
+   "nombre": "Ruta de la Guajira: Riohacha – Cabo de la Vela – Punta Gallinas",
+   "puntos": [
+    "Riohacha",
+    ">Uribia",
+    "Cabo de la Vela",
+    "Punta Gallinas",
+    "Uribia",
+    ">Riohacha"
+   ],
+   "ref": "https://www.youtube.com/watch?v=af1AFKr3tZk",
+   "aviso": "Empieza y termina en Riohacha. En el desierto hay muchas huellas: seguir al guía local"
   }
  }
 }

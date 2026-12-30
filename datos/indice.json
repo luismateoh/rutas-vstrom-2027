@@ -538,5 +538,167 @@
 "off": 13,
 "ref": "https://www.youtube.com/watch?v=b8gHfOCHcZE",
 "aviso": "La trocha de Cocorná a El Carmen no está en el mapa"
+},
+{
+"id": "zoncolan",
+"tipo": "OFF",
+"nombre": "Ruta del Zoncolán: Girardota – El Limonar – San Pedro",
+"km": 85,
+"off": 10,
+"ref": "https://www.youtube.com/watch?v=pg4U9fECf_o",
+"aviso": ""
+},
+{
+"id": "carriel",
+"tipo": "OFF",
+"nombre": "Ruta del Carriel: Jericó – Buenos Aires – Peñalisa",
+"km": 244,
+"off": 40,
+"ref": "https://www.youtube.com/watch?v=FDZwU3VtZ9I",
+"aviso": ""
+},
+{
+"id": "minas",
+"tipo": "OFF",
+"nombre": "Ruta de las Minas: Caldas – Angelópolis – Minas – Amagá",
+"km": 95,
+"off": 21,
+"ref": "https://www.youtube.com/watch?v=5k3RO29p5OU",
+"aviso": ""
+},
+{
+"id": "bellos-paisajes",
+"tipo": "OFF",
+"nombre": "Ruta de los Bellos Paisajes: Caldas – Fredonia – Versalles – Santa Bárbara",
+"km": 151,
+"off": 11,
+"ref": "https://www.youtube.com/watch?v=nwvn_yXsAeQ",
+"aviso": "El video muestra más destapado que el mapa"
+},
+{
+"id": "despecho",
+"tipo": "OFF",
+"nombre": "Ruta del Despecho: Sopetrán – Los Cedros – Poleal – San Pedro",
+"km": 135,
+"off": 37,
+"ref": "https://www.youtube.com/watch?v=pBobuqGIKpY",
+"aviso": ""
+},
+{
+"id": "nubes",
+"tipo": "OFF",
+"nombre": "Ruta de las Nubes: San Jerónimo – Poleal – El Tambo – Ovejas",
+"km": 117,
+"off": 13,
+"ref": "https://www.youtube.com/watch?v=9pRJJXmXdYc",
+"aviso": ""
+},
+{
+"id": "sombrero",
+"tipo": "OFF",
+"nombre": "Ruta del Sombrero: Sonsón – río Arma – Aguadas",
+"km": 303,
+"off": 48,
+"ref": "https://www.youtube.com/watch?v=PC3HKRsoiyc",
+"aviso": "Comprobar por dónde baja al río Arma"
+},
+{
+"id": "tunel-verde",
+"tipo": "OFF",
+"nombre": "Ruta del Túnel Verde: San Miguel – Doradal",
+"km": 379,
+"off": 19,
+"ref": "https://www.youtube.com/watch?v=BM9pGhT-3q4",
+"aviso": ""
+},
+{
+"id": "aguacate",
+"tipo": "OFF",
+"nombre": "Ruta del Aguacate: Abejorral – El Cairo – Támesis",
+"km": 300,
+"off": 32,
+"ref": "https://www.youtube.com/watch?v=KGit8AR2BcY",
+"aviso": "De El Cairo a Támesis baja por La Pintada"
+},
+{
+"id": "quesito",
+"tipo": "OFF",
+"nombre": "Ruta del Quesito: Belmira – San Pedro",
+"km": 130,
+"off": 18,
+"ref": "https://www.youtube.com/watch?v=gYd5msX7iZg",
+"aviso": ""
+},
+{
+"id": "cascadas",
+"tipo": "OFF",
+"nombre": "Ruta de las Cascadas: El Carmen de Viboral – Mirador del Valle de las Cascadas",
+"km": 168,
+"off": 4,
+"ref": "https://www.youtube.com/watch?v=rd73OO0k3lg",
+"aviso": "Llega hasta la vereda San José: el mirador no está en el mapa"
+},
+{
+"id": "calderas",
+"tipo": "OFF",
+"nombre": "Ruta del Cañón del Calderas: Granada – Santa Ana – San Luis",
+"km": 282,
+"off": 42,
+"ref": "https://www.youtube.com/watch?v=IGPn_9UOdqk",
+"aviso": "Falta la entrada a Charco Negro"
+},
+{
+"id": "nevados",
+"tipo": "OFF",
+"nombre": "Ruta de los Nevados: Manizales – Murillo – Santa Isabel",
+"km": 747,
+"off": 46,
+"ref": "https://www.youtube.com/watch?v=h5vO1J5JwLU",
+"aviso": ""
+},
+{
+"id": "selva-florencia",
+"tipo": "OFF",
+"nombre": "Ruta de la Selva de Florencia: San Miguel – Norcasia – Florencia – Nariño – Sonsón",
+"km": 474,
+"off": 132,
+"ref": "https://www.youtube.com/watch?v=gbcgYdKmNqQ",
+"aviso": ""
+},
+{
+"id": "lengerke",
+"tipo": "OFF",
+"nombre": "Ruta de Lengerke: Betulia – Zapatoca – Galán – Barichara – Jordán – Villanueva",
+"km": 1073,
+"off": 119,
+"ref": "https://www.youtube.com/watch?v=u0N06QKaO50",
+"aviso": "No pasa por el puente Lengerke: esa vía no está en el mapa"
+},
+{
+"id": "cocuy",
+"tipo": "OFF",
+"nombre": "Ruta del Cocuy: Soatá – El Cocuy – Kanwara – Güicán – Capitanejo",
+"km": 296,
+"off": 40,
+"ref": "https://www.youtube.com/watch?v=Wf-eLpYEZF8",
+"aviso": "Empieza y termina en Soatá, Boyacá"
+},
+{
+"id": "trampolin",
+"tipo": "OFF",
+"nombre": "Ruta del Trampolín de la Muerte: Pasto – San Francisco – Mocoa",
+"km": 145,
+"off": 59,
+"ref": "https://www.youtube.com/watch?v=8IGzZfccUM4",
+"aviso": "Solo ida, de Pasto a Mocoa"
+},
+{
+"id": "guajira",
+"tipo": "OFF",
+"nombre": "Ruta de la Guajira: Riohacha – Cabo de la Vela – Punta Gallinas",
+"km": 496,
+"off": 193,
+"ref": "https://www.youtube.com/watch?v=af1AFKr3tZk",
+"aviso": "Empieza y termina en Riohacha. En el desierto hay muchas huellas: seguir al guía local"
 }
 ]

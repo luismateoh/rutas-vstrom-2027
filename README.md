@@ -5,6 +5,7 @@ App para el celular con las rutas en moto y el calendario (se puede instalar y a
 Los trazados son aproximados: se calcularon sobre OpenStreetMap con Valhalla y BRouter y no se han probado en moto. Los kilómetros destapados salen de lo que diga el mapa.
 
 - `rutas.json`: lugares, puntos de paso, referencia y aviso de cada ruta. Un punto con `~` se une en línea recta porque la vía no está en el mapa.
+- Un punto con `>` se alcanza por carretera, sin buscar destapado (la llegada y el regreso).
 - `"destapado": true` en una ruta prefiere vías sin pavimentar (BRouter con `destapado.brf`).
 - `python3 trazar.py [id ...]`: vuelve a trazar y escribe `datos/` y `gpx/`. Después, `python3 trazar.py --indice`.
 - Prueba local: `python3 -m http.server` y abrir `index.html`.
