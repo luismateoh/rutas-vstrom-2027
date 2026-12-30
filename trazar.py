@@ -123,10 +123,28 @@ def trazar(slug):
 
 
 if sys.argv[1:] == ["--indice"]:
-    lista = []
+    lista, todas = [], {}
+    def unir(tramos):   # junta tramos seguidos: en la vista general no importa el tipo de vía
+        out = []
+        for _, s in tramos:
+            if out and out[-1][1][-1] == s[0]: out[-1][1] += s[1:]
+            else: out.append([0, list(s)])
+        return out
+    def simplificar(p, tol=.0012):   # Douglas-Peucker, unos 130 m
+        deja, pila = {0, len(p) - 1}, [(0, len(p) - 1)]
+        while pila:
+            i, j = pila.pop(); (ax, ay), (bx, by) = p[i], p[j]; dx, dy = bx - ax, by - ay; n = dx * dx + dy * dy
+            mejor, k = tol, None
+            for q in range(i + 1, j):
+                x, y = p[q]; u = max(0, min(1, ((x - ax) * dx + (y - ay) * dy) / n)) if n else 0
+                r = math.hypot(x - ax - u * dx, y - ay - u * dy)
+                if r > mejor: mejor, k = r, q
+            if k: deja.add(k); pila += [(i, k), (k, j)]
+        return [[round(p[i][0], 4), round(p[i][1], 4)] for i in sorted(deja)]
     for s in CFG["rutas"]:
-        d = json.loads((AQUI / "datos" / f"{s}.json").read_text()); d.pop("tramos"); d.pop("puntos"); lista.append(d)
+        d = json.loads((AQUI / "datos" / f"{s}.json").read_text()); todas[s] = [simplificar(t) for _, t in unir(d.pop("tramos"))]; lista.append(d)
     (AQUI / "datos" / "indice.json").write_text(json.dumps(lista, ensure_ascii=False, indent=0))
+    (AQUI / "datos" / "todas.json").write_text(json.dumps(todas, separators=(",", ":")))
     print(len(lista), "rutas")
 else:
     for s in sys.argv[1:] or CFG["rutas"]:

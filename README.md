@@ -8,6 +8,7 @@ Los trazados son aproximados: se calcularon sobre OpenStreetMap con Valhalla y B
 - Un punto con `>` se alcanza por carretera, sin buscar destapado (la llegada y el regreso).
 - `"destapado": true` en una ruta prefiere vías sin pavimentar (BRouter con `destapado.brf`).
 - `python3 trazar.py [id ...]`: vuelve a trazar y escribe `datos/` y `gpx/`. Después, `python3 trazar.py --indice`.
+- `--indice` también escribe `datos/todas.json`: las líneas simplificadas que la app dibuja todas a la vez.
 - Prueba local: `python3 -m http.server` y abrir `index.html`.
 
 Datos de vías © colaboradores de OpenStreetMap (ODbL). Mapa con [Leaflet](https://leafletjs.com) (BSD-2). Los enlaces a Wikiloc y YouTube son solo referencias; aquí no se copian sus tracks.

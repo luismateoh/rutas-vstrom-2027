@@ -6,7 +6,19 @@
 "km": 540,
 "off": 0,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Coveñas",
+9.40175,
+-75.6787
+]
+]
 },
 {
 "id": "chicamocha",
@@ -15,7 +27,19 @@
 "km": 428,
 "off": 0,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Parque del Chicamocha",
+6.78924,
+-73.0038
+]
+]
 },
 {
 "id": "tatacoa",
@@ -24,7 +48,19 @@
 "km": 654,
 "off": 0,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Desierto de la Tatacoa",
+3.2536,
+-75.1467
+]
+]
 },
 {
 "id": "mompox",
@@ -33,7 +69,19 @@
 "km": 640,
 "off": 0,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Mompox",
+9.24148,
+-74.4251
+]
+]
 },
 {
 "id": "jardin-andes",
@@ -42,7 +90,24 @@
 "km": 128,
 "off": 0,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Andes",
+5.65561,
+-75.8776
+],
+[
+"Jardín",
+5.59905,
+-75.8191
+]
+]
 },
 {
 "id": "san-rafael",
@@ -51,7 +116,24 @@
 "km": 110,
 "off": 0,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Guatapé",
+6.23422,
+-75.16175
+],
+[
+"San Rafael",
+6.29549,
+-75.02801
+]
+]
 },
 {
 "id": "caracoli-rafting",
@@ -60,7 +142,29 @@
 "km": 132,
 "off": 0,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Cisneros",
+6.5378,
+-75.0886
+],
+[
+"San José del Nus",
+6.49636,
+-74.83083
+],
+[
+"Caracolí",
+6.40927,
+-74.75669
+]
+]
 },
 {
 "id": "alejandria-concepcion",
@@ -69,7 +173,29 @@
 "km": 79,
 "off": 22,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Barbosa",
+6.43701,
+-75.3313
+],
+[
+"Concepción",
+6.39532,
+-75.25932
+],
+[
+"Alejandría",
+6.37692,
+-75.14116
+]
+]
 },
 {
 "id": "dia-de-sol-porce",
@@ -78,7 +204,19 @@
 "km": 62,
 "off": 0,
 "ref": "",
-"aviso": "El sitio exacto está por definir; se trazó hasta Porce"
+"aviso": "El sitio exacto está por definir; se trazó hasta Porce",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Puente Gabino",
+6.55962,
+-75.2057
+]
+]
 },
 {
 "id": "dia-de-sol-occidente",
@@ -87,7 +225,19 @@
 "km": 57,
 "off": 0,
 "ref": "",
-"aviso": "El sitio exacto está por definir; se trazó hasta Santa Fe"
+"aviso": "El sitio exacto está por definir; se trazó hasta Santa Fe",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+]
+]
 },
 {
 "id": "barbosa-guarne",
@@ -96,7 +246,39 @@
 "km": 125,
 "off": 56,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/molino-viejo-santo-domingo-alejandria-concepcion-barbosa-san-cristobal-32748912",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Barbosa",
+6.43701,
+-75.3313
+],
+[
+"Santo Domingo",
+6.47122,
+-75.16437
+],
+[
+"Alejandría",
+6.37692,
+-75.14116
+],
+[
+"Concepción",
+6.39532,
+-75.25932
+],
+[
+"San Vicente",
+6.28268,
+-75.33182
+],
+[
+"Guarne",
+6.28001,
+-75.4426
+]
+]
 },
 {
 "id": "nordeste-mixta",
@@ -105,7 +287,39 @@
 "km": 169,
 "off": 81,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Cisneros",
+6.5378,
+-75.0886
+],
+[
+"Yolombó",
+6.59811,
+-75.0108
+],
+[
+"Yalí",
+6.67542,
+-74.8422
+],
+[
+"Maceo",
+6.5535,
+-74.7877
+],
+[
+"San Roque",
+6.48511,
+-75.0195
+],
+[
+"Santo Domingo",
+6.47122,
+-75.16437
+]
+]
 },
 {
 "id": "embalses",
@@ -114,7 +328,39 @@
 "km": 122,
 "off": 48,
 "ref": "https://www.youtube.com/watch?v=a3W1hDEi4U8",
-"aviso": "El video de referencia entra por Alejandría"
+"aviso": "El video de referencia entra por Alejandría",
+"puntos": [
+[
+"Guatapé",
+6.23422,
+-75.16175
+],
+[
+"El Rosario",
+6.29293,
+-75.13901
+],
+[
+"San Rafael",
+6.29549,
+-75.02801
+],
+[
+"San Roque",
+6.48511,
+-75.0195
+],
+[
+"Santo Domingo",
+6.47122,
+-75.16437
+],
+[
+"Puente Gabino",
+6.55962,
+-75.2057
+]
+]
 },
 {
 "id": "charcos",
@@ -123,7 +369,24 @@
 "km": 48,
 "off": 29,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/guatape-santa-ana-cocorna-57991920",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Granada",
+6.1443,
+-75.18441
+],
+[
+"Santa Ana",
+6.07315,
+-75.1015
+],
+[
+"Cocorná",
+6.05801,
+-75.18591
+]
+]
 },
 {
 "id": "ruta-del-maiz",
@@ -132,7 +395,54 @@
 "km": 79,
 "off": 26,
 "ref": "https://www.youtube.com/watch?v=Qubr6fYDPgc",
-"aviso": "Mesopotamia – Puente Tasajo sale por pavimento: falta la trocha del video."
+"aviso": "Mesopotamia – Puente Tasajo sale por pavimento: falta la trocha del video.",
+"puntos": [
+[
+"El Carmen de Viboral",
+6.0828,
+-75.334
+],
+[
+"La Madera",
+6.01914,
+-75.3347
+],
+[
+"La Unión",
+5.97377,
+-75.3613
+],
+[
+"Por veredas 1",
+5.927,
+-75.3452
+],
+[
+"Por veredas 2",
+5.9145,
+-75.3371
+],
+[
+"Mesopotamia",
+5.88449,
+-75.31579
+],
+[
+"Puente Tasajo",
+5.78108,
+-75.30695
+],
+[
+"Tasajo",
+5.76159,
+-75.28688
+],
+[
+"Sonsón",
+5.71067,
+-75.31035
+]
+]
 },
 {
 "id": "la-luz",
@@ -141,7 +451,34 @@
 "km": 60,
 "off": 31,
 "ref": "https://www.youtube.com/watch?v=Yy5bymOkdqE",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"La Unión",
+5.97377,
+-75.3613
+],
+[
+"La Ceja",
+6.03095,
+-75.43162
+],
+[
+"El Retiro",
+6.05727,
+-75.50261
+],
+[
+"La Luz",
+5.99253,
+-75.5192
+],
+[
+"Versalles",
+5.96579,
+-75.59001
+]
+]
 },
 {
 "id": "palma-de-cera",
@@ -150,7 +487,29 @@
 "km": 84,
 "off": 78,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Salento",
+4.6373,
+-75.5697
+],
+[
+"Toche",
+4.52011,
+-75.4091
+],
+[
+"Volcán Machín",
+4.48694,
+-75.3888
+],
+[
+"Cajamarca",
+4.44196,
+-75.4268
+]
+]
 },
 {
 "id": "farallones",
@@ -159,7 +518,24 @@
 "km": 95,
 "off": 57,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/jerico-parque-de-ciudad-bolivar-el-carmen-de-atrato-172352392",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Urrao",
+6.31687,
+-76.1345
+],
+[
+"El Carmen de Atrato",
+5.89926,
+-76.1424
+],
+[
+"Ciudad Bolívar",
+5.85003,
+-76.0208
+]
+]
 },
 {
 "id": "pandora",
@@ -168,7 +544,19 @@
 "km": 343,
 "off": 0,
 "ref": "https://www.youtube.com/watch?v=v1ZuJHJ4kXs",
-"aviso": "Falta confirmar que sea el Bosque de Pandora; se trazó hasta El Peñón, Santander"
+"aviso": "Falta confirmar que sea el Bosque de Pandora; se trazó hasta El Peñón, Santander",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"El Peñón (Santander)",
+6.05575,
+-73.8149
+]
+]
 },
 {
 "id": "altiplano",
@@ -177,7 +565,24 @@
 "km": 51,
 "off": 1,
 "ref": "",
-"aviso": "Sale casi todo por pavimento: falta definir por dónde va el destapado"
+"aviso": "Sale casi todo por pavimento: falta definir por dónde va el destapado",
+"puntos": [
+[
+"Puente Gabino",
+6.55962,
+-75.2057
+],
+[
+"San Pablo",
+6.60348,
+-75.2482
+],
+[
+"Santa Rosa de Osos",
+6.64532,
+-75.46146
+]
+]
 },
 {
 "id": "canon-del-cauca",
@@ -186,7 +591,49 @@
 "km": 336,
 "off": 95,
 "ref": "",
-"aviso": "El paso directo de Liborina a Buriticá está sin confirmar; se trazó por Santa Fe"
+"aviso": "El paso directo de Liborina a Buriticá está sin confirmar; se trazó por Santa Fe",
+"puntos": [
+[
+"Liborina",
+6.67813,
+-75.8112
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+],
+[
+"Buriticá",
+6.71985,
+-75.9068
+],
+[
+"Peque",
+7.02164,
+-75.9095
+],
+[
+"Uramita",
+6.8993,
+-76.1742
+],
+[
+"Cañasgordas",
+6.75198,
+-76.0261
+],
+[
+"Giraldo",
+6.68045,
+-75.9533
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+]
+]
 },
 {
 "id": "oro",
@@ -195,7 +642,54 @@
 "km": 264,
 "off": 19,
 "ref": "",
-"aviso": "Falta definir el recorrido; se trazó como referencia el Nordeste de octubre de 2026"
+"aviso": "Falta definir el recorrido; se trazó como referencia el Nordeste",
+"puntos": [
+[
+"Cisneros",
+6.5378,
+-75.0886
+],
+[
+"Yolombó",
+6.59811,
+-75.0108
+],
+[
+"Yalí",
+6.67542,
+-74.8422
+],
+[
+"Vegachí",
+6.77159,
+-74.7973
+],
+[
+"Remedios",
+7.02853,
+-74.6951
+],
+[
+"Segovia",
+7.08167,
+-74.7009
+],
+[
+"Remedios",
+7.02853,
+-74.6951
+],
+[
+"Maceo",
+6.5535,
+-74.7877
+],
+[
+"Cisneros",
+6.5378,
+-75.0886
+]
+]
 },
 {
 "id": "padre-marianito",
@@ -204,7 +698,29 @@
 "km": 88,
 "off": 59,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Gómez Plata",
+6.68152,
+-75.2194
+],
+[
+"Puente Acacias",
+6.86115,
+-75.1817
+],
+[
+"Guadalupe",
+6.81499,
+-75.2403
+],
+[
+"Angostura",
+6.88581,
+-75.3349
+]
+]
 },
 {
 "id": "velo-de-novia",
@@ -213,7 +729,24 @@
 "km": 47,
 "off": 35,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Santo Domingo",
+6.47122,
+-75.16437
+],
+[
+"Alejandría",
+6.37692,
+-75.14116
+],
+[
+"Guatapé",
+6.23422,
+-75.16175
+]
+]
 },
 {
 "id": "horizontes",
@@ -222,7 +755,24 @@
 "km": 46,
 "off": 43,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/belmira-horizontes-sopetran-56759436",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Belmira",
+6.60678,
+-75.66746
+],
+[
+"Horizontes",
+6.59829,
+-75.73972
+],
+[
+"Sopetrán",
+6.50096,
+-75.7425
+]
+]
 },
 {
 "id": "mantequilla",
@@ -231,7 +781,29 @@
 "km": 62,
 "off": 35,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/armenia-mantequilla-titiribi-46047470",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Angelópolis",
+6.11154,
+-75.71028
+],
+[
+"Amagá",
+6.0407,
+-75.70307
+],
+[
+"Titiribí",
+6.06338,
+-75.79373
+],
+[
+"Armenia",
+6.15618,
+-75.78705
+]
+]
 },
 {
 "id": "marmol",
@@ -240,7 +812,24 @@
 "km": 43,
 "off": 12,
 "ref": "https://es.wikiloc.com/rutas-motociclismo/rio-claro-la-hermosa-la-danta-sonson-123090888",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Río Claro",
+5.88966,
+-74.8549
+],
+[
+"Doradal",
+5.902,
+-74.736
+],
+[
+"La Danta",
+5.83374,
+-74.82327
+]
+]
 },
 {
 "id": "ventanas",
@@ -249,7 +838,19 @@
 "km": 53,
 "off": 37,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Jardín",
+5.59905,
+-75.8191
+],
+[
+"Riosucio",
+5.42095,
+-75.70306
+]
+]
 },
 {
 "id": "sal",
@@ -258,7 +859,24 @@
 "km": 48,
 "off": 44,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/parque-de-heliconia-parque-ebejico-212076217",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Heliconia",
+6.20764,
+-75.73397
+],
+[
+"Sevilla",
+6.32316,
+-75.81392
+],
+[
+"Ebéjico",
+6.32653,
+-75.7685
+]
+]
 },
 {
 "id": "salto-del-buey",
@@ -267,7 +885,19 @@
 "km": 17,
 "off": 6,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"La Ceja",
+6.03095,
+-75.43162
+],
+[
+"Salto del Buey",
+5.93321,
+-75.4456
+]
+]
 },
 {
 "id": "granadilla",
@@ -276,7 +906,24 @@
 "km": 91,
 "off": 54,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/urrao-caicedo-santa-fe-medellin-13509480",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+],
+[
+"Caicedo",
+6.40595,
+-75.9825
+],
+[
+"Urrao",
+6.31687,
+-76.1345
+]
+]
 },
 {
 "id": "melcocho",
@@ -285,7 +932,19 @@
 "km": 22,
 "off": 8,
 "ref": "",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Cocorná",
+6.05801,
+-75.18591
+],
+[
+"Pailanía",
+5.97393,
+-75.1042
+]
+]
 },
 {
 "id": "petroglifos",
@@ -294,7 +953,24 @@
 "km": 70,
 "off": 29,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/tamesis-caramanta-60124152",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Támesis",
+5.66532,
+-75.71397
+],
+[
+"Caramanta",
+5.5487,
+-75.6444
+],
+[
+"Valparaíso",
+5.61538,
+-75.6247
+]
+]
 },
 {
 "id": "piedra-bola",
@@ -303,7 +979,39 @@
 "km": 128,
 "off": 35,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-santa-rosa-san-pedro-medellin-70-off-paisajes-espectaculares-235843066",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Puente Gabino",
+6.55962,
+-75.2057
+],
+[
+"San Pablo",
+6.60348,
+-75.2482
+],
+[
+"Santa Rosa de Osos",
+6.64532,
+-75.46146
+],
+[
+"Riogrande",
+6.516,
+-75.4561
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"San Félix",
+6.33965,
+-75.6079
+]
+]
 },
 {
 "id": "lechera",
@@ -312,7 +1020,39 @@
 "km": 96,
 "off": 54,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-lechera-offroad-170680219",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"San Félix",
+6.33965,
+-75.6079
+],
+[
+"Ovejas",
+6.39549,
+-75.6465
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"Riogrande",
+6.516,
+-75.4561
+],
+[
+"Don Matías",
+6.4853,
+-75.3945
+],
+[
+"Girardota",
+6.377,
+-75.446
+]
+]
 },
 {
 "id": "paramo",
@@ -321,7 +1061,29 @@
 "km": 109,
 "off": 68,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/liborina-a-entrerrios-off-road-77030801",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Liborina",
+6.67813,
+-75.8112
+],
+[
+"San José de la Montaña",
+6.81693,
+-75.67561
+],
+[
+"Labores",
+6.70937,
+-75.6123
+],
+[
+"Entrerríos",
+6.56738,
+-75.517
+]
+]
 },
 {
 "id": "nororiente",
@@ -330,7 +1092,39 @@
 "km": 146,
 "off": 78,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/nort-oriente-antioquia-92499128",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Cisneros",
+6.5378,
+-75.0886
+],
+[
+"San Roque",
+6.48511,
+-75.0195
+],
+[
+"San Rafael",
+6.29549,
+-75.02801
+],
+[
+"Guatapé",
+6.23422,
+-75.16175
+],
+[
+"Alejandría",
+6.37692,
+-75.14116
+],
+[
+"Concepción",
+6.39532,
+-75.25932
+]
+]
 },
 {
 "id": "cerro-san-vicente",
@@ -339,7 +1133,44 @@
 "km": 96,
 "off": 68,
 "ref": "https://www.youtube.com/watch?v=wH-8bgYZme0",
-"aviso": "Comprobar la subida al cerro."
+"aviso": "Comprobar la subida al cerro.",
+"puntos": [
+[
+"El Retiro",
+6.05727,
+-75.50261
+],
+[
+"La Luz",
+5.99253,
+-75.5192
+],
+[
+"Bajada a Sabaletas",
+5.966,
+-75.555
+],
+[
+"Sabaletas",
+5.91722,
+-75.5464
+],
+[
+"Santa Bárbara",
+5.87437,
+-75.5679
+],
+[
+"El Cairo",
+5.86648,
+-75.5464
+],
+[
+"Cerro San Vicente",
+5.84531,
+-75.49
+]
+]
 },
 {
 "id": "arrieros",
@@ -348,7 +1179,39 @@
 "km": 185,
 "off": 90,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/montebello-abejorral-sonson-la-union-el-carmen-de-viboral-134158587",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Montebello",
+5.94586,
+-75.52468
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+],
+[
+"Sonsón",
+5.71067,
+-75.31035
+],
+[
+"Mesopotamia",
+5.88449,
+-75.31579
+],
+[
+"La Unión",
+5.97377,
+-75.3613
+],
+[
+"El Carmen de Viboral",
+6.0828,
+-75.334
+]
+]
 },
 {
 "id": "colonos",
@@ -357,7 +1220,24 @@
 "km": 89,
 "off": 58,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-mesopotamia-abejorral-la-pintada-medellin-58189850",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Mesopotamia",
+5.88449,
+-75.31579
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+],
+[
+"La Pintada",
+5.74664,
+-75.6054
+]
+]
 },
 {
 "id": "canalones",
@@ -366,7 +1246,34 @@
 "km": 105,
 "off": 62,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/san-antonio-de-prado-bolombolo-86837442",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"San Antonio de Prado",
+6.18483,
+-75.6565
+],
+[
+"Heliconia",
+6.20764,
+-75.73397
+],
+[
+"Armenia",
+6.15618,
+-75.78705
+],
+[
+"Titiribí",
+6.06338,
+-75.79373
+],
+[
+"Bolombolo",
+5.97054,
+-75.8372
+]
+]
 },
 {
 "id": "frio",
@@ -375,7 +1282,34 @@
 "km": 115,
 "off": 54,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/bello-entrerrios-san-jose-de-la-montana-43211834",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Bello",
+6.33499,
+-75.5582
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"Entrerríos",
+6.56738,
+-75.517
+],
+[
+"Labores",
+6.70937,
+-75.6123
+],
+[
+"San José de la Montaña",
+6.81693,
+-75.67561
+]
+]
 },
 {
 "id": "abismos",
@@ -384,7 +1318,34 @@
 "km": 108,
 "off": 53,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-medellin-sopetran-olaya-liborina-buritica-santa-fe-de-antioquia-medellin-153032900",
-"aviso": "El cruce del Cauca entre Liborina y Buriticá no está en el mapa. De Buriticá a Santa Fe el trazado da un rodeo por destapado"
+"aviso": "El cruce del Cauca entre Liborina y Buriticá no está en el mapa. De Buriticá a Santa Fe el trazado da un rodeo por destapado",
+"puntos": [
+[
+"Sopetrán",
+6.50096,
+-75.7425
+],
+[
+"Olaya",
+6.62817,
+-75.8123
+],
+[
+"Liborina",
+6.67813,
+-75.8112
+],
+[
+"Buriticá",
+6.71985,
+-75.9068
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+]
+]
 },
 {
 "id": "caracoli",
@@ -393,7 +1354,34 @@
 "km": 70,
 "off": 45,
 "ref": "https://www.youtube.com/watch?v=9YmiKfqKJTo",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Santo Domingo",
+6.47122,
+-75.16437
+],
+[
+"San Roque",
+6.48511,
+-75.0195
+],
+[
+"Cristales",
+6.48394,
+-74.91775
+],
+[
+"San José del Nus",
+6.49636,
+-74.83083
+],
+[
+"Caracolí",
+6.40927,
+-74.75669
+]
+]
 },
 {
 "id": "los-santos",
@@ -402,7 +1390,29 @@
 "km": 75,
 "off": 47,
 "ref": "https://www.youtube.com/watch?v=ZVRyLJIxfeM",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Cocorná",
+6.05801,
+-75.18591
+],
+[
+"Santa Ana",
+6.07315,
+-75.1015
+],
+[
+"San Carlos",
+6.1868,
+-74.9946
+],
+[
+"San Rafael",
+6.29549,
+-75.02801
+]
+]
 },
 {
 "id": "papa",
@@ -411,7 +1421,34 @@
 "km": 104,
 "off": 73,
 "ref": "https://www.youtube.com/watch?v=CEjeH14GXqA",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"El Retiro",
+6.05727,
+-75.50261
+],
+[
+"Puente Peláez",
+6.02703,
+-75.5015
+],
+[
+"Montebello",
+5.94586,
+-75.52468
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+],
+[
+"Mesopotamia",
+5.88449,
+-75.31579
+]
+]
 },
 {
 "id": "volcanes",
@@ -420,7 +1457,29 @@
 "km": 69,
 "off": 52,
 "ref": "https://www.youtube.com/watch?v=UM-nM7M4G4E",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"El Carmen de Viboral",
+6.0828,
+-75.334
+],
+[
+"La Chapa",
+6.05107,
+-75.3166
+],
+[
+"Mesopotamia",
+5.88449,
+-75.31579
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+]
+]
 },
 {
 "id": "lechera-larga",
@@ -429,7 +1488,49 @@
 "km": 186,
 "off": 72,
 "ref": "https://www.youtube.com/watch?v=Fk2uFjQYPS0",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Puente Gabino",
+6.55962,
+-75.2057
+],
+[
+"San Pablo",
+6.60348,
+-75.2482
+],
+[
+"Santa Rosa de Osos",
+6.64532,
+-75.46146
+],
+[
+"Labores",
+6.70937,
+-75.6123
+],
+[
+"San José de la Montaña",
+6.81693,
+-75.67561
+],
+[
+"Liborina",
+6.67813,
+-75.8112
+],
+[
+"Puente de Occidente",
+6.57795,
+-75.7982
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+]
+]
 },
 {
 "id": "retiro-montebello",
@@ -438,7 +1539,24 @@
 "km": 24,
 "off": 22,
 "ref": "https://www.youtube.com/watch?v=l0d4QW3fRSM",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"El Retiro",
+6.05727,
+-75.50261
+],
+[
+"Puente Peláez",
+6.02703,
+-75.5015
+],
+[
+"Montebello",
+5.94586,
+-75.52468
+]
+]
 },
 {
 "id": "frailejones",
@@ -447,7 +1565,34 @@
 "km": 96,
 "off": 55,
 "ref": "https://www.youtube.com/watch?v=08qeEa6lPmY",
-"aviso": "Falta la subida final al páramo de las Baldías"
+"aviso": "Falta la subida final al páramo de las Baldías",
+"puntos": [
+[
+"Copacabana",
+6.3461,
+-75.508
+],
+[
+"El Limonar",
+6.39,
+-75.486
+],
+[
+"Riogrande",
+6.516,
+-75.4561
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"San Félix",
+6.33965,
+-75.6079
+]
+]
 },
 {
 "id": "naranja",
@@ -456,7 +1601,39 @@
 "km": 84,
 "off": 9,
 "ref": "https://www.youtube.com/watch?v=vXT-Up2vAMA",
-"aviso": "Comprobar Puente Iglesias – La Pintada: el video va por destapado junto al Cauca."
+"aviso": "Comprobar Puente Iglesias – La Pintada: el video va por destapado junto al Cauca.",
+"puntos": [
+[
+"La Estrella",
+6.1577,
+-75.6433
+],
+[
+"Piedra Verde",
+5.97455,
+-75.644
+],
+[
+"Fredonia",
+5.92706,
+-75.6718
+],
+[
+"Murrapal",
+5.90383,
+-75.691
+],
+[
+"Puente Iglesias",
+5.83167,
+-75.7084
+],
+[
+"La Pintada",
+5.74664,
+-75.6054
+]
+]
 },
 {
 "id": "balcon-occidente",
@@ -465,7 +1642,29 @@
 "km": 49,
 "off": 38,
 "ref": "https://www.youtube.com/watch?v=AJpSRkRbjHs",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Sopetrán",
+6.50096,
+-75.7425
+],
+[
+"Llanadas",
+6.61265,
+-75.7645
+],
+[
+"Horizontes",
+6.59829,
+-75.73972
+],
+[
+"Belmira",
+6.60678,
+-75.66746
+]
+]
 },
 {
 "id": "mango",
@@ -474,7 +1673,39 @@
 "km": 104,
 "off": 39,
 "ref": "https://www.youtube.com/watch?v=BanP1PPPzl4",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"El Retiro",
+6.05727,
+-75.50261
+],
+[
+"La Luz",
+5.99253,
+-75.5192
+],
+[
+"Versalles",
+5.96579,
+-75.59001
+],
+[
+"Fredonia",
+5.92706,
+-75.6718
+],
+[
+"Puente Iglesias",
+5.83167,
+-75.7084
+],
+[
+"Jericó",
+5.79146,
+-75.7862
+]
+]
 },
 {
 "id": "palermo-jardin",
@@ -483,7 +1714,34 @@
 "km": 79,
 "off": 50,
 "ref": "https://www.youtube.com/watch?v=ai8a0s3glI8",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Puente Iglesias",
+5.83167,
+-75.7084
+],
+[
+"Palermo",
+5.73295,
+-75.6954
+],
+[
+"Palocabildo",
+5.77022,
+-75.7371
+],
+[
+"Buenos Aires",
+5.68315,
+-75.8352
+],
+[
+"Jardín",
+5.59905,
+-75.8191
+]
+]
 },
 {
 "id": "pescado-laureles",
@@ -492,7 +1750,54 @@
 "km": 110,
 "off": 38,
 "ref": "https://www.youtube.com/watch?v=ZXotnYw_zdc",
-"aviso": "La vía de Laureles a Caicedo no está en el mapa"
+"aviso": "La vía de Laureles a Caicedo no está en el mapa",
+"puntos": [
+[
+"Sopetrán",
+6.50096,
+-75.7425
+],
+[
+"Puente de Occidente",
+6.57795,
+-75.7982
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+],
+[
+"El Pescado",
+6.49548,
+-75.9103
+],
+[
+"Laureles",
+6.48759,
+-75.9483
+],
+[
+"Caicedo",
+6.40595,
+-75.9825
+],
+[
+"Bajada a Anzá 1",
+6.382,
+-75.946
+],
+[
+"Bajada a Anzá 2",
+6.35,
+-75.904
+],
+[
+"Anzá",
+6.30345,
+-75.854
+]
+]
 },
 {
 "id": "altamira-urrao",
@@ -501,7 +1806,29 @@
 "km": 111,
 "off": 52,
 "ref": "https://www.youtube.com/watch?v=kEOFpHYdOz8",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Anzá",
+6.30345,
+-75.854
+],
+[
+"Altamira",
+6.21898,
+-75.9487
+],
+[
+"Urrao",
+6.31687,
+-76.1345
+],
+[
+"Caicedo",
+6.40595,
+-75.9825
+]
+]
 },
 {
 "id": "puerto-nare",
@@ -510,7 +1837,34 @@
 "km": 107,
 "off": 82,
 "ref": "https://www.youtube.com/watch?v=4038zQwThBI",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"San Rafael",
+6.29549,
+-75.02801
+],
+[
+"San Carlos",
+6.1868,
+-74.9946
+],
+[
+"El Jordán",
+6.25326,
+-74.8275
+],
+[
+"Narices",
+6.21796,
+-74.763
+],
+[
+"Puerto Nare",
+6.18766,
+-74.5828
+]
+]
 },
 {
 "id": "aguadas-abejorral",
@@ -519,7 +1873,29 @@
 "km": 66,
 "off": 42,
 "ref": "https://www.youtube.com/watch?v=n12ZLZmfHuY",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Aguadas",
+5.61311,
+-75.4575
+],
+[
+"Arma",
+5.61523,
+-75.5401
+],
+[
+"Pantanillo",
+5.73095,
+-75.4922
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+]
+]
 },
 {
 "id": "taparto",
@@ -528,7 +1904,24 @@
 "km": 29,
 "off": 1,
 "ref": "https://www.youtube.com/watch?v=cDVcBarp3E0",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Andes",
+5.65561,
+-75.8776
+],
+[
+"Tapartó",
+5.68444,
+-75.9321
+],
+[
+"La Rochela",
+5.68769,
+-75.9911
+]
+]
 },
 {
 "id": "mata-tortugas",
@@ -537,7 +1930,24 @@
 "km": 17,
 "off": 13,
 "ref": "https://www.youtube.com/watch?v=b8gHfOCHcZE",
-"aviso": "La trocha de Cocorná a El Carmen no está en el mapa"
+"aviso": "La trocha de Cocorná a El Carmen no está en el mapa",
+"puntos": [
+[
+"Granada",
+6.1443,
+-75.18441
+],
+[
+"Cocorná",
+6.05801,
+-75.18591
+],
+[
+"El Carmen de Viboral",
+6.0828,
+-75.334
+]
+]
 },
 {
 "id": "zoncolan",
@@ -546,7 +1956,34 @@
 "km": 85,
 "off": 10,
 "ref": "https://www.youtube.com/watch?v=pg4U9fECf_o",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Girardota",
+6.377,
+-75.446
+],
+[
+"El Limonar",
+6.39,
+-75.486
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "carriel",
@@ -555,7 +1992,34 @@
 "km": 244,
 "off": 40,
 "ref": "https://www.youtube.com/watch?v=FDZwU3VtZ9I",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Jericó",
+5.79146,
+-75.7862
+],
+[
+"Buenos Aires",
+5.68315,
+-75.8352
+],
+[
+"Peñalisa",
+5.934,
+-75.8595
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "minas",
@@ -564,7 +2028,44 @@
 "km": 95,
 "off": 21,
 "ref": "https://www.youtube.com/watch?v=5k3RO29p5OU",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Caldas",
+6.09186,
+-75.63569
+],
+[
+"La Valeria",
+6.09341,
+-75.6488
+],
+[
+"Angelópolis",
+6.11154,
+-75.71028
+],
+[
+"Minas",
+6.06753,
+-75.69829
+],
+[
+"Amagá",
+6.0407,
+-75.70307
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "bellos-paisajes",
@@ -573,7 +2074,39 @@
 "km": 151,
 "off": 11,
 "ref": "https://www.youtube.com/watch?v=nwvn_yXsAeQ",
-"aviso": "El video muestra más destapado que el mapa"
+"aviso": "El video muestra más destapado que el mapa",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Caldas",
+6.09186,
+-75.63569
+],
+[
+"Fredonia",
+5.92706,
+-75.6718
+],
+[
+"Versalles",
+5.96579,
+-75.59001
+],
+[
+"Santa Bárbara",
+5.87437,
+-75.5679
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "despecho",
@@ -582,7 +2115,39 @@
 "km": 135,
 "off": 37,
 "ref": "https://www.youtube.com/watch?v=pBobuqGIKpY",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Sopetrán",
+6.50096,
+-75.7425
+],
+[
+"Los Cedros",
+6.49289,
+-75.68675
+],
+[
+"Poleal",
+6.45592,
+-75.66413
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "nubes",
@@ -591,7 +2156,39 @@
 "km": 117,
 "off": 13,
 "ref": "https://www.youtube.com/watch?v=9pRJJXmXdYc",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"San Jerónimo",
+6.44272,
+-75.72794
+],
+[
+"Poleal",
+6.45592,
+-75.66413
+],
+[
+"El Tambo",
+6.43406,
+-75.59809
+],
+[
+"Ovejas",
+6.39549,
+-75.6465
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "sombrero",
@@ -600,7 +2197,29 @@
 "km": 303,
 "off": 48,
 "ref": "https://www.youtube.com/watch?v=PC3HKRsoiyc",
-"aviso": "Comprobar por dónde baja al río Arma"
+"aviso": "Comprobar por dónde baja al río Arma",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Sonsón",
+5.71067,
+-75.31035
+],
+[
+"Aguadas",
+5.61311,
+-75.4575
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "tunel-verde",
@@ -609,7 +2228,34 @@
 "km": 379,
 "off": 19,
 "ref": "https://www.youtube.com/watch?v=BM9pGhT-3q4",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Doradal",
+5.902,
+-74.736
+],
+[
+"San Miguel",
+5.80718,
+-74.713
+],
+[
+"Doradal",
+5.902,
+-74.736
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "aguacate",
@@ -618,7 +2264,39 @@
 "km": 300,
 "off": 32,
 "ref": "https://www.youtube.com/watch?v=KGit8AR2BcY",
-"aviso": "De El Cairo a Támesis baja por La Pintada"
+"aviso": "De El Cairo a Támesis baja por La Pintada",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+],
+[
+"El Cairo",
+5.86648,
+-75.5464
+],
+[
+"La Pintada",
+5.74664,
+-75.6054
+],
+[
+"Támesis",
+5.66532,
+-75.71397
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "quesito",
@@ -627,7 +2305,29 @@
 "km": 130,
 "off": 18,
 "ref": "https://www.youtube.com/watch?v=gYd5msX7iZg",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Belmira",
+6.60678,
+-75.66746
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "cascadas",
@@ -636,7 +2336,39 @@
 "km": 168,
 "off": 4,
 "ref": "https://www.youtube.com/watch?v=rd73OO0k3lg",
-"aviso": "Llega hasta la vereda San José: el mirador no está en el mapa"
+"aviso": "Llega hasta la vereda San José: el mirador no está en el mapa",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"El Carmen de Viboral",
+6.0828,
+-75.334
+],
+[
+"La Chapa",
+6.05107,
+-75.3166
+],
+[
+"Vereda San José",
+5.98503,
+-75.24892
+],
+[
+"La Chapa",
+6.05107,
+-75.3166
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "calderas",
@@ -645,7 +2377,34 @@
 "km": 282,
 "off": 42,
 "ref": "https://www.youtube.com/watch?v=IGPn_9UOdqk",
-"aviso": "Falta la entrada a Charco Negro"
+"aviso": "Falta la entrada a Charco Negro",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Granada",
+6.1443,
+-75.18441
+],
+[
+"Santa Ana",
+6.07315,
+-75.1015
+],
+[
+"San Luis",
+6.04281,
+-74.99441
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "nevados",
@@ -654,7 +2413,39 @@
 "km": 747,
 "off": 46,
 "ref": "https://www.youtube.com/watch?v=h5vO1J5JwLU",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Manizales",
+5.07437,
+-75.50812
+],
+[
+"La Esperanza",
+5.01447,
+-75.34078
+],
+[
+"Murillo",
+4.87461,
+-75.17113
+],
+[
+"Santa Isabel",
+4.71443,
+-75.09883
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "selva-florencia",
@@ -663,7 +2454,59 @@
 "km": 474,
 "off": 132,
 "ref": "https://www.youtube.com/watch?v=gbcgYdKmNqQ",
-"aviso": ""
+"aviso": "",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"Doradal",
+5.902,
+-74.736
+],
+[
+"San Miguel",
+5.80718,
+-74.713
+],
+[
+"Norcasia",
+5.57586,
+-74.88816
+],
+[
+"Berlín",
+5.59581,
+-74.94993
+],
+[
+"Florencia",
+5.5248,
+-75.04168
+],
+[
+"Puente Linda",
+5.56789,
+-75.11395
+],
+[
+"Nariño",
+5.60918,
+-75.17625
+],
+[
+"Sonsón",
+5.71067,
+-75.31035
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "lengerke",
@@ -672,7 +2515,54 @@
 "km": 1073,
 "off": 119,
 "ref": "https://www.youtube.com/watch?v=u0N06QKaO50",
-"aviso": "No pasa por el puente Lengerke: esa vía no está en el mapa"
+"aviso": "No pasa por el puente Lengerke: esa vía no está en el mapa",
+"puntos": [
+[
+"Medellín",
+6.2476,
+-75.5699
+],
+[
+"San Vicente de Chucurí",
+6.88114,
+-73.41063
+],
+[
+"Betulia",
+6.90064,
+-73.28356
+],
+[
+"Zapatoca",
+6.81666,
+-73.26865
+],
+[
+"Galán",
+6.63791,
+-73.28745
+],
+[
+"Barichara",
+6.63572,
+-73.22344
+],
+[
+"Jordán",
+6.7327,
+-73.09611
+],
+[
+"Villanueva",
+6.67124,
+-73.1754
+],
+[
+"Medellín",
+6.2476,
+-75.5699
+]
+]
 },
 {
 "id": "cocuy",
@@ -681,7 +2571,49 @@
 "km": 296,
 "off": 40,
 "ref": "https://www.youtube.com/watch?v=Wf-eLpYEZF8",
-"aviso": "Empieza y termina en Soatá, Boyacá"
+"aviso": "Empieza y termina en Soatá, Boyacá",
+"puntos": [
+[
+"Soatá",
+6.33519,
+-72.68036
+],
+[
+"Boavita",
+6.33216,
+-72.60951
+],
+[
+"San Mateo",
+6.40176,
+-72.55598
+],
+[
+"El Cocuy",
+6.40767,
+-72.44575
+],
+[
+"Cabañas Kanwara",
+6.47144,
+-72.35458
+],
+[
+"Güicán",
+6.46168,
+-72.41199
+],
+[
+"Capitanejo",
+6.52918,
+-72.69826
+],
+[
+"Soatá",
+6.33519,
+-72.68036
+]
+]
 },
 {
 "id": "trampolin",
@@ -690,7 +2622,29 @@
 "km": 145,
 "off": 59,
 "ref": "https://www.youtube.com/watch?v=8IGzZfccUM4",
-"aviso": "Solo ida, de Pasto a Mocoa"
+"aviso": "Solo ida, de Pasto a Mocoa",
+"puntos": [
+[
+"Pasto",
+1.21403,
+-77.27851
+],
+[
+"El Encano",
+1.16269,
+-77.15631
+],
+[
+"San Francisco",
+1.17487,
+-76.87886
+],
+[
+"Mocoa",
+1.14663,
+-76.64823
+]
+]
 },
 {
 "id": "guajira",
@@ -699,6 +2653,38 @@
 "km": 496,
 "off": 193,
 "ref": "https://www.youtube.com/watch?v=af1AFKr3tZk",
-"aviso": "Empieza y termina en Riohacha. En el desierto hay muchas huellas: seguir al guía local"
+"aviso": "Empieza y termina en Riohacha. En el desierto hay muchas huellas: seguir al guía local",
+"puntos": [
+[
+"Riohacha",
+11.54494,
+-72.91505
+],
+[
+"Uribia",
+11.71486,
+-72.26578
+],
+[
+"Cabo de la Vela",
+12.19784,
+-72.14586
+],
+[
+"Punta Gallinas",
+12.45858,
+-71.66471
+],
+[
+"Uribia",
+11.71486,
+-72.26578
+],
+[
+"Riohacha",
+11.54494,
+-72.91505
+]
+]
 }
 ]

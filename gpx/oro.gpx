@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="rutas-vstrom-2027" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>Ruta del Oro: Nordeste (aproximada)</name><desc>Trazado aproximado sobre OpenStreetMap, sin probar en moto. Falta definir el recorrido; se trazó como referencia el Nordeste de octubre de 2026</desc></metadata>
+<metadata><name>Ruta del Oro: Nordeste (aproximada)</name><desc>Trazado aproximado sobre OpenStreetMap, sin probar en moto. Falta definir el recorrido; se trazó como referencia el Nordeste</desc></metadata>
 <wpt lat="6.5378" lon="-75.0886"><name>Cisneros</name></wpt>
 <wpt lat="6.59811" lon="-75.0108"><name>Yolombó</name></wpt>
 <wpt lat="6.67542" lon="-74.8422"><name>Yalí</name></wpt>

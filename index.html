@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <title>Rutas 2027</title>
 <meta name="description" content="Rutas en moto por Antioquia y Colombia: mapa, destapado, dificultad y videos">
 <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme:light)">
@@ -12,18 +12,39 @@
 <link rel="stylesheet" href="leaflet/leaflet.css"><link rel="stylesheet" href="app.css">
 </head>
 <body>
-<main id="listas">
-  <section id="v-rutas">
-    <div class="arriba"><h1>Rutas 2027</h1>
-      <input id="buscar" type="search" placeholder="Buscar ruta o pueblo" aria-label="Buscar ruta o pueblo" autocomplete="off">
-      <div class="fichas" id="filtros" role="group" aria-label="Filtros"></div></div>
-    <p id="cuenta" aria-live="polite"></p><div id="rutas"></div>
-  </section>
+<svg hidden><defs>
+  <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-yo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2.5V6m0 12v3.5M2.5 12H6m12 0h3.5"/></symbol>
+  <symbol id="i-grande" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+  <symbol id="i-chico" viewBox="0 0 24 24"><path d="M19 11h-6V5M5 13h6v6M13 11l7-7M11 13l-7 7"/></symbol>
+  <symbol id="i-atras" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+  <symbol id="i-sigue" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+  <symbol id="i-abre" viewBox="0 0 24 24"><path d="m5 9.5 7 7 7-7"/></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><path d="M12 4 2.8 20h18.4L12 4Zm0 6v5m0 2.3v.2"/></symbol>
+  <symbol id="i-compartir" viewBox="0 0 24 24"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8M5 12v8h14v-8"/></symbol>
+  <symbol id="i-bajar" viewBox="0 0 24 24"><path d="M12 4v11.5M7.5 11l4.5 4.5 4.5-4.5M5 20h14"/></symbol>
+  <symbol id="i-ir" viewBox="0 0 24 24"><path d="M20.5 3.5 3.5 10.8l7.2 2.5 2.5 7.2 7.3-17Z"/></symbol>
+</defs></svg>
+<h1 class="oculto">Rutas 2027</h1>
+<section id="marco" aria-label="Mapa de rutas">
+  <div id="mapa"></div>
+  <label id="busqueda"><svg class="ico" aria-hidden="true"><use href="#i-buscar"/></svg><input id="buscar" type="search" placeholder="Buscar ruta o pueblo" aria-label="Buscar ruta o pueblo" autocomplete="off" enterkeyhint="search"></label>
+  <div id="controles">
+    <button id="yo" aria-label="Mi ubicación" title="Mi ubicación"><svg class="ico" aria-hidden="true"><use href="#i-yo"/></svg></button>
+    <button id="agrandar" aria-label="Agrandar el mapa" title="Agrandar el mapa"><svg class="ico" aria-hidden="true"><use href="#i-grande"/></svg></button>
+  </div>
+  <div id="ley" hidden></div>
+  <div id="barra">
+    <button id="previa" aria-label="Ruta anterior"><svg class="ico" aria-hidden="true"><use href="#i-atras"/></svg></button>
+    <button id="actual" aria-live="polite"></button>
+    <button id="siguiente" aria-label="Ruta siguiente"><svg class="ico" aria-hidden="true"><use href="#i-sigue"/></svg></button>
+  </div>
+</section>
+<main id="lista">
+  <div id="filtros" role="group" aria-label="Filtros"></div>
+  <div id="resumen"><p id="cuenta" aria-live="polite">Cargando rutas…</p><button id="quitar" hidden>Quitar filtros</button></div>
+  <ul id="rutas"></ul>
   <p class="nota" id="pie"></p>
-</main>
-<main id="detalle" hidden>
-  <div id="marco"><div id="mapa"></div><button class="flota" id="volver">← Rutas</button><button class="flota" id="yo">Mi ubicación</button><button class="flota" id="agrandar">Agrandar</button></div>
-  <div class="cuerpo" id="cuerpo"></div>
 </main>
 <noscript>Esta página necesita JavaScript.</noscript>
 <script src="leaflet/leaflet.js"></script><script src="app.js"></script>
