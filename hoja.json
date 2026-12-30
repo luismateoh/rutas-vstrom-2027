@@ -168,7 +168,7 @@
    "estado": "parte",
    "alerta": "Vía San Rafael – Alejandría en arreglo",
    "alertaUrl": "https://www.laprensaoriente.info/region/embalses/con-aportes-comunitarios-y-gestion-institucional-avanza-la-recuperacion-de-la-via-alejandria-san-rafael/",
-   "notas": "En un video suben de San Rafael a Guatapé por trocha: 3 de 5, surcos lisos y empinados. Km calculados en mapa. Destapado: Guatapé – San Rafael por El Rosario 25, San Rafael – San Roque 16, San Roque – Santo Domingo 21 o más. La vía principal Guatapé – San Rafael es pavimento"
+   "notas": "También se puede subir de San Rafael a Guatapé por trocha: 3 de 5, surcos lisos y empinados. Km calculados en mapa. Destapado: Guatapé – San Rafael por El Rosario 25, San Rafael – San Roque 16, San Roque – Santo Domingo 21 o más. La vía principal Guatapé – San Rafael es pavimento"
   },
   {
    "id": "charcos",
@@ -194,7 +194,7 @@
    "estado": "no",
    "alerta": "⚠️ Bus quemado el 22 dic 2026 en La Unión – Sonsón",
    "alertaUrl": "https://www.infobae.com/colombia/2026/12/23/quemaron-un-bus-de-servicio-publico-en-la-via-la-union-sonson-antioquia-segundo-caso-en-cuatro-meses/",
-   "notas": "Con salvedad: de día y revisando noticias esa semana. En el video va casi toda por destapado, en seco; con lluvia hay un pantano hondo y una subida larga muy lisa. Los km destapados cuentan solo La Madera"
+   "notas": "Con salvedad: de día y revisando noticias esa semana. También se puede hacer casi toda por destapado, en seco; con lluvia hay un pantano hondo y una subida larga muy lisa. Los km destapados cuentan solo La Madera"
   },
   {
    "id": "la-luz",
@@ -207,7 +207,7 @@
    "estado": "parte",
    "alerta": "",
    "alertaUrl": "",
-   "notas": "Buena para iniciación: en el video le dan 1 de 5 en seco. Va por la vereda La Luz; una vía abandonada con una puerta y cruce de río"
+   "notas": "Buena para iniciación: 1 de 5 en seco. Va por la vereda La Luz; una vía abandonada con una puerta y cruce de río"
   },
   {
    "id": "palma-de-cera",
@@ -558,7 +558,7 @@
    "estado": "no",
    "alerta": "Puente Liborina – Buriticá sin confirmar",
    "alertaUrl": "https://www.elcolombiano.com/antioquia/muerte-obrero-cae-rio-cauca-obras-puente-entre-buritica-liborina-IM39607069",
-   "notas": "Abismos sobre el Cauca. Solo con experiencia. En dic 2026 un motero cruzó el Cauca en ferry para ir a La Angelina (Buriticá)"
+   "notas": "Abismos sobre el Cauca. Solo con experiencia. También se podría cruzar el Cauca en ferry para ir a La Angelina (Buriticá)"
   },
   {
    "id": "caracoli",
@@ -636,7 +636,7 @@
    "estado": "parte",
    "alerta": "",
    "alertaUrl": "",
-   "notas": "La más fácil: en el video la hacen en camioneta 4x4 y dicen que sirve para cualquier moto. Cascadas y fincas cafeteras"
+   "notas": "La más fácil: sirve para cualquier moto y también se puede hacer en camioneta 4x4. Cascadas y fincas cafeteras"
   },
   {
    "id": "frailejones",
@@ -688,7 +688,7 @@
    "estado": "parte",
    "alerta": "Suroeste: 316 homicidios en 2026",
    "alertaUrl": "https://www.bluradio.com/regiones/antioquia/esuroeste-antioqueno-ya-ajusto-316-homicidios-durante-2026-hay-preocupacion-de-autoridades-rg10",
-   "notas": "Dos cruces de río. El video sigue por la vía antigua a Jericó, que es más dura; el GPX va por la normal"
+   "notas": "Dos cruces de río. También se puede seguir por la vía antigua a Jericó, que es más dura; el GPX va por la normal"
   },
   {
    "id": "palermo-jardin",
