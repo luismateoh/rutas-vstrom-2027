@@ -1093,42 +1093,5 @@
    "alertaUrl": "https://elpulsocaribe.com/operativos-recuperan-vehiculos-robados-a-turistas-en-via-hacia-punta-gallinas-en-la-guajira/",
    "notas": "Los días y los km cuentan desde Riohacha. Arena, sol y peajes de las comunidades: ir con guía local y gasolina de reserva"
   }
- ],
- "calendario": [
-  {
-   "fecha": "9–11 ene",
-   "puente": "Puente de Reyes",
-   "destino": "",
-   "estado": "Sin propuesta",
-   "notas": ""
-  },
-  {
-   "fecha": "20–28 mar",
-   "puente": "San José + Semana Santa",
-   "destino": "Ecuador (hasta Quito)",
-   "estado": "Confirmada",
-   "notas": "Plan B: Ipiales, Popayán o desierto"
-  },
-  {
-   "fecha": "8–10 may",
-   "puente": "Ascensión",
-   "destino": "",
-   "estado": "Por definir",
-   "notas": "Ruta de 3 días. El 9 es Día de la Madre: decidir si se programa"
-  },
-  {
-   "fecha": "29–31 may",
-   "puente": "Corpus Christi",
-   "destino": "",
-   "estado": "Por definir",
-   "notas": "Ruta de 3 días"
-  },
-  {
-   "fecha": "5–7 jun",
-   "puente": "Sagrado Corazón",
-   "destino": "",
-   "estado": "Por definir",
-   "notas": "Ruta de 3 días"
-  }
  ]
 }

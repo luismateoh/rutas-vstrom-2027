@@ -7,7 +7,7 @@ button,input,select{font:inherit;color:inherit}
 a{color:inherit}
 :focus-visible{outline:3px solid #4dabf7;outline-offset:2px}
 [hidden]{display:none!important}
-#listas{max-width:760px;margin:0 auto;padding:0 14px calc(84px + env(safe-area-inset-bottom))}
+#listas{max-width:760px;margin:0 auto;padding:0 14px calc(24px + env(safe-area-inset-bottom))}
 .arriba{position:sticky;top:0;z-index:5;background:var(--fondo);padding:calc(12px + env(safe-area-inset-top)) 0 10px}
 h1{font-size:22px;margin:0 0 10px;line-height:1.2}
 #buscar{width:100%;height:48px;padding:0 14px;border:1px solid var(--linea);border-radius:12px;background:var(--carta)}
@@ -25,9 +25,6 @@ h1{font-size:22px;margin:0 0 10px;line-height:1.2}
 .datos{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:8px;font-size:15px}
 .datos b{font-weight:650}
 .hecha{color:var(--si);font-weight:600}.parte{color:var(--sua)}
-nav{position:fixed;inset:auto 0 0;z-index:900;display:flex;background:var(--carta);border-top:1px solid var(--linea);padding-bottom:env(safe-area-inset-bottom)}
-nav button{flex:1;height:60px;border:0;background:none;color:var(--sua);cursor:pointer;font-weight:600}
-nav button[aria-current=page]{color:var(--txt);box-shadow:inset 0 3px var(--off)}
 #detalle{max-width:760px;margin:0 auto;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 #marco{position:relative;height:48dvh;min-height:260px;background:var(--linea)}
 #mapa{height:100%}
@@ -59,5 +56,4 @@ body.grande #marco{position:fixed;inset:0;height:100dvh;z-index:1000}
 .fuentes a{display:block;padding:12px 0;border-bottom:1px solid var(--linea);text-decoration:none}
 .fuentes small,.nota{color:var(--sua);font-size:14px;display:block}
 .mas{width:100%;margin-top:10px}
-.cal{border-left:4px solid var(--linea)}.cal.conf{border-left-color:var(--si)}
 @media(min-width:1000px){#detalle{max-width:none;display:grid;grid-template-columns:1fr 430px;padding:0;height:100dvh}#marco{height:100dvh}.cuerpo{overflow:auto;padding:20px}#agrandar{display:none}}

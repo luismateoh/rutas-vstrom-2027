@@ -47,19 +47,6 @@ function listar() {
   if (!v.length) $('#rutas').append(nodo('button', { className: 'boton', textContent: 'Quitar filtros', onclick() { activos.clear(); sessionStorage.filtros = '[]'; $('#buscar').value = ''; listar() } }));
 }
 $('#buscar').oninput = listar;
-function calendario(cal) {
-  $('#cal').replaceChildren(...cal.map(c => {
-    const r = c.destino && rutas.find(r => r.nombre === c.destino || partir(r.nombre)[0] === c.destino);
-    return nodo(r ? 'a' : 'div', { className: 'carta cal' + (c.estado === 'Confirmada' ? ' conf' : ''), ...(r && { href: enlace(r.id) }) },
-      nodo('div', { className: 'fila' }, nodo('b', { textContent: c.fecha }), nodo('span', { className: c.estado === 'Confirmada' ? 'hecha' : 'parte', textContent: c.estado })),
-      nodo('h2', { textContent: c.destino || 'Sin destino todavía' }), nodo('p', { textContent: [c.puente, c.notas].filter(Boolean).join('. ') }));
-  }));
-}
-function vista(v) {
-  $('#v-rutas').hidden = v !== 'rutas'; $('#v-cal').hidden = v !== 'cal';
-  document.querySelectorAll('#nav button').forEach(b => b.dataset.v === v ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
-}
-$('#nav').onclick = e => { const v = e.target.dataset.v; if (v) { vista(v); scrollTo(0, 0) } };
 
 // ---- ficha ----
 let mapa, capa, punto, limites;
@@ -99,7 +86,7 @@ function grupo(titulo, l) {
   return [nodo('h2', { textContent: titulo }), ul, mas || null];
 }
 async function abrir(id) {
-  $('#listas').hidden = $('#nav').hidden = true; $('#detalle').hidden = false; scrollTo(0, 0);
+  $('#listas').hidden = true; $('#detalle').hidden = false; scrollTo(0, 0);
   if (!mapa) crearMapa();
   capa.clearLayers(); limites = null; mapa.invalidateSize();
   const r = porId[id]; document.title = r.nombre + ' · Rutas 2027';
@@ -131,7 +118,7 @@ function mostrar() {
   const id = new URLSearchParams(location.search).get('r');
   if (document.body.classList.contains('grande')) { document.body.classList.remove('grande'); $('#agrandar').textContent = 'Agrandar' }
   if (id && porId[id]) return abrir(id);
-  $('#detalle').hidden = true; $('#listas').hidden = $('#nav').hidden = false; document.title = 'Rutas 2027';
+  $('#detalle').hidden = true; $('#listas').hidden = false; document.title = 'Rutas 2027';
   if (id) $('#cuenta').textContent = 'No se encontró esa ruta. Elige otra de la lista.';
   scrollTo(0, scroll);
 }
@@ -143,7 +130,7 @@ onpopstate = mostrar;
     const t = Object.fromEntries(i.map(x => [x.id, x])); fuentes = f;
     rutas = h.rutas.filter(r => t[r.id]).map(r => ({ ...r, nombre: r.nombre || t[r.id].nombre, tipo: r.tipo || t[r.id].tipo, trazoKm: t[r.id].km, trazoOff: t[r.id].off, aviso: t[r.id].aviso }));
     porId = Object.fromEntries(rutas.map(r => [r.id, r]));
-    listar(); calendario(h.calendario);
+    listar();
     const [a, m, d] = h.fecha.split('-'); $('#pie').textContent = `Datos del ${+d} ${MES[m - 1]} ${a}. Confirma el estado de la vía y el orden público antes de salir.`;
     mostrar();
   } catch (e) { console.error(e); $('#cuenta').textContent = 'No se pudieron cargar las rutas. Revisa la conexión y vuelve a abrir la página.' }

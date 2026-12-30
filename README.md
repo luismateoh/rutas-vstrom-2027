@@ -1,6 +1,6 @@
 # Rutas 2027
 
-App para el celular con las rutas en moto y el calendario (se puede instalar y abre sin señal): <https://luismateoh.github.io/rutas-vstrom-2027/>. Cada ruta abre directo con `?r=<id>`.
+App para el celular con las rutas en moto (se puede instalar y abre sin señal): <https://luismateoh.github.io/rutas-vstrom-2027/>. Cada ruta abre directo con `?r=<id>`.
 
 Los trazados son aproximados: se calcularon sobre OpenStreetMap con Valhalla y BRouter y no se han probado en moto. Los kilómetros destapados salen de lo que diga el mapa.
 
