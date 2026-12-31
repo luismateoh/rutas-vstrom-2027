@@ -13,7 +13,7 @@ const maxDif = r => Math.max(0, ...(r.dif.match(/\d+/g) || []).map(Number));
 const conAlerta = r => r.alerta && !/^Sin noticias/.test(r.alerta);
 const FILTROS = [
   ['OFF', 'tipo', r => r.tipo === 'OFF'], ['Mixta', 'tipo', r => r.tipo === 'MIXTA'], ['ON', 'tipo', r => r.tipo === 'ON'],
-  ['1 día', 'dias', r => /^1/.test(r.dias)], ['2 días o más', 'dias', r => /[2-9]/.test(r.dias)],
+  ['Medio día', 'dias', r => r.dura === 'Medio día'], ['1 día', 'dias', r => /^1/.test(r.dura)], ['2 días', 'dias', r => /2/.test(r.dura)], ['3 días o más', 'dias', r => /[3-9]/.test(r.dura)],
   ['Dificultad hasta 3', 'dif', r => r.dif && maxDif(r) <= 3], ['Dificultad 4 o 5', 'dif', r => maxDif(r) >= 4],
   ['Sin hacer', 'hecha', r => r.estado !== 'si'], ['Sin alertas', 'alerta', r => !conAlerta(r)],
 ];
@@ -31,7 +31,11 @@ $('#quitar').onclick = limpiar;
 const partir = n => { const i = n.indexOf(': '); return i < 0 ? [n, ''] : [n.slice(0, i), n.slice(i + 2)] };
 const enlace = id => '?r=' + id;
 const km = r => r.km ? r.km + ' km' : r.trazoKm + ' km trazados';
-const dias = r => r.dias && r.dias + (r.dias === '1' ? ' día' : ' días');
+// Se calcula del trazado, con salida a las 7: 25 % más por ir en grupo y paradas de 1 h (medio día) o 2,5 h (día completo).
+const llegada = h => 7 + h * 1.25 + (h <= 4.8 ? 1 : 2.5);
+const hora = h => { const m = Math.round(h * 2) / 2, e = Math.floor(m); return `${(e + 11) % 12 + 1}${m % 1 ? ':30' : ''} ${e < 12 ? 'a. m.' : 'p. m.'}` };
+const duracion = r => { const j = r.jornadas; if (!j) return r.dias && r.dias + (r.dias === '1' ? ' día' : ' días'); if (j.length > 1) return j.length + ' días'; return j[0][2] <= 4.8 ? 'Medio día' : j[0][2] <= 7.6 ? '1 día' : '1 día largo o 2' };
+const dias = r => r.dura;
 function fila(r) {
   const [n, rec] = partir(r.nombre);
   const b = nodo('button', { className: 'ruta', onclick: () => elegir(actual === r.id ? null : r.id) },
@@ -100,10 +104,11 @@ $('#yo').onclick = () => mapa.locate({ setView: true, maxZoom: 13 });
 new ResizeObserver(() => { mapa.invalidateSize({ pan: false }); if (limites && actual) mapa.fitBounds(limites, { ...margen(), animate: false }) }).observe($('#mapa'));
 
 // ---- ruta elegida: se ve en el mapa y se abre en la misma lista ----
+const repartir = (l, n) => l.length <= n ? l : Array.from({ length: n }, (_, i) => l[Math.round(i * (l.length - 1) / (n - 1))]);   // Google Maps acepta 9 paradas
 function gmaps(p) {
   const c = p.map(x => x[1] + ',' + x[2]), u = new URL('https://www.google.com/maps/dir/?api=1&travelmode=driving');
   u.searchParams.set('origin', c[0]); u.searchParams.set('destination', c.at(-1));
-  if (c.length > 2) u.searchParams.set('waypoints', c.slice(1, -1).slice(0, 9).join('|'));
+  if (c.length > 2) u.searchParams.set('waypoints', repartir(c.slice(1, -1), 9).join('|'));
   return u.href;
 }
 async function compartir(r, b) {
@@ -120,7 +125,9 @@ function cuerpo(r) {
   const cifra = (t, v) => v ? nodo('div', {}, nodo('dt', { textContent: t }), nodo('dd', { textContent: v })) : null;
   const aviso = (...h) => nodo('p', { className: 'aviso' }, icono('alerta'), nodo('span', {}, ...h)), al = r.alerta.replace(/^⚠️\s*/, '');
   return nodo('div', { className: 'cuerpo' },
-    nodo('dl', { className: 'cifras' }, cifra('Destapado', r.off && r.off + (/\d$/.test(r.off) ? ' km' : '')), cifra('En el trazado', r.km === String(r.trazoKm) ? '' : `${r.trazoKm} km, ${r.trazoOff} destapados`)),
+    nodo('dl', { className: 'cifras' }, cifra('Destapado', r.off && r.off + (/\d$/.test(r.off) ? ' km' : '')), cifra('En el trazado', r.km === String(r.trazoKm) ? '' : `${r.trazoKm} km, ${r.trazoOff} destapados`),
+      r.jornadas?.length === 1 && r.jornadas[0][2] <= 7.6 ? cifra('Saliendo a las 7', 'regreso hacia las ' + hora(llegada(r.jornadas[0][2]))) : null),
+    r.jornadas?.length > 1 && nodo('ol', { className: 'jornadas' }, ...r.jornadas.map(([k, o, h], i) => nodo('li', {}, nodo('b', { textContent: `Día ${i + 1}` }), ` ${k} km, ${o} destapados, unas ${Math.max(1, Math.round(h))} h en moto`, r.noches[i] && nodo('small', { textContent: 'Dormir en ' + r.noches[i] })))),
     conAlerta(r) ? aviso(r.alertaUrl ? nodo('a', { ...ext, href: r.alertaUrl, textContent: al }) : al) : null,
     r.notas && nodo('p', { textContent: r.notas }),
     nodo('div', { className: 'botones' }, nodo('button', { className: 'boton', onclick() { compartir(r, this) } }, icono('compartir'), 'Compartir'),
@@ -190,7 +197,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && (grande() || actual
   try {
     const [h, i, f, l] = await Promise.all([json('hoja.json'), json('datos/indice.json'), json('fuentes.json'), json('datos/todas.json')]);
     const t = Object.fromEntries(i.map(x => [x.id, x])); fuentes = f; lineas = l;
-    rutas = h.rutas.filter(r => t[r.id] && l[r.id]).map(r => ({ ...r, nombre: r.nombre || t[r.id].nombre, tipo: r.tipo || t[r.id].tipo, trazoKm: t[r.id].km, trazoOff: t[r.id].off, aviso: t[r.id].aviso, puntos: t[r.id].puntos }));
+    rutas = h.rutas.filter(r => t[r.id] && l[r.id]).map(r => ({ ...r, nombre: r.nombre || t[r.id].nombre, tipo: r.tipo || t[r.id].tipo, trazoKm: t[r.id].km, trazoOff: t[r.id].off, aviso: t[r.id].aviso, puntos: t[r.id].puntos, noches: t[r.id].noches || [], jornadas: t[r.id].jornadas })); rutas.forEach(r => r.dura = duracion(r));
     porId = Object.fromEntries(rutas.map(r => [r.id, r]));
     const [a, m, d] = h.fecha.split('-'); $('#pie').textContent = `Datos del ${+d} ${MES[m - 1]} ${a}. Confirma el estado de la vía y el orden público antes de salir.`;
     const id = new URLSearchParams(location.search).get('r');

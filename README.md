@@ -4,7 +4,7 @@ App para el celular con las rutas en moto (se puede instalar y abre sin señal):
 
 Los trazados son aproximados: se calcularon sobre OpenStreetMap con Valhalla y BRouter y no se han probado en moto. Los kilómetros destapados salen de lo que diga el mapa.
 
-- `rutas.json`: lugares, puntos de paso, referencia y aviso de cada ruta. Un punto con `~` se une en línea recta porque la vía no está en el mapa.
+- `rutas.json`: lugares, puntos de paso, referencia y aviso de cada ruta. Un punto con `~` se une en línea recta porque la vía no está en el mapa. Con `>` se llega por carretera. Cada ruta empieza y termina en Medellín, en la bomba más cercana a la salida. `noches` separa las jornadas y `horas` fija una duración conocida.
 - Un punto con `>` se alcanza por carretera, sin buscar destapado (la llegada y el regreso).
 - `"destapado": true` en una ruta prefiere vías sin pavimentar (BRouter con `destapado.brf`).
 - `python3 trazar.py [id ...]`: vuelve a trazar y escribe `datos/` y `gpx/`. Después, `python3 trazar.py --indice`.

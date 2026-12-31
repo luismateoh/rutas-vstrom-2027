@@ -274,6 +274,20 @@
  "palma-de-cera": [
   {
    "tipo": "video",
+   "titulo": "Parte 1: CERRO MACHÍN / OFFROAD EN EL CRÁTER DEL VOLCÁN MÁS PELIGROSO DE COLOMBIA / TOLIMA / CAJAMARCA TOCHE",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-10",
+   "url": "https://www.youtube.com/watch?v=HwUoTB8yjmM"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: SANTUARIO DE LA PALMA DE CERA / OFFROAD TOCHE - SALENTO / NO ES EL VALLE DE COCORA / TOLIMA QUINDÍO",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-10",
+   "url": "https://www.youtube.com/watch?v=rS8HHeKgnDM"
+  },
+  {
+   "tipo": "video",
    "titulo": "Cómo llegar a Toche desde el Valle del Cauca | Ruta en moto hasta el Volcán Cerro Machín",
    "autor": "Expedición TP",
    "fecha": "2026-08",
@@ -505,6 +519,13 @@
  ],
  "horizontes": [
   {
+   "tipo": "video",
+   "titulo": "RUTA LECHERA / MEDELLÍN - ENTRERIOS - BELMIRA - SOPETRAN / DE NORTE A OCCIDENTE ANTIOQUEÑO 🌶🌶",
+   "autor": "Kenny Adventure",
+   "fecha": "2024-08",
+   "url": "https://www.youtube.com/watch?v=g9-ofhOsJgE"
+  },
+  {
    "tipo": "track",
    "titulo": "Belmira horizontes sopetran",
    "autor": "Wikiloc",
@@ -627,6 +648,62 @@
   }
  ],
  "marmol": [
+  {
+   "tipo": "video",
+   "titulo": "Parte 1: NAUFRAGIO, MOTO CAE AL RIO / RESERVA AGROECOLOGICA LOS MONOS / EXPEDICIÓN MAGDALENA MEDIO/ DIA 1",
+   "autor": "Kenny Adventure",
+   "fecha": "2024-12",
+   "url": "https://www.youtube.com/watch?v=sh7MVui0m7o"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: LOS VARADOS /ASÍ RESCATAMOS LA MOTO QUE NAUFRAGÓ / TRAVESÍA MAGDALENA MEDIO / COLOMBIA/DIA 1/CAP 2",
+   "autor": "Kenny Adventure",
+   "fecha": "2024-12",
+   "url": "https://www.youtube.com/watch?v=KL5grMUncB8"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 3: OFFROAD HACIENDA NAPOLES / CRUZAMOS EL RIO MAGDALENA EN FERRI / PUERTO BOYACA A ESTACIÓN COCORNÁ C3",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-02",
+   "url": "https://www.youtube.com/watch?v=si57KkrK2l0"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 4: ESTACION COCORNÁ / VÉRTIGO ATRAVESANDO EL RIO SOBRE EL PUENTE FERREO / TRAVESÍA MAGDALENA MEDIO/CAP4",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-02",
+   "url": "https://www.youtube.com/watch?v=PHTjuiK4sf0"
+  },
+  {
+   "tipo": "video",
+   "titulo": "RUTA MAGDALENA MEDIO / VIADUCTO FERREO / DORADAL - HACIENDA NAPOLES - PUENTE LATA - ESTACIÓN COCORNÁ",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-08",
+   "url": "https://www.youtube.com/watch?v=p_-_KbuMCZY"
+  },
+  {
+   "tipo": "video",
+   "titulo": "SUFRIEND0 CON LA BMW F800 GS / MAGDALENA MEDIO 2.0 OFFROAD EPICO / DORADAL - LA DANTA - SAN MIGUEL",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-04",
+   "url": "https://www.youtube.com/watch?v=OJcdZ0ZVcyI"
+  },
+  {
+   "tipo": "video",
+   "titulo": "¡LA TORTUR4! BMW F800GS / OFFROAD EPICO ¿SERÁ QUE LOGRAMOS SALIR? DORADAL - LA DANTA - SAN MIGUEL",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-04",
+   "url": "https://www.youtube.com/watch?v=7x7BtDrsV_c"
+  },
+  {
+   "tipo": "video",
+   "titulo": "EL ÚLTIMO ALIENTO / MAGDALENA MEDIO 2.0 / OFFROAD EPICO / DORADAL - LA DANTA - SAN MIGUEL / BMWF800",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-04",
+   "url": "https://www.youtube.com/watch?v=Jyv5gW1iG3k"
+  },
   {
    "tipo": "track",
    "titulo": "Rio claro la hermosa la danta sonson",
@@ -1115,6 +1192,20 @@
  ],
  "abismos": [
   {
+   "tipo": "video",
+   "titulo": "Parte 1: RUTA MORTAL / BORDEANDO EL RIO CAUCA POR ACANTILADOS, OFFROAD HACIA BURITICÁ Adrenalina Y Vértigo",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-11",
+   "url": "https://www.youtube.com/watch?v=lFxyv_ZomZk"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: OFFROAD - Buriticá a Santa Fe de Antioquia, Cruzamos el RÍO TONUSCO. KTM 390 ADVENTURE - CAP 2",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-11",
+   "url": "https://www.youtube.com/watch?v=jUp1OsLk9LE"
+  },
+  {
    "tipo": "track",
    "titulo": "Ruta medellin sopetran olaya liborina buritica santa fe de antioquia medellin",
    "autor": "Wikiloc",
@@ -1395,6 +1486,20 @@
  "mango": [
   {
    "tipo": "video",
+   "titulo": "Parte 1: RETIRO - JERICO / OFFROAD / ENCONTRAMOS LA VIA DESTROZADA, PANTANO, ROCAS Y RIO / KTM 390 ADVENTURE",
+   "autor": "Kenny Adventure",
+   "fecha": "2024-07",
+   "url": "https://www.youtube.com/watch?v=EvzX_R9JBSQ"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: CAIDAS - DERRUMBES / SUBIMOS POR UN RIO DE ROCAS / VIA ANTIGUA A JERICÓ DESTRUIDA / OFFROAD HEAVY",
+   "autor": "Kenny Adventure",
+   "fecha": "2024-07",
+   "url": "https://www.youtube.com/watch?v=QW3ghDluN7I"
+  },
+  {
+   "tipo": "video",
    "titulo": "RUTA DEL MANGO | TROCHA EN LA KAWASAKI KLE 500 | VÍA ANTIGUA A JERICÓ RÍO PIEDRAS RETIRO - FREDONIA",
    "autor": "Kenny Adventure",
    "fecha": "2026-12",
@@ -1420,62 +1525,97 @@
  "pescado-laureles": [
   {
    "tipo": "video",
-   "titulo": "TROCHA desde San Jeronimo hasta Sopetran y el PUENTE DE OCCIDENTE | Ruta ACCIDENTADA",
-   "autor": "Los De La Ruta",
-   "fecha": "2026-06",
-   "url": "https://www.youtube.com/watch?v=BVBoZX6yCxg"
+   "titulo": "Parte 1: SANTA FÉ DE ANTIOQUIA /  EL OFFROAD QUE NO CONOCES / ¿CÓMO HACERLA? / SOPETRAN - PUENTE DE OCCIDENTE",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-08",
+   "url": "https://www.youtube.com/watch?v=HXu5PHjWr8k"
   },
   {
    "tipo": "video",
-   "titulo": "RUTA A LA ZONA CAFETERA Y ALTA DE SANTA FE DE ANTIOQUIA / EL PESCADO Y LAURELES / CAICEDO - ANZA",
+   "titulo": "Parte 2: RUTA A LA ZONA CAFETERA Y ALTA DE SANTA FE DE ANTIOQUIA / EL PESCADO Y LAURELES / CAICEDO - ANZA",
    "autor": "Kenny Adventure",
    "fecha": "2025-09",
    "url": "https://www.youtube.com/watch?v=ZXotnYw_zdc"
   },
   {
    "tipo": "video",
-   "titulo": "SANTA FÉ DE ANTIOQUIA /  EL OFFROAD QUE NO CONOCES / ¿CÓMO HACERLA? / SOPETRAN - PUENTE DE OCCIDENTE",
-   "autor": "Kenny Adventure",
-   "fecha": "2025-08",
-   "url": "https://www.youtube.com/watch?v=HXu5PHjWr8k"
+   "titulo": "TROCHA desde San Jeronimo hasta Sopetran y el PUENTE DE OCCIDENTE | Ruta ACCIDENTADA",
+   "autor": "Los De La Ruta",
+   "fecha": "2026-06",
+   "url": "https://www.youtube.com/watch?v=BVBoZX6yCxg"
   }
  ],
  "altamira-urrao": [
+  {
+   "tipo": "video",
+   "titulo": "Parte 1: Travesía Urrao - Offroad Anzá y Altamira, Accidentes, Heridas y Paisajes, KTM 390 ADVENTURE CAP 1.",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-10",
+   "url": "https://www.youtube.com/watch?v=m4lEcASD8Is"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: Travesía URRAO - CAICEDO  Offroad -  Paisajes, Aventura en  KTM 390 ADVENTURE CAP 2",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-10",
+   "url": "https://www.youtube.com/watch?v=kEOFpHYdOz8"
+  },
   {
    "tipo": "track",
    "titulo": "Cangrejo – Altamira – Urrao – Caicedo",
    "autor": "Wikiloc",
    "fecha": "",
    "url": "https://www.wikiloc.com/trail-bike-trails/cangrejo-altamira-urrao-caicedo-156993626"
-  },
-  {
-   "tipo": "video",
-   "titulo": "Travesía URRAO - CAICEDO  Offroad -  Paisajes, Aventura en  KTM 390 ADVENTURE CAP 2",
-   "autor": "Kenny Adventure",
-   "fecha": "2023-10",
-   "url": "https://www.youtube.com/watch?v=kEOFpHYdOz8"
   }
  ],
  "puerto-nare": [
+  {
+   "tipo": "video",
+   "titulo": "Parte 1: Ruta a los Puertos 70% Offroad Magdalena Medio, capitulo 1, KTM 390 ADVENTURE, Puerto Nare La Sierra",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-08",
+   "url": "https://www.youtube.com/watch?v=CqR-gK4k3kE"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: Cap 2 Puertos en El Magdalena Medio San Rafael-San Carlos-La Sierra  Puerto Nare OffRoad KTM 390 ADV",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-08",
+   "url": "https://www.youtube.com/watch?v=4038zQwThBI"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 3: La Sierra - Puerto Nare, ¿Que Hacer? / Cuzamos el Río Magdalena en Ferri, con la KTM 390 ADVENTURE",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-09",
+   "url": "https://www.youtube.com/watch?v=xgl-OMTU3kM"
+  },
   {
    "tipo": "track",
    "titulo": "Medellín – San Rafael – San Carlos – Puerto Nare – Granada, 451 km",
    "autor": "Wikiloc",
    "fecha": "",
    "url": "https://es.wikiloc.com/rutas-moto-enduro/medellin-san-rafael-san-carlos-puerto-garza-puerto-nare-puerto-triunfo-san-luis-granada-medellin-85250511"
-  },
-  {
-   "tipo": "video",
-   "titulo": "Cap 2 Puertos en El Magdalena Medio San Rafael-San Carlos-La Sierra  Puerto Nare OffRoad KTM 390 ADV",
-   "autor": "Kenny Adventure",
-   "fecha": "2023-08",
-   "url": "https://www.youtube.com/watch?v=4038zQwThBI"
   }
  ],
  "aguadas-abejorral": [
   {
    "tipo": "video",
-   "titulo": "AGUADAS A ABEJORRAL POR OFFROAD / ¡EL REGRESO!  DE LA RUTA DEL MAÍZ Y CAFÉ  / CALDAS A ANTIOQUIA",
+   "titulo": "Parte 1: RUTA DEL MAÍZ / LA UNION - SONSON / ESPECTACULARES QUEBRADAS - RÍOS - CULTIVOS - PAISAJES / OFFROAD",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-10",
+   "url": "https://www.youtube.com/watch?v=Qubr6fYDPgc"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: RUTA DEL CAFÉ / POR LA TROCHA MÁS DIFÍCIL DE SONSÓN A AGUADAS ¡QUÉ SUBIDA! PAISAJE CULTURAL CAFETERO",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-10",
+   "url": "https://www.youtube.com/watch?v=PC3HKRsoiyc"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 3: AGUADAS A ABEJORRAL POR OFFROAD / ¡EL REGRESO!  DE LA RUTA DEL MAÍZ Y CAFÉ  / CALDAS A ANTIOQUIA",
    "autor": "Kenny Adventure",
    "fecha": "2026-10",
    "url": "https://www.youtube.com/watch?v=n12ZLZmfHuY"
@@ -1771,6 +1911,77 @@
    "autor": "Gorilon Pictures",
    "fecha": "2020-03",
    "url": "https://www.youtube.com/watch?v=3eYAcsg_T44"
+  }
+ ],
+ "malacate": [
+  {
+   "tipo": "video",
+   "titulo": "Parte 1: RUTA DEL MALACATE / PILOTO CAE AL RÍO / RETIRO - MONTEBELLO - ABEJORRAL / POR CAMINOS OFFROAD /GUÍA",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-08",
+   "url": "https://www.youtube.com/watch?v=j3zo-9Gfsz0"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: LA MALDICIÓN / RUTA DEL MALACATE / 175 KM DE OFFROAD / ABEJORRAL- ARMA - CASTILLA - SUPÍA / GUÍA 2",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-08",
+   "url": "https://www.youtube.com/watch?v=ahyeRdKXY6I"
+  }
+ ],
+ "tuneles-irra": [
+  {
+   "tipo": "video",
+   "titulo": "Parte 1: RUTA DE LA NARANJA OFFROAD MEDELLÍN A LA PINTADA BORDEANDO RÍO CAUCA KTM 390 ADVENTURE R TUNEL IRRA",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-06",
+   "url": "https://www.youtube.com/watch?v=vXT-Up2vAMA"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Parte 2: RUTA TÚNELES IRRA - PELIGR0 BORDEANDO EL RÍO CAUCA / KTM 390 ADVENTURE R ENTERRADA CON MURCIÉLAGOS",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-06",
+   "url": "https://www.youtube.com/watch?v=iFjR-f0DQBE"
+  }
+ ],
+ "dos-cordilleras": [
+  {
+   "tipo": "video",
+   "titulo": "RUTA DEL MAÍZ / LA UNION - SONSON / ESPECTACULARES QUEBRADAS - RÍOS - CULTIVOS - PAISAJES / OFFROAD",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-10",
+   "url": "https://www.youtube.com/watch?v=Qubr6fYDPgc"
+  },
+  {
+   "tipo": "video",
+   "titulo": "RUTA DEL CAFÉ / POR LA TROCHA MÁS DIFÍCIL DE SONSÓN A AGUADAS ¡QUÉ SUBIDA! PAISAJE CULTURAL CAFETERO",
+   "autor": "Kenny Adventure",
+   "fecha": "2026-10",
+   "url": "https://www.youtube.com/watch?v=PC3HKRsoiyc"
+  },
+  {
+   "tipo": "video",
+   "titulo": "LA MALDICIÓN / RUTA DEL MALACATE / 175 KM DE OFFROAD / ABEJORRAL- ARMA - CASTILLA - SUPÍA / GUÍA 2",
+   "autor": "Kenny Adventure",
+   "fecha": "2025-08",
+   "url": "https://www.youtube.com/watch?v=ahyeRdKXY6I"
+  }
+ ],
+ "vuelta-suroeste": [
+  {
+   "tipo": "video",
+   "titulo": "Travesía URRAO - CAICEDO Offroad - Paisajes, Aventura en KTM 390 ADVENTURE CAP 2",
+   "autor": "Kenny Adventure",
+   "fecha": "2023-10",
+   "url": "https://www.youtube.com/watch?v=kEOFpHYdOz8"
+  },
+  {
+   "tipo": "video",
+   "titulo": "PANTANO TRAS PANTANO / TITIRIBÍ A JARDIN OFFROAD / Cruzamos el Cauca en FERRI / SUROESTE ANTIOQUEÑO",
+   "autor": "Kenny Adventure",
+   "fecha": "2024-09",
+   "url": "https://www.youtube.com/watch?v=ai8a0s3glI8"
   }
  ]
 }

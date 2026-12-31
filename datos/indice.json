@@ -243,11 +243,24 @@
 "id": "barbosa-guarne",
 "tipo": "MIXTA",
 "nombre": "Barbosa – Santo Domingo – Alejandría – Concepción – San Vicente – Guarne",
-"km": 125,
+"km": 177,
 "off": 56,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/molino-viejo-santo-domingo-alejandria-concepcion-barbosa-san-cristobal-32748912",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+177,
+56,
+5.5
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Barbosa",
 6.43701,
@@ -277,6 +290,11 @@
 "Guarne",
 6.28001,
 -75.4426
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -284,11 +302,24 @@
 "id": "nordeste-mixta",
 "tipo": "MIXTA",
 "nombre": "Cisneros – Yolombó – Yalí – Maceo – San Roque – Santo Domingo",
-"km": 169,
+"km": 288,
 "off": 81,
 "ref": "",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+288,
+81,
+8.6
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Cisneros",
 6.5378,
@@ -318,6 +349,11 @@
 "Santo Domingo",
 6.47122,
 -75.16437
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -325,11 +361,24 @@
 "id": "embalses",
 "tipo": "OFF",
 "nombre": "Ruta de los Embalses: Guatapé – El Rosario – San Rafael – San Roque – Santo Domingo – Porce",
-"km": 122,
+"km": 244,
 "off": 48,
 "ref": "https://www.youtube.com/watch?v=a3W1hDEi4U8",
 "aviso": "El video de referencia entra por Alejandría",
+"noches": [],
+"jornadas": [
+[
+244,
+48,
+6.8
+]
+],
 "puntos": [
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
 [
 "Guatapé",
 6.23422,
@@ -359,6 +408,11 @@
 "Puente Gabino",
 6.55962,
 -75.2057
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -366,11 +420,24 @@
 "id": "charcos",
 "tipo": "OFF",
 "nombre": "Ruta de los Charcos: Granada – Santa Ana – Cocorná",
-"km": 48,
+"km": 190,
 "off": 29,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/guatape-santa-ana-cocorna-57991920",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+190,
+29,
+5.0
+]
+],
 "puntos": [
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
 [
 "Granada",
 6.1443,
@@ -385,6 +452,11 @@
 "Cocorná",
 6.05801,
 -75.18591
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -392,11 +464,24 @@
 "id": "ruta-del-maiz",
 "tipo": "OFF",
 "nombre": "Ruta del Maíz: El Carmen de Viboral – La Madera – La Unión – Mesopotamia – Sonsón",
-"km": 79,
+"km": 252,
 "off": 26,
 "ref": "https://www.youtube.com/watch?v=Qubr6fYDPgc",
 "aviso": "Mesopotamia – Puente Tasajo sale por pavimento: falta la trocha del video.",
+"noches": [],
+"jornadas": [
+[
+252,
+26,
+6.3
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "El Carmen de Viboral",
 6.0828,
@@ -441,6 +526,11 @@
 "Sonsón",
 5.71067,
 -75.31035
+],
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -448,11 +538,24 @@
 "id": "la-luz",
 "tipo": "OFF",
 "nombre": "Ruta de La Luz: La Unión – La Ceja – El Retiro – Versalles",
-"km": 60,
-"off": 31,
+"km": 143,
+"off": 22,
 "ref": "https://www.youtube.com/watch?v=Yy5bymOkdqE",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+143,
+22,
+3.8
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "La Unión",
 5.97377,
@@ -477,6 +580,11 @@
 "Versalles",
 5.96579,
 -75.59001
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -484,11 +592,37 @@
 "id": "palma-de-cera",
 "tipo": "OFF",
 "nombre": "Ruta de la Palma de Cera: Salento – Toche – Volcán Machín",
-"km": 84,
+"km": 684,
 "off": 78,
 "ref": "",
 "aviso": "",
+"noches": [
+"Salento",
+"Cajamarca"
+],
+"jornadas": [
+[
+267,
+0,
+5.9
+],
+[
+84,
+78,
+4.0
+],
+[
+333,
+0,
+7.4
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "Salento",
 4.6373,
@@ -508,6 +642,11 @@
 "Cajamarca",
 4.44196,
 -75.4268
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -515,11 +654,31 @@
 "id": "farallones",
 "tipo": "OFF",
 "nombre": "Ruta de los Farallones: Urrao – Carmen de Atrato – Ciudad Bolívar",
-"km": 95,
+"km": 344,
 "off": 57,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/jerico-parque-de-ciudad-bolivar-el-carmen-de-atrato-172352392",
 "aviso": "",
+"noches": [
+"Urrao"
+],
+"jornadas": [
+[
+157,
+0,
+3.5
+],
+[
+187,
+57,
+5.8
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
 [
 "Urrao",
 6.31687,
@@ -534,6 +693,11 @@
 "Ciudad Bolívar",
 5.85003,
 -76.0208
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -541,20 +705,40 @@
 "id": "pandora",
 "tipo": "OFF",
 "nombre": "La Pandora",
-"km": 343,
+"km": 635,
 "off": 0,
 "ref": "https://www.youtube.com/watch?v=v1ZuJHJ4kXs",
 "aviso": "Falta confirmar que sea el Bosque de Pandora; se trazó hasta El Peñón, Santander",
+"noches": [
+"El Peñón (Santander)"
+],
+"jornadas": [
+[
+317,
+0,
+7.0
+],
+[
+318,
+0,
+7.1
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ],
 [
 "El Peñón (Santander)",
 6.05575,
 -73.8149
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -562,11 +746,24 @@
 "id": "altiplano",
 "tipo": "OFF",
 "nombre": "Ruta del Altiplano: Porce – Santa Rosa de Osos",
-"km": 51,
+"km": 162,
 "off": 1,
 "ref": "",
 "aviso": "Sale casi todo por pavimento: falta definir por dónde va el destapado",
+"noches": [],
+"jornadas": [
+[
+162,
+1,
+3.6
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Puente Gabino",
 6.55962,
@@ -581,6 +778,11 @@
 "Santa Rosa de Osos",
 6.64532,
 -75.46146
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -588,11 +790,31 @@
 "id": "canon-del-cauca",
 "tipo": "OFF",
 "nombre": "Ruta del Cañón del Cauca: Liborina – Peque – Giraldo – Santa Fe",
-"km": 336,
+"km": 464,
 "off": 95,
 "ref": "",
 "aviso": "El paso directo de Liborina a Buriticá está sin confirmar; se trazó por Santa Fe",
+"noches": [
+"Peque"
+],
+"jornadas": [
+[
+259,
+45,
+7.0
+],
+[
+205,
+50,
+5.9
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
 [
 "Liborina",
 6.67813,
@@ -632,6 +854,11 @@
 "Santa Fe de Antioquia",
 6.5564,
 -75.828
+],
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
 ]
 ]
 },
@@ -639,11 +866,31 @@
 "id": "oro",
 "tipo": "OFF",
 "nombre": "Ruta del Oro: Nordeste",
-"km": 264,
+"km": 390,
 "off": 19,
 "ref": "",
 "aviso": "Falta definir el recorrido; se trazó como referencia el Nordeste",
+"noches": [
+"Segovia"
+],
+"jornadas": [
+[
+187,
+0,
+4.1
+],
+[
+204,
+19,
+5.1
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Cisneros",
 6.5378,
@@ -688,6 +935,11 @@
 "Cisneros",
 6.5378,
 -75.0886
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -695,11 +947,24 @@
 "id": "padre-marianito",
 "tipo": "OFF",
 "nombre": "Ruta del Padre Marianito: Puente Acacias – Guadalupe – Angostura",
-"km": 88,
+"km": 282,
 "off": 59,
 "ref": "",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+282,
+59,
+7.9
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Gómez Plata",
 6.68152,
@@ -719,6 +984,11 @@
 "Angostura",
 6.88581,
 -75.3349
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -726,11 +996,24 @@
 "id": "velo-de-novia",
 "tipo": "OFF",
 "nombre": "Ruta Velo de Novia: Santo Domingo – Alejandría – Guatapé",
-"km": 47,
+"km": 177,
 "off": 35,
 "ref": "",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+177,
+35,
+4.9
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Santo Domingo",
 6.47122,
@@ -745,18 +1028,51 @@
 "Guatapé",
 6.23422,
 -75.16175
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
 {
 "id": "horizontes",
 "tipo": "OFF",
-"nombre": "Ruta de Horizontes: Belmira – Horizontes – Sopetrán",
-"km": 46,
-"off": 43,
-"ref": "https://es.wikiloc.com/rutas-moto-trail/belmira-horizontes-sopetran-56759436",
+"nombre": "Ruta de Horizontes: Don Matías – Entrerríos – Belmira – Horizontes – Sopetrán",
+"km": 187,
+"off": 54,
+"ref": "https://www.youtube.com/watch?v=g9-ofhOsJgE",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+187,
+54,
+5.7
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
+[
+"Don Matías",
+6.4853,
+-75.3945
+],
+[
+"Riogrande",
+6.516,
+-75.4561
+],
+[
+"Peñón de Entrerríos",
+6.54177,
+-75.52262
+],
 [
 "Belmira",
 6.60678,
@@ -771,6 +1087,11 @@
 "Sopetrán",
 6.50096,
 -75.7425
+],
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
 ]
 ]
 },
@@ -778,11 +1099,24 @@
 "id": "mantequilla",
 "tipo": "OFF",
 "nombre": "Ruta Mantequilla: Angelópolis – Amagá – Titiribí – Armenia",
-"km": 62,
+"km": 123,
 "off": 35,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/armenia-mantequilla-titiribi-46047470",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+123,
+35,
+5.5
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "Angelópolis",
 6.11154,
@@ -802,22 +1136,67 @@
 "Armenia",
 6.15618,
 -75.78705
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
 {
 "id": "marmol",
 "tipo": "OFF",
-"nombre": "Ruta del Mármol: Río Claro – La Danta",
-"km": 43,
-"off": 12,
-"ref": "https://es.wikiloc.com/rutas-motociclismo/rio-claro-la-hermosa-la-danta-sonson-123090888",
+"nombre": "Ruta del Magdalena Medio: Los Monos – La Danta – San Miguel – Estación Cocorná",
+"km": 479,
+"off": 85,
+"ref": "https://www.youtube.com/watch?v=sh7MVui0m7o",
 "aviso": "",
+"noches": [
+"Doradal"
+],
+"jornadas": [
+[
+245,
+41,
+6.6
+],
+[
+234,
+44,
+6.4
+]
+],
 "puntos": [
 [
-"Río Claro",
-5.88966,
--74.8549
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
+[
+"Jerusalén",
+5.8969,
+-74.84733
+],
+[
+"Reserva Los Monos",
+5.86216,
+-74.87042
+],
+[
+"La Danta",
+5.83374,
+-74.82327
+],
+[
+"San Miguel",
+5.80718,
+-74.713
+],
+[
+"Puerto Triunfo",
+5.87612,
+-74.65739
 ],
 [
 "Doradal",
@@ -825,9 +1204,24 @@
 -74.736
 ],
 [
-"La Danta",
-5.83374,
--74.82327
+"Hacienda Nápoles",
+5.91421,
+-74.72125
+],
+[
+"Estación Cocorná",
+6.03466,
+-74.63872
+],
+[
+"Doradal",
+5.902,
+-74.736
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -835,11 +1229,31 @@
 "id": "ventanas",
 "tipo": "OFF",
 "nombre": "Ruta de las Ventanas: Jardín – Riosucio",
-"km": 53,
+"km": 327,
 "off": 37,
 "ref": "",
 "aviso": "",
+"noches": [
+"Jardín"
+],
+"jornadas": [
+[
+110,
+0,
+2.4
+],
+[
+217,
+37,
+5.9
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "Jardín",
 5.59905,
@@ -849,6 +1263,11 @@
 "Riosucio",
 5.42095,
 -75.70306
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -856,11 +1275,29 @@
 "id": "sal",
 "tipo": "OFF",
 "nombre": "Ruta de la Sal: Heliconia – Sevilla – Ebéjico",
-"km": 48,
+"km": 122,
 "off": 44,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/parque-de-heliconia-parque-ebejico-212076217",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+122,
+44,
+5.5
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
+[
+"San Antonio de Prado",
+6.18483,
+-75.6565
+],
 [
 "Heliconia",
 6.20764,
@@ -875,6 +1312,11 @@
 "Ebéjico",
 6.32653,
 -75.7685
+],
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
 ]
 ]
 },
@@ -882,11 +1324,24 @@
 "id": "salto-del-buey",
 "tipo": "OFF",
 "nombre": "Ruta del Salto del Buey: desde La Ceja",
-"km": 17,
-"off": 6,
+"km": 117,
+"off": 11,
 "ref": "",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+117,
+11,
+2.9
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "La Ceja",
 6.03095,
@@ -896,6 +1351,16 @@
 "Salto del Buey",
 5.93321,
 -75.4456
+],
+[
+"La Ceja",
+6.03095,
+-75.43162
+],
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -903,11 +1368,31 @@
 "id": "granadilla",
 "tipo": "OFF",
 "nombre": "Ruta de la Granadilla: Caicedo – Urrao",
-"km": 91,
-"off": 54,
+"km": 283,
+"off": 48,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/urrao-caicedo-santa-fe-medellin-13509480",
 "aviso": "",
+"noches": [
+"Urrao"
+],
+"jornadas": [
+[
+136,
+48,
+4.4
+],
+[
+147,
+0,
+3.3
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
 [
 "Santa Fe de Antioquia",
 6.5564,
@@ -922,6 +1407,11 @@
 "Urrao",
 6.31687,
 -76.1345
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -929,11 +1419,31 @@
 "id": "melcocho",
 "tipo": "OFF",
 "nombre": "Ruta del Melcocho: San Francisco – Pailanía",
-"km": 22,
-"off": 8,
+"km": 193,
+"off": 16,
 "ref": "",
 "aviso": "",
+"noches": [
+"Pailanía"
+],
+"jornadas": [
+[
+95,
+8,
+2.3
+],
+[
+97,
+8,
+2.4
+]
+],
 "puntos": [
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
 [
 "Cocorná",
 6.05801,
@@ -943,6 +1453,16 @@
 "Pailanía",
 5.97393,
 -75.1042
+],
+[
+"Cocorná",
+6.05801,
+-75.18591
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -950,11 +1470,31 @@
 "id": "petroglifos",
 "tipo": "OFF",
 "nombre": "Ruta de los Petroglifos: Támesis – Caramanta – Valparaíso",
-"km": 70,
+"km": 296,
 "off": 29,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/tamesis-caramanta-60124152",
 "aviso": "",
+"noches": [
+"Támesis"
+],
+"jornadas": [
+[
+113,
+0,
+2.5
+],
+[
+183,
+29,
+4.9
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "Támesis",
 5.66532,
@@ -969,6 +1509,11 @@
 "Valparaíso",
 5.61538,
 -75.6247
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -976,11 +1521,24 @@
 "id": "piedra-bola",
 "tipo": "OFF",
 "nombre": "Ruta de la Piedra Bola: Porce – Santa Rosa – Riogrande – San Pedro",
-"km": 128,
-"off": 35,
+"km": 187,
+"off": 33,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-santa-rosa-san-pedro-medellin-70-off-paisajes-espectaculares-235843066",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+187,
+33,
+7.5
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Puente Gabino",
 6.55962,
@@ -1010,6 +1568,11 @@
 "San Félix",
 6.33965,
 -75.6079
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -1017,11 +1580,24 @@
 "id": "lechera",
 "tipo": "OFF",
 "nombre": "Ruta Lechera: Ovejas – Riogrande – Don Matías",
-"km": 96,
-"off": 54,
+"km": 116,
+"off": 32,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-lechera-offroad-170680219",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+116,
+32,
+5.5
+]
+],
 "puntos": [
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
 [
 "San Félix",
 6.33965,
@@ -1048,9 +1624,9 @@
 -75.3945
 ],
 [
-"Girardota",
-6.377,
--75.446
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -1058,11 +1634,24 @@
 "id": "paramo",
 "tipo": "OFF",
 "nombre": "Ruta del Páramo: Liborina – San José – Entrerríos",
-"km": 109,
+"km": 246,
 "off": 68,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/liborina-a-entrerrios-off-road-77030801",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+246,
+68,
+7.4
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
 [
 "Liborina",
 6.67813,
@@ -1082,6 +1671,11 @@
 "Entrerríos",
 6.56738,
 -75.517
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -1089,11 +1683,24 @@
 "id": "nororiente",
 "tipo": "OFF",
 "nombre": "Ruta Nororiente: Cisneros – San Roque – San Rafael – Guatapé – Concepción",
-"km": 146,
+"km": 283,
 "off": 78,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/nort-oriente-antioquia-92499128",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+283,
+78,
+8.5
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Cisneros",
 6.5378,
@@ -1123,6 +1730,11 @@
 "Concepción",
 6.39532,
 -75.25932
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -1130,11 +1742,24 @@
 "id": "cerro-san-vicente",
 "tipo": "OFF",
 "nombre": "Ruta Cerro San Vicente: El Retiro – La Luz – Sabaletas – Santa Bárbara – El Cairo – Cerro San Vicente",
-"km": 96,
-"off": 68,
+"km": 227,
+"off": 83,
 "ref": "https://www.youtube.com/watch?v=wH-8bgYZme0",
 "aviso": "Comprobar la subida al cerro.",
+"noches": [],
+"jornadas": [
+[
+227,
+83,
+7.4
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "El Retiro",
 6.05727,
@@ -1169,6 +1794,21 @@
 "Cerro San Vicente",
 5.84531,
 -75.49
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+],
+[
+"La Ceja",
+6.03095,
+-75.43162
+],
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -1176,11 +1816,31 @@
 "id": "arrieros",
 "tipo": "OFF",
 "nombre": "Ruta de los Arrieros: Montebello – Abejorral – Sonsón – La Unión – El Carmen",
-"km": 185,
+"km": 286,
 "off": 90,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/montebello-abejorral-sonson-la-union-el-carmen-de-viboral-134158587",
 "aviso": "",
+"noches": [
+"Sonsón"
+],
+"jornadas": [
+[
+148,
+69,
+5.2
+],
+[
+137,
+21,
+3.6
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "Montebello",
 5.94586,
@@ -1210,6 +1870,11 @@
 "El Carmen de Viboral",
 6.0828,
 -75.334
+],
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -1217,11 +1882,24 @@
 "id": "colonos",
 "tipo": "OFF",
 "nombre": "Ruta de los Colonos: Mesopotamia – Abejorral – La Pintada",
-"km": 89,
+"km": 255,
 "off": 58,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/medellin-mesopotamia-abejorral-la-pintada-medellin-58189850",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+255,
+58,
+7.3
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "Mesopotamia",
 5.88449,
@@ -1236,6 +1914,11 @@
 "La Pintada",
 5.74664,
 -75.6054
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -1243,11 +1926,24 @@
 "id": "canalones",
 "tipo": "OFF",
 "nombre": "Ruta de los Canalones: San Antonio de Prado – Armenia – Titiribí – Bolombolo",
-"km": 105,
-"off": 62,
+"km": 181,
+"off": 78,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/san-antonio-de-prado-bolombolo-86837442",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+181,
+78,
+6.2
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "San Antonio de Prado",
 6.18483,
@@ -1272,6 +1968,11 @@
 "Bolombolo",
 5.97054,
 -75.8372
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -1279,15 +1980,23 @@
 "id": "frio",
 "tipo": "OFF",
 "nombre": "Ruta del Frío: Bello – Entrerríos – San José de la Montaña",
-"km": 115,
-"off": 54,
+"km": 244,
+"off": 47,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/bello-entrerrios-san-jose-de-la-montana-43211834",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+244,
+47,
+6.7
+]
+],
 "puntos": [
 [
-"Bello",
-6.33499,
--75.5582
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ],
 [
 "San Pedro",
@@ -1308,6 +2017,11 @@
 "San José de la Montaña",
 6.81693,
 -75.67561
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -1315,11 +2029,24 @@
 "id": "abismos",
 "tipo": "OFF",
 "nombre": "Ruta de los Abismos: Sopetrán – Olaya – Liborina – Buriticá – Santa Fe",
-"km": 108,
+"km": 207,
 "off": 53,
 "ref": "https://es.wikiloc.com/rutas-moto-trail/ruta-medellin-sopetran-olaya-liborina-buritica-santa-fe-de-antioquia-medellin-153032900",
 "aviso": "El cruce del Cauca entre Liborina y Buriticá no está en el mapa. De Buriticá a Santa Fe el trazado da un rodeo por destapado",
+"noches": [],
+"jornadas": [
+[
+207,
+53,
+7.0
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
 [
 "Sopetrán",
 6.50096,
@@ -1344,6 +2071,11 @@
 "Santa Fe de Antioquia",
 6.5564,
 -75.828
+],
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
 ]
 ]
 },
@@ -1351,11 +2083,24 @@
 "id": "caracoli",
 "tipo": "OFF",
 "nombre": "Ruta de los Motorrodillos: Santo Domingo – San Roque – Cristales – San José del Nus – Caracolí",
-"km": 70,
+"km": 240,
 "off": 45,
 "ref": "https://www.youtube.com/watch?v=9YmiKfqKJTo",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+240,
+45,
+6.6
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Santo Domingo",
 6.47122,
@@ -1380,6 +2125,11 @@
 "Caracolí",
 6.40927,
 -74.75669
+],
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -1387,11 +2137,24 @@
 "id": "los-santos",
 "tipo": "OFF",
 "nombre": "Ruta de los Santos: Cocorná – Santa Ana – San Carlos – San Rafael",
-"km": 75,
+"km": 255,
 "off": 47,
 "ref": "https://www.youtube.com/watch?v=ZVRyLJIxfeM",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+255,
+47,
+7.0
+]
+],
 "puntos": [
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
 [
 "Cocorná",
 6.05801,
@@ -1411,6 +2174,21 @@
 "San Rafael",
 6.29549,
 -75.02801
+],
+[
+"El Rosario",
+6.29293,
+-75.13901
+],
+[
+"Guatapé",
+6.23422,
+-75.16175
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -1418,11 +2196,24 @@
 "id": "papa",
 "tipo": "OFF",
 "nombre": "Ruta de la Papa: El Retiro – Montebello – Abejorral – Mesopotamia",
-"km": 104,
+"km": 210,
 "off": 73,
 "ref": "https://www.youtube.com/watch?v=CEjeH14GXqA",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+210,
+73,
+6.7
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "El Retiro",
 6.05727,
@@ -1447,6 +2238,11 @@
 "Mesopotamia",
 5.88449,
 -75.31579
+],
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -1454,11 +2250,24 @@
 "id": "volcanes",
 "tipo": "OFF",
 "nombre": "Ruta de los Volcanes: El Carmen – Mesopotamia – Abejorral",
-"km": 69,
+"km": 216,
 "off": 52,
 "ref": "https://www.youtube.com/watch?v=UM-nM7M4G4E",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+216,
+52,
+6.2
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "El Carmen de Viboral",
 6.0828,
@@ -1478,6 +2287,11 @@
 "Abejorral",
 5.79143,
 -75.42704
+],
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -1485,11 +2299,31 @@
 "id": "lechera-larga",
 "tipo": "OFF",
 "nombre": "Ruta Lechera Larga: Puente Gabino – San Pablo – Santa Rosa – Labores – San José – Liborina – Santa Fe",
-"km": 186,
-"off": 72,
+"km": 290,
+"off": 79,
 "ref": "https://www.youtube.com/watch?v=Fk2uFjQYPS0",
 "aviso": "",
+"noches": [
+"San José de la Montaña"
+],
+"jornadas": [
+[
+154,
+26,
+4.1
+],
+[
+136,
+53,
+4.5
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Puente Gabino",
 6.55962,
@@ -1529,6 +2363,11 @@
 "Santa Fe de Antioquia",
 6.5564,
 -75.828
+],
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
 ]
 ]
 },
@@ -1536,11 +2375,24 @@
 "id": "retiro-montebello",
 "tipo": "OFF",
 "nombre": "Ruta de las Fincas Cafeteras: El Retiro – Puente Peláez – Montebello",
-"km": 24,
+"km": 94,
 "off": 22,
 "ref": "https://www.youtube.com/watch?v=l0d4QW3fRSM",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+94,
+22,
+2.7
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "El Retiro",
 6.05727,
@@ -1555,6 +2407,11 @@
 "Montebello",
 5.94586,
 -75.52468
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -1562,11 +2419,24 @@
 "id": "frailejones",
 "tipo": "OFF",
 "nombre": "Ruta de los Frailejones: Copacabana – Riogrande – San Pedro – San Félix",
-"km": 96,
+"km": 112,
 "off": 55,
 "ref": "https://www.youtube.com/watch?v=08qeEa6lPmY",
 "aviso": "Falta la subida final al páramo de las Baldías",
+"noches": [],
+"jornadas": [
+[
+112,
+55,
+4.0
+]
+],
 "puntos": [
+[
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
+],
 [
 "Copacabana",
 6.3461,
@@ -1591,6 +2461,11 @@
 "San Félix",
 6.33965,
 -75.6079
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -1598,15 +2473,23 @@
 "id": "naranja",
 "tipo": "OFF",
 "nombre": "Ruta de la Naranja: La Estrella – Piedra Verde – Fredonia – Puente Iglesias – La Pintada",
-"km": 84,
+"km": 173,
 "off": 9,
 "ref": "https://www.youtube.com/watch?v=vXT-Up2vAMA",
 "aviso": "Comprobar Puente Iglesias – La Pintada: el video va por destapado junto al Cauca.",
+"noches": [],
+"jornadas": [
+[
+173,
+9,
+5.5
+]
+],
 "puntos": [
 [
-"La Estrella",
-6.1577,
--75.6433
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ],
 [
 "Piedra Verde",
@@ -1632,6 +2515,11 @@
 "La Pintada",
 5.74664,
 -75.6054
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -1639,11 +2527,29 @@
 "id": "balcon-occidente",
 "tipo": "OFF",
 "nombre": "Ruta Balcón de Occidente: Sopetrán – Llanadas – Horizontes – Belmira",
-"km": 49,
-"off": 38,
+"km": 189,
+"off": 52,
 "ref": "https://www.youtube.com/watch?v=AJpSRkRbjHs",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+189,
+52,
+5.6
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
+[
+"Alto de Boquerón",
+6.33352,
+-75.65402
+],
 [
 "Sopetrán",
 6.50096,
@@ -1663,6 +2569,16 @@
 "Belmira",
 6.60678,
 -75.66746
+],
+[
+"San Pedro",
+6.46181,
+-75.556
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -1670,11 +2586,24 @@
 "id": "mango",
 "tipo": "OFF",
 "nombre": "Ruta del Mango: El Retiro – La Luz – Versalles – Fredonia – Puente Iglesias – Jericó",
-"km": 104,
+"km": 222,
 "off": 39,
 "ref": "https://www.youtube.com/watch?v=BanP1PPPzl4",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+222,
+39,
+6.0
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
 [
 "El Retiro",
 6.05727,
@@ -1704,6 +2633,11 @@
 "Jericó",
 5.79146,
 -75.7862
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -1711,11 +2645,31 @@
 "id": "palermo-jardin",
 "tipo": "OFF",
 "nombre": "Ruta del Cardamomo: Puente Iglesias – Palermo – Palocabildo – Buenos Aires – Jardín",
-"km": 79,
+"km": 271,
 "off": 50,
 "ref": "https://www.youtube.com/watch?v=ai8a0s3glI8",
 "aviso": "",
+"noches": [
+"Jardín"
+],
+"jornadas": [
+[
+152,
+50,
+4.8
+],
+[
+119,
+0,
+2.6
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "Puente Iglesias",
 5.83167,
@@ -1740,6 +2694,11 @@
 "Jardín",
 5.59905,
 -75.8191
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -1747,11 +2706,29 @@
 "id": "pescado-laureles",
 "tipo": "OFF",
 "nombre": "Ruta del Café de Altura: Sopetrán – Puente de Occidente – El Pescado – Laureles – Caicedo – Anzá",
-"km": 110,
-"off": 38,
+"km": 272,
+"off": 52,
 "ref": "https://www.youtube.com/watch?v=ZXotnYw_zdc",
 "aviso": "La vía de Laureles a Caicedo no está en el mapa",
+"noches": [],
+"jornadas": [
+[
+272,
+52,
+8.3
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
+[
+"Alto de Boquerón",
+6.33352,
+-75.65402
+],
 [
 "Sopetrán",
 6.50096,
@@ -1796,6 +2773,11 @@
 "Anzá",
 6.30345,
 -75.854
+],
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
 ]
 ]
 },
@@ -1803,11 +2785,31 @@
 "id": "altamira-urrao",
 "tipo": "OFF",
 "nombre": "Ruta de Altamira: Anzá – Altamira – Urrao – Caicedo",
-"km": 111,
-"off": 52,
+"km": 291,
+"off": 67,
 "ref": "https://www.youtube.com/watch?v=kEOFpHYdOz8",
 "aviso": "",
+"noches": [
+"Urrao"
+],
+"jornadas": [
+[
+154,
+20,
+4.0
+],
+[
+137,
+48,
+4.4
+]
+],
 "puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
 [
 "Anzá",
 6.30345,
@@ -1827,6 +2829,16 @@
 "Caicedo",
 6.40595,
 -75.9825
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+],
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
 ]
 ]
 },
@@ -1834,11 +2846,41 @@
 "id": "puerto-nare",
 "tipo": "OFF",
 "nombre": "Ruta de los Puertos: San Rafael – San Carlos – El Jordán – Narices – Puerto Nare",
-"km": 107,
+"km": 436,
 "off": 82,
 "ref": "https://www.youtube.com/watch?v=4038zQwThBI",
 "aviso": "",
+"noches": [
+"Puerto Nare"
+],
+"jornadas": [
+[
+212,
+82,
+7.0
+],
+[
+224,
+0,
+5.0
+]
+],
 "puntos": [
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
+[
+"Guatapé",
+6.23422,
+-75.16175
+],
+[
+"El Rosario",
+6.29293,
+-75.13901
+],
 [
 "San Rafael",
 6.29549,
@@ -1863,18 +2905,78 @@
 "Puerto Nare",
 6.18766,
 -74.5828
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
 {
 "id": "aguadas-abejorral",
 "tipo": "OFF",
-"nombre": "Ruta del Café: Aguadas – Arma – Pantanillo – Abejorral",
-"km": 66,
-"off": 42,
+"nombre": "Ruta del Maíz y el Café: La Unión – Sonsón – Aguadas – Arma – Abejorral",
+"km": 307,
+"off": 92,
 "ref": "https://www.youtube.com/watch?v=n12ZLZmfHuY",
-"aviso": "",
+"aviso": "Mesopotamia – Puente Tasajo sale por pavimento: falta la trocha del video.",
+"noches": [
+"Aguadas"
+],
+"jornadas": [
+[
+157,
+50,
+4.9
+],
+[
+150,
+42,
+4.5
+]
+],
 "puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
+[
+"La Unión",
+5.97377,
+-75.3613
+],
+[
+"Por veredas 1",
+5.927,
+-75.3452
+],
+[
+"Por veredas 2",
+5.9145,
+-75.3371
+],
+[
+"Mesopotamia",
+5.88449,
+-75.31579
+],
+[
+"Puente Tasajo",
+5.78108,
+-75.30695
+],
+[
+"Tasajo",
+5.76159,
+-75.28688
+],
+[
+"Sonsón",
+5.71067,
+-75.31035
+],
 [
 "Aguadas",
 5.61311,
@@ -1894,6 +2996,11 @@
 "Abejorral",
 5.79143,
 -75.42704
+],
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -1901,11 +3008,24 @@
 "id": "taparto",
 "tipo": "MIXTA",
 "nombre": "Chorros de Tapartó: Andes – Tapartó – La Rochela",
-"km": 29,
+"km": 236,
 "off": 1,
 "ref": "https://www.youtube.com/watch?v=cDVcBarp3E0",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+236,
+1,
+5.3
+]
+],
 "puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
 [
 "Andes",
 5.65561,
@@ -1920,6 +3040,11 @@
 "La Rochela",
 5.68769,
 -75.9911
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -1927,11 +3052,24 @@
 "id": "mata-tortugas",
 "tipo": "OFF",
 "nombre": "La Mata Tortugas: Granada – Cocorná – El Carmen de Viboral",
-"km": 17,
+"km": 137,
 "off": 13,
 "ref": "https://www.youtube.com/watch?v=b8gHfOCHcZE",
 "aviso": "La trocha de Cocorná a El Carmen no está en el mapa",
+"noches": [],
+"jornadas": [
+[
+137,
+13,
+6
+]
+],
 "puntos": [
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
+],
 [
 "Granada",
 6.1443,
@@ -1946,22 +3084,35 @@
 "El Carmen de Viboral",
 6.0828,
 -75.334
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
 {
 "id": "zoncolan",
 "tipo": "OFF",
-"nombre": "Ruta del Zoncolán: Girardota – El Limonar – San Pedro",
-"km": 85,
-"off": 10,
+"nombre": "Ruta del Zoncolán: Girardota – El Limonar – San Pedro – Ovejas – San Félix",
+"km": 74,
+"off": 20,
 "ref": "https://www.youtube.com/watch?v=pg4U9fECf_o",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+74,
+20,
+2.2
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ],
 [
 "Girardota",
@@ -1979,9 +3130,19 @@
 -75.556
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Ovejas",
+6.39549,
+-75.6465
+],
+[
+"San Félix",
+6.33965,
+-75.6079
+],
+[
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -1989,15 +3150,23 @@
 "id": "carriel",
 "tipo": "OFF",
 "nombre": "Ruta del Carriel: Jericó – Buenos Aires – Peñalisa",
-"km": 244,
+"km": 213,
 "off": 40,
 "ref": "https://www.youtube.com/watch?v=FDZwU3VtZ9I",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+213,
+40,
+5.9
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ],
 [
 "Jericó",
@@ -2015,25 +3184,33 @@
 -75.8595
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
 {
 "id": "minas",
 "tipo": "OFF",
-"nombre": "Ruta de las Minas: Caldas – Angelópolis – Minas – Amagá",
-"km": 95,
-"off": 21,
+"nombre": "Ruta de las Minas: Caldas – Angelópolis – Minas – Amagá – Piedra Verde – Fredonia",
+"km": 113,
+"off": 39,
 "ref": "https://www.youtube.com/watch?v=5k3RO29p5OU",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+113,
+39,
+3.6
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ],
 [
 "Caldas",
@@ -2061,9 +3238,19 @@
 -75.70307
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Piedra Verde",
+5.97455,
+-75.644
+],
+[
+"Fredonia",
+5.92706,
+-75.6718
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -2071,15 +3258,23 @@
 "id": "bellos-paisajes",
 "tipo": "OFF",
 "nombre": "Ruta de los Bellos Paisajes: Caldas – Fredonia – Versalles – Santa Bárbara",
-"km": 151,
+"km": 120,
 "off": 11,
 "ref": "https://www.youtube.com/watch?v=nwvn_yXsAeQ",
 "aviso": "El video muestra más destapado que el mapa",
+"noches": [],
+"jornadas": [
+[
+120,
+11,
+3.0
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ],
 [
 "Caldas",
@@ -2102,9 +3297,9 @@
 -75.5679
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -2112,15 +3307,23 @@
 "id": "despecho",
 "tipo": "OFF",
 "nombre": "Ruta del Despecho: Sopetrán – Los Cedros – Poleal – San Pedro",
-"km": 135,
+"km": 122,
 "off": 37,
 "ref": "https://www.youtube.com/watch?v=pBobuqGIKpY",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+122,
+37,
+3.7
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Éxito Robledo",
+6.2732,
+-75.59382
 ],
 [
 "Sopetrán",
@@ -2143,9 +3346,9 @@
 -75.556
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -2153,15 +3356,23 @@
 "id": "nubes",
 "tipo": "OFF",
 "nombre": "Ruta de las Nubes: San Jerónimo – Poleal – El Tambo – Ovejas",
-"km": 117,
-"off": 13,
+"km": 103,
+"off": 19,
 "ref": "https://www.youtube.com/watch?v=9pRJJXmXdYc",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+103,
+19,
+2.8
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Éxito Robledo",
+6.2732,
+-75.59382
 ],
 [
 "San Jerónimo",
@@ -2184,9 +3395,9 @@
 -75.6465
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -2194,15 +3405,30 @@
 "id": "sombrero",
 "tipo": "OFF",
 "nombre": "Ruta del Sombrero: Sonsón – río Arma – Aguadas",
-"km": 303,
+"km": 286,
 "off": 48,
 "ref": "https://www.youtube.com/watch?v=PC3HKRsoiyc",
 "aviso": "Comprobar por dónde baja al río Arma",
+"noches": [
+"Aguadas"
+],
+"jornadas": [
+[
+152,
+41,
+4.5
+],
+[
+134,
+7,
+3.2
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Texaco San Diego",
+6.23671,
+-75.56998
 ],
 [
 "Sonsón",
@@ -2215,9 +3441,9 @@
 -75.4575
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -2225,15 +3451,23 @@
 "id": "tunel-verde",
 "tipo": "OFF",
 "nombre": "Ruta del Túnel Verde: San Miguel – Doradal",
-"km": 379,
+"km": 362,
 "off": 19,
 "ref": "https://www.youtube.com/watch?v=BM9pGhT-3q4",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+362,
+19,
+8.6
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ],
 [
 "Doradal",
@@ -2251,9 +3485,9 @@
 -74.736
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -2261,15 +3495,23 @@
 "id": "aguacate",
 "tipo": "OFF",
 "nombre": "Ruta del Aguacate: Abejorral – El Cairo – Támesis",
-"km": 300,
+"km": 283,
 "off": 32,
 "ref": "https://www.youtube.com/watch?v=KGit8AR2BcY",
 "aviso": "De El Cairo a Támesis baja por La Pintada",
+"noches": [],
+"jornadas": [
+[
+283,
+32,
+7.2
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Texaco San Diego",
+6.23671,
+-75.56998
 ],
 [
 "Abejorral",
@@ -2292,9 +3534,9 @@
 -75.71397
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -2302,15 +3544,23 @@
 "id": "quesito",
 "tipo": "OFF",
 "nombre": "Ruta del Quesito: Belmira – San Pedro",
-"km": 130,
+"km": 113,
 "off": 18,
 "ref": "https://www.youtube.com/watch?v=gYd5msX7iZg",
 "aviso": "",
+"noches": [],
+"jornadas": [
+[
+113,
+18,
+3.0
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ],
 [
 "Belmira",
@@ -2323,9 +3573,9 @@
 -75.556
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -2333,15 +3583,23 @@
 "id": "cascadas",
 "tipo": "OFF",
 "nombre": "Ruta de las Cascadas: El Carmen de Viboral – Mirador del Valle de las Cascadas",
-"km": 168,
+"km": 170,
 "off": 4,
 "ref": "https://www.youtube.com/watch?v=rd73OO0k3lg",
 "aviso": "Llega hasta la vereda San José: el mirador no está en el mapa",
+"noches": [],
+"jornadas": [
+[
+170,
+4,
+3.9
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Texaco San Diego",
+6.23671,
+-75.56998
 ],
 [
 "El Carmen de Viboral",
@@ -2364,9 +3622,9 @@
 -75.3166
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -2374,15 +3632,23 @@
 "id": "calderas",
 "tipo": "OFF",
 "nombre": "Ruta del Cañón del Calderas: Granada – Santa Ana – San Luis",
-"km": 282,
+"km": 265,
 "off": 42,
 "ref": "https://www.youtube.com/watch?v=IGPn_9UOdqk",
 "aviso": "Falta la entrada a Charco Negro",
+"noches": [],
+"jornadas": [
+[
+265,
+42,
+7.1
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ],
 [
 "Granada",
@@ -2400,9 +3666,9 @@
 -74.99441
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ]
 ]
 },
@@ -2410,15 +3676,36 @@
 "id": "nevados",
 "tipo": "OFF",
 "nombre": "Ruta de los Nevados: Manizales – Murillo – Santa Isabel",
-"km": 747,
+"km": 744,
 "off": 46,
 "ref": "https://www.youtube.com/watch?v=h5vO1J5JwLU",
 "aviso": "",
+"noches": [
+"Manizales",
+"Santa Isabel"
+],
+"jornadas": [
+[
+206,
+0,
+4.6
+],
+[
+133,
+46,
+4.2
+],
+[
+405,
+0,
+9.0
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ],
 [
 "Manizales",
@@ -2441,9 +3728,9 @@
 -75.09883
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 },
@@ -2451,15 +3738,36 @@
 "id": "selva-florencia",
 "tipo": "OFF",
 "nombre": "Ruta de la Selva de Florencia: San Miguel – Norcasia – Florencia – Nariño – Sonsón",
-"km": 474,
+"km": 464,
 "off": 132,
 "ref": "https://www.youtube.com/watch?v=gbcgYdKmNqQ",
 "aviso": "",
+"noches": [
+"Norcasia",
+"Nariño"
+],
+"jornadas": [
+[
+233,
+57,
+6.8
+],
+[
+86,
+74,
+4.0
+],
+[
+146,
+1,
+3.3
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Primax Zamora (Bello)",
+6.31088,
+-75.55083
 ],
 [
 "Doradal",
@@ -2502,9 +3810,9 @@
 -75.31035
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Texaco San Diego",
+6.23671,
+-75.56998
 ]
 ]
 },
@@ -2512,15 +3820,42 @@
 "id": "lengerke",
 "tipo": "OFF",
 "nombre": "Ruta de Lengerke: Betulia – Zapatoca – Galán – Barichara – Jordán – Villanueva",
-"km": 1073,
+"km": 1044,
 "off": 119,
 "ref": "https://www.youtube.com/watch?v=u0N06QKaO50",
 "aviso": "No pasa por el puente Lengerke: esa vía no está en el mapa",
+"noches": [
+"San Vicente de Chucurí",
+"Zapatoca",
+"Villanueva"
+],
+"jornadas": [
+[
+372,
+0,
+8.3
+],
+[
+69,
+35,
+2.5
+],
+[
+123,
+84,
+5.1
+],
+[
+480,
+0,
+10.7
+]
+],
 "puntos": [
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ],
 [
 "San Vicente de Chucurí",
@@ -2558,9 +3893,9 @@
 -73.1754
 ],
 [
-"Medellín",
-6.2476,
--75.5699
+"Terpel La Paloma (Bello)",
+6.3471,
+-75.52059
 ]
 ]
 },
@@ -2684,6 +4019,355 @@
 "Riohacha",
 11.54494,
 -72.91505
+]
+]
+},
+{
+"id": "malacate",
+"tipo": "OFF",
+"nombre": "Ruta del Malacate: El Retiro – Montebello – Abejorral – Arma – Castilla – La Felisa",
+"km": 322,
+"off": 104,
+"ref": "https://www.youtube.com/watch?v=ahyeRdKXY6I",
+"aviso": "El cruce del Cauca en malacate (garrucha) no está en el mapa: va en línea recta. Llamar antes; si está cerrado, hay que devolverse por Aguadas o Pácora",
+"noches": [
+"Castilla"
+],
+"jornadas": [
+[
+184,
+104,
+7.0
+],
+[
+138,
+0,
+4.5
+]
+],
+"puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
+[
+"El Retiro",
+6.05727,
+-75.50261
+],
+[
+"La Luz",
+5.99253,
+-75.5192
+],
+[
+"Montebello",
+5.94586,
+-75.52468
+],
+[
+"Abejorral",
+5.79143,
+-75.42704
+],
+[
+"Pantanillo",
+5.73095,
+-75.4922
+],
+[
+"Arma",
+5.61523,
+-75.5401
+],
+[
+"Castilla",
+5.53098,
+-75.52636
+],
+[
+"La Felisa",
+5.38274,
+-75.60279
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+]
+]
+},
+{
+"id": "tuneles-irra",
+"tipo": "OFF",
+"nombre": "Ruta de los Túneles de Irra: Piedra Verde – Fredonia – La Pintada – La Felisa – Irra",
+"km": 301,
+"off": 9,
+"ref": "https://www.youtube.com/watch?v=iFjR-f0DQBE",
+"aviso": "Comprobar La Felisa – Irra: los túneles van por la vía vieja del tren, al otro lado del Cauca",
+"noches": [],
+"jornadas": [
+[
+301,
+9,
+8
+]
+],
+"puntos": [
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+],
+[
+"Piedra Verde",
+5.97455,
+-75.644
+],
+[
+"Fredonia",
+5.92706,
+-75.6718
+],
+[
+"Murrapal",
+5.90383,
+-75.691
+],
+[
+"Puente Iglesias",
+5.83167,
+-75.7084
+],
+[
+"La Pintada",
+5.74664,
+-75.6054
+],
+[
+"La Felisa",
+5.38274,
+-75.60279
+],
+[
+"Irra",
+5.2704,
+-75.66672
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+]
+]
+},
+{
+"id": "dos-cordilleras",
+"tipo": "OFF",
+"nombre": "Vuelta de las Dos Cordilleras: Sonsón – Aguadas – Castilla – Riosucio – Jardín",
+"km": 420,
+"off": 139,
+"ref": "https://www.youtube.com/watch?v=PC3HKRsoiyc",
+"aviso": "Vuelta armada uniendo tramos de varias rutas: nadie la ha grabado completa. El malacate de Castilla a La Felisa va en línea recta: llamar antes; si está cerrado, se baja de Aguadas a La Pintada",
+"noches": [
+"Aguadas",
+"Riosucio"
+],
+"jornadas": [
+[
+156,
+49,
+4.8
+],
+[
+87,
+29,
+4.2
+],
+[
+177,
+60,
+5.6
+]
+],
+"puntos": [
+[
+"Texaco San Diego",
+6.23671,
+-75.56998
+],
+[
+"La Unión",
+5.97377,
+-75.3613
+],
+[
+"Por veredas 1",
+5.927,
+-75.3452
+],
+[
+"Por veredas 2",
+5.9145,
+-75.3371
+],
+[
+"Mesopotamia",
+5.88449,
+-75.31579
+],
+[
+"Puente Tasajo",
+5.78108,
+-75.30695
+],
+[
+"Tasajo",
+5.76159,
+-75.28688
+],
+[
+"Sonsón",
+5.71067,
+-75.31035
+],
+[
+"Aguadas",
+5.61311,
+-75.4575
+],
+[
+"Arma",
+5.61523,
+-75.5401
+],
+[
+"Castilla",
+5.53098,
+-75.52636
+],
+[
+"La Felisa",
+5.38274,
+-75.60279
+],
+[
+"Riosucio",
+5.42095,
+-75.70306
+],
+[
+"Jardín",
+5.59905,
+-75.8191
+],
+[
+"Buenos Aires",
+5.68315,
+-75.8352
+],
+[
+"Jericó",
+5.79146,
+-75.7862
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
+]
+]
+},
+{
+"id": "vuelta-suroeste",
+"tipo": "OFF",
+"nombre": "Gran Vuelta del Suroeste: Caicedo – Urrao – Carmen de Atrato – Ciudad Bolívar – Jardín",
+"km": 444,
+"off": 146,
+"ref": "https://www.youtube.com/watch?v=kEOFpHYdOz8",
+"aviso": "Vuelta armada uniendo tramos de varias rutas: nadie la ha grabado completa.",
+"noches": [
+"Urrao",
+"Jardín"
+],
+"jornadas": [
+[
+136,
+48,
+4.4
+],
+[
+154,
+57,
+5.0
+],
+[
+154,
+41,
+4.6
+]
+],
+"puntos": [
+[
+"Éxito Robledo",
+6.2732,
+-75.59382
+],
+[
+"Santa Fe de Antioquia",
+6.5564,
+-75.828
+],
+[
+"Caicedo",
+6.40595,
+-75.9825
+],
+[
+"Urrao",
+6.31687,
+-76.1345
+],
+[
+"El Carmen de Atrato",
+5.89926,
+-76.1424
+],
+[
+"Ciudad Bolívar",
+5.85003,
+-76.0208
+],
+[
+"Jardín",
+5.59905,
+-75.8191
+],
+[
+"Buenos Aires",
+5.68315,
+-75.8352
+],
+[
+"Palocabildo",
+5.77022,
+-75.7371
+],
+[
+"Palermo",
+5.73295,
+-75.6954
+],
+[
+"Puente Iglesias",
+5.83167,
+-75.7084
+],
+[
+"Terpel Ancón Sur (La Estrella)",
+6.13924,
+-75.63243
 ]
 ]
 }

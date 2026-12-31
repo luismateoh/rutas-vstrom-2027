@@ -1,5 +1,5 @@
 // Red primero y copia local si no hay señal. El fondo del mapa no se guarda.
-const CAJA = 'rutas-v3';
+const CAJA = 'rutas-v4';
 const BASE = ['./', 'app.css', 'app.js', 'leaflet/leaflet.js', 'leaflet/leaflet.css', 'leaflet/images/layers.png', 'leaflet/images/layers-2x.png', 'manifest.webmanifest', 'icono-192.png', 'hoja.json', 'fuentes.json', 'datos/indice.json', 'datos/todas.json'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(CAJA); await c.addAll(BASE.map(u => new Request(u, { cache: 'reload' })));

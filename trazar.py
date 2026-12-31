@@ -4,11 +4,12 @@
     python3 trazar.py [ruta ...]     escribe datos/<ruta>.json y gpx/<ruta>.gpx
     python3 trazar.py --indice       junta los resúmenes en datos/indice.json
 """
-import functools, json, math, pathlib, sys, time, urllib.parse, urllib.request
+import functools, hashlib, json, math, pathlib, sys, time, urllib.parse, urllib.request
 from xml.sax.saxutils import escape
 
 AQUI = pathlib.Path(__file__).parent
 CFG = json.loads((AQUI / "rutas.json").read_text())
+CACHE = pathlib.Path.home() / ".cache/rutas-vstrom"; CACHE.mkdir(parents=True, exist_ok=True)
 API = "https://valhalla1.openstreetmap.de/"
 
 
@@ -69,48 +70,53 @@ def por_destapado(a, b):
     return out
 
 
+def tramo(a, b, na, nb, pavimento, destapado):
+    """[(tipo, km, puntos)] entre dos lugares; queda en caché para no repetir consultas."""
+    f = CACHE / (hashlib.sha1(json.dumps([a, b, pavimento, destapado]).encode()).hexdigest() + ".json")
+    if f.exists(): return json.loads(f.read_text())
+    leg = post("route", {"locations": [{"lat": x, "lon": y} for x, y in (a, b)], "costing": "motorcycle", "costing_options": {"motorcycle":
+               {"use_trails": 0, "use_highways": 1} if pavimento else {"use_trails": .6, "use_highways": .1}}})["trip"]["legs"][0]
+    km, out, seguro = leg["summary"]["length"], [], True
+    if destapado and not pavimento:
+        try: out = [("d" if d else "p", k, s) for d, k, s in por_destapado(a, b)]
+        except OSError as e: print(f"  {na}–{nb}: sin BRouter ({e})", flush=True); seguro = getattr(e, "code", 0) == 400   # 400: ese punto no tiene vía destapada, no cambia al repetir
+        time.sleep(4)
+        if sum(p[1] for p in out) > 2 * max(km, 3): out = []   # si el destapado da un rodeo, queda el tramo normal
+    if not out and km > 190: out = [("p", km, decode(leg["shape"]))]
+    if not out:
+        time.sleep(.6)
+        m = post("trace_attributes", {"encoded_polyline": leg["shape"], "costing": "motorcycle", "shape_match": "map_snap",
+                 "filters": {"attributes": ["edge.length", "edge.unpaved", "edge.begin_shape_index", "edge.end_shape_index", "shape"], "action": "include"}})
+        s = decode(m["shape"])
+        out = [("d" if e.get("unpaved") else "p", e["length"], s[e["begin_shape_index"]:e["end_shape_index"] + 1]) for e in m["edges"]]
+    time.sleep(.6)
+    if seguro: f.write_text(json.dumps(out))
+    return out
+
+
 def trazar(slug):
     r = CFG["rutas"][slug]
     nombres = [p.lstrip("~>") for p in r["puntos"]]
     pts = [CFG["lugares"][n] for n in nombres]
-    carretera, trocha = {"use_trails": 0, "use_highways": 1}, {"use_trails": .6, "use_highways": .1}
-    tramos, total, off, largos = [], 0, 0, []   # tramo: [tipo, [[lat, lon], ...]]; tipo p=pavimento d=destapado x=sin vía en el mapa
+    tramos, largos, noches = [], [], list(r.get("noches", []))   # tramo: [tipo, [[lat, lon], ...]]; tipo p=pavimento d=destapado x=sin vía en el mapa
+    jornadas = [[0, 0, 0]]   # km, km destapados, horas rodando a 45 km/h por pavimento y 20 por destapado
     for a, b, na, nb, crudo in zip(pts, pts[1:], nombres, nombres[1:], r["puntos"][1:]):
+        j = jornadas[-1]
         if crudo.startswith("~"):
-            tramos.append(["x", [a, b]]); continue
-        llegada = crudo.startswith(">") or r["tipo"] == "ON"
-        leg = post("route", {"locations": [{"lat": x, "lon": y} for x, y in (a, b)], "costing": "motorcycle",
-                             "costing_options": {"motorcycle": carretera if llegada else trocha}})["trip"]["legs"][0]
-        partes = []
-        if r.get("destapado") and not llegada:
-            try: partes = por_destapado(a, b)
-            except OSError as e: print(f"  {na}–{nb}: sin BRouter ({e})", flush=True)
-            time.sleep(4)
-        km = sum(p[1] for p in partes)
-        if partes and km <= 2 * max(leg["summary"]["length"], 3):   # si el destapado da un rodeo, queda el tramo normal
-            total += km
-            for d, k, seg in partes:
-                t = "d" if d else "p"; off += k if d else 0
+            tramos.append(["x", [a, b]]); j[2] += recta(a, b) * 1.6 / 20
+        else:
+            partes = tramo(a, b, na, nb, crudo.startswith(">") or r["tipo"] == "ON", bool(r.get("destapado")))
+            km = sum(p[1] for p in partes)
+            if km > 4 * max(recta(a, b), 3): largos.append(f"{na}–{nb} {km:.0f} km")
+            for t, k, seg in partes:
+                j[0] += k; j[1] += k if t == "d" else 0; j[2] += k / (20 if t == "d" else 45)
                 if tramos and tramos[-1][0] == t and tramos[-1][1][-1] == seg[0]: tramos[-1][1] += seg[1:]
-                else: tramos.append([t, seg])
-            continue
-        km = leg["summary"]["length"]; total += km
-        if km > 4 * max(recta(a, b), 3): largos.append(f"{na}–{nb} {km:.0f} km")
-        time.sleep(.6)
-        if km > 190:
-            tramos.append(["p", decode(leg["shape"])]); continue
-        m = post("trace_attributes", {"encoded_polyline": leg["shape"], "costing": "motorcycle", "shape_match": "map_snap",
-                 "filters": {"attributes": ["edge.length", "edge.unpaved", "edge.begin_shape_index", "edge.end_shape_index", "shape"], "action": "include"}})
-        s = decode(m["shape"])
-        for e in m["edges"]:
-            t = "d" if e.get("unpaved") else "p"
-            if t == "d": off += e["length"]
-            seg = s[e["begin_shape_index"]:e["end_shape_index"] + 1]
-            if tramos and tramos[-1][0] == t and tramos[-1][1][-1] == seg[0]: tramos[-1][1] += seg[1:]
-            else: tramos.append([t, seg])
-        time.sleep(.6)
+                else: tramos.append([t, list(seg)])
+        if noches and nb == noches[0]: noches.pop(0); jornadas.append([0, 0, 0])
+    if "horas" in r: jornadas[0][2] = r["horas"]   # duración conocida: al mapa le falta destapado
+    total, off = sum(j[0] for j in jornadas), sum(j[1] for j in jornadas)
     d = {"id": slug, "tipo": r["tipo"], "nombre": r["nombre"], "km": round(total), "off": round(off), "ref": r["ref"], "aviso": r["aviso"],
-         "puntos": [[n, *p] for n, p in zip(nombres, pts)]}
+         "noches": r.get("noches", []), "jornadas": [[round(k), round(o), round(h, 1)] for k, o, h in jornadas], "puntos": [[n, *p] for n, p in zip(nombres, pts)]}
     (AQUI / "datos" / f"{slug}.json").write_text(json.dumps({**d, "tramos": tramos}, ensure_ascii=False, separators=(",", ":")))
     x = ['<?xml version="1.0" encoding="UTF-8"?>', '<gpx version="1.1" creator="rutas-vstrom-2027" xmlns="http://www.topografix.com/GPX/1/1">',
          f"<metadata><name>{escape(r['nombre'])} (aproximada)</name><desc>{escape('Trazado aproximado sobre OpenStreetMap, sin probar en moto. ' + r['aviso'])}</desc></metadata>"]
@@ -119,7 +125,7 @@ def trazar(slug):
     for t, seg in tramos:
         x += ["</trkseg><trkseg>"] if t == "x" else [f'<trkpt lat="{a}" lon="{o}"/>' for a, o in seg]
     (AQUI / "gpx" / f"{slug}.gpx").write_text("\n".join(x + ["</trkseg></trk></gpx>"]) + "\n")
-    print(f"{slug}: {total:.0f} km, {off:.0f} destapados", "REVISAR " + ", ".join(largos) if largos else "", flush=True)
+    print(f"{slug}: {total:.0f} km, {off:.0f} destapados,", " + ".join(f"{j[2]:.1f} h" for j in jornadas), "REVISAR " + ", ".join(largos) if largos else "", flush=True)
 
 
 if sys.argv[1:] == ["--indice"]:
